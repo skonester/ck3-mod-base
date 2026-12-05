@@ -2,7 +2,10 @@
 
 The version reports are:
 
-- **[1.20.0.2 → 1.21.0 “Florin”](1.21.md)**, the latest launch-version report. It covers the cumulative
+- **[1.21.0 → 1.21.1.1 “Florin”](1.21.1.1.md)**, the latest post-launch patch report for *Silk & Silver*. It covers
+  1.21.0.3 through 1.21.1.1, including changed script signatures, removed popular-opinion modifiers, GUI updates,
+  new modding hooks, defines, and balance changes.
+- **[1.20.0.2 → 1.21.0 “Florin”](1.21.md)**, the launch-version report. It covers the cumulative
   *Silk & Silver* update, including districts, Prosperity, tax categories, trade, roads, governments,
   script/API migrations, removed keys and a migration checklist.
 - **[1.20.0.2 → 1.20.1.1](#crusader-kings-iii--12002--12011-crozier)**, the historical post-launch
