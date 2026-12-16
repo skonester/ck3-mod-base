@@ -20,7 +20,7 @@
  game_concept_external_ruler_puppets: "世俗統治者の傀儡"
  game_concept_external_ruler_puppet_desc: "[clergy|E]ではない[ruler|E]で、別の[character|E]の[puppet|E]となった人物です。この傀儡を通して、[schemes|E]や[imprisonment|E]などを使用し、他の[realms|E]の問題に介入できます。\n\nこのタイプの傀儡を作るには、以下のいずれかの条件を満たす必要があります：\n\n$BULLET_WITH_TAB$#indent_newline:6 あなたが対象の[vassal|E]であり、かつ[clergy|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('seducer').GetName( GetNullCharacter )]で対象があなたの[lover|E]、または対象が[king|E]ランク以上の場合はあなたの[soulmate|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('torturer').GetName( GetNullCharacter )]で、対象を[dungeon|E]に収監している#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('family_first').GetName( GetNullCharacter )]で、対象があなたの[close_family|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('diplomat').GetName( GetNullCharacter )]で、対象が[independent_ruler|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('schemer').GetName( GetNullCharacter )]で、対象に対する@weak_hook_icon! [hook|E]を持っているか、対象が[king|E]ランク以上の場合は@unspent_strong_hook_icon! [strong_hook|E]を持っている#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[GetTrait('gallant').GetName( GetNullCharacter )]で、対象があなたの[spouse|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが[entrenched_regency|E]における対象の[diarch|E]である#!\n$BULLET_WITH_TAB$#indent_newline:6 あなたが対象の[head_of_faith|E]、[challenger_hof|E]、または[head_of_rite|E]である#!"
  game_concept_ecumenical_council: "公会議"
- # game_concept_ecumenical_council_i: "@ecumenical_council!" #TODO_PAM
+ # game_concept_ecumenical_council_i: "@ecumenical_council!"
  game_concept_ecumenical_council_desc: "$game_concept_ecumenical_council$とは、キリスト教世界の最高位の[clergy|E]が集まり、教会の未来を決める[activity|E]です。\n\n集まった高位聖職者たちは何度も議論を重ね、係争中の[core_tenets|E]について、その[tenet_status|E]を[permitted_tenet_status|E]または[prohibited_tenet_status|E]にしたり、[core_tenet_status|E]として昇格させたり、[faith|E]の[doctrines|E]を決定したりします。"
  game_concept_ecumenical_councils: "公会議"
  game_concept_ecumenical_councils_desc: "$game_concept_ecumenical_council_desc$"
@@ -217,7 +217,6 @@
  game_concept_ecclesiastical_domicile_building_desc: "$game_concept_ecclesiastical_estate_building_desc$"
  game_concept_ecclesiastical_estate: "聖界所領"
  game_concept_ecclesiastical_estates: "聖界所領"
- #TODO_PAM_LK
  game_concept_ecclesiastical_estate_desc: "$game_concept_ecclesiastical_estate$、または$game_concept_cathedral_complex$とは、[clerical_title|E]に付属する[domicile|E]の一種で、[archbishop|E]とその司教座が直接所有する所領を指します。[GetGovernment('ecclesiastical_government').GetName]の下位の[clergy|E]は、そのような[title|E]に昇格して初めて教会所領を与えられます。\n\nここに[ecclesiastical_estate_buildings|E]を建設すると、所有者の富を増やし、[piety|E]と[spiritual_fulfillment|E]を高められます。$game_concept_ecclesiastical_estate$の所在地は変わらず、その称号の次の[holder|E]に引き継がれます。"
  game_concept_ecclesiastical_estate_building: "聖界所領の建造物"
  game_concept_ecclesiastical_estate_buildings: "聖界所領の建造物"

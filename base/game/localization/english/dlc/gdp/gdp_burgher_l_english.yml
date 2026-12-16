@@ -122,7 +122,7 @@
  gdp_civic_agitation_scheme: "Agitate Civic Unrest"
  gdp_civic_agitation_scheme_action: "Agitate Civic Unrest against"
  gdp_civic_agitation_scheme_desc: "I will rouse the good people of [SCHEME.GetTargetTitle.GetBaseNameNoTier] to demand the right to self-rule that they so richly deserve!"
- gdp_civic_agitation_scheme_desc_general: "$gdp_civic_agitation_scheme$ is a [hostile_scheme|E] that aims to stir a [county|E] into demanding self-rule from its [ruler|E]. It is a [secret_scheme|E] based on [intrigue|E], that can recruit [agents|E].\n\nA successful $gdp_civic_agitation_scheme$ will cause the targeted [county|E] to raise a $FACTION_BURGHER_AUTONOMY_NAME$ [faction|E] that goes to [war|E] if its demands are refused.\n\nAny [merchant|E] can agitate, as can the head of a $republic_type_popular$, and any [republic|E] they free will adopt the same type. Other heads of a [republic|E] need a [patrician_rating|E] of at least [EmptyScope.ScriptValue('gdp_patrician_house_score_threshold_2_value')|0V], and other [republican|E] [house_heads|E] need at least [EmptyScope.ScriptValue('gdp_patrician_house_score_threshold_3_value')|0V]."
+ gdp_civic_agitation_scheme_desc_general: "$gdp_civic_agitation_scheme$ is a [hostile_scheme|E] that aims to stir a [county|E] into demanding self-rule from its [ruler|E]. It is a [secret_scheme|E] based on [intrigue|E], that can recruit [agents|E].\n\nA successful $gdp_civic_agitation_scheme$ will cause the targeted [county|E] to raise a $FACTION_BURGHER_AUTONOMY_NAME$ [faction|E] that goes to [war|E] if its demands are refused.\n\n[merchants|E] with a high enough [company_size|E] can agitate, as can the head of a $republic_type_popular$, and any [republic|E] they free will adopt the same type. Other heads of a [republic|E] need a [patrician_rating|E] of at least [EmptyScope.ScriptValue('gdp_can_agitate_civic_unrest_republic_needed_house_score_value')|0V], and other [patricians|E] need at least [EmptyScope.ScriptValue('gdp_can_agitate_civic_unrest_patrician_needed_house_score_value')|0V]."
  gdp_civic_agitation_scheme_desc_success: "The targeted [county|E] raises a $FACTION_BURGHER_AUTONOMY_NAME$ [faction|E] and demands self-rule"
  gdp_civic_agitation_scheme_discovery_desc: "You are not exposed for agitating the [county|E]"
  gdp_civic_agitation_scheme_invalidated_title: "@scheme_icon! $gdp_civic_agitation_scheme$ Scheme Ends"
@@ -134,6 +134,13 @@
  SCHEME_TARGET_HAS_PRIVILEGES: "Holds civic privileges: $VALUE|+0=$"
  SCHEME_OWNER_LEAGUE_COHESION: "[league_cohesion|E] of your [trade_league|E]: $VALUE|+0=$"
  gdp_civic_agitation_odds_target_intrigue: "[target.GetName] [holder|E] [intrigue|E]"
+
+ county_has_a_city_holding_desc: "The [county|E] has a [city_holding|E]"
+ agitate_civic_unrest_merchant_with_size_3_or_higher_desc: "Your [company_size|E] is [GetLaw('company_size_large').GetName] #weak (3)#! or better"
+ agitate_civic_unrest_republic_head_with_rating_desc: "$you_are_head_of_the_assembly$ and your [patrician_rating|E] is at least [EmptyScope.ScriptValue('gdp_can_agitate_civic_unrest_republic_needed_house_score_value')|0V]"
+ agitate_civic_unrest_patrician_with_rating_desc: "$gdp_is_republican_house_head_trigger_tt_first$ and your [patrician_rating|E] is at least [EmptyScope.ScriptValue('gdp_can_agitate_civic_unrest_patrician_needed_house_score_value')|0V]"
+ agitate_civic_unrest_recipient_county_desc: "[recipient.GetShortUIName] does #bold not#! hold a [county|E] with less than [EmptyScope.ScriptValue('burgher_popular_opinion_limit_value')|0V] [popular_opinion|E] that fulfills one of the following criteria:\n#indent_newline:4 $BULLET_WITH_TAB$[prosperity|E] is [EmptyScope.ScriptValue('burgher_faction_rich_prosperity_value')|0V] or higher#!\n#indent_newline:4 $BULLET_WITH_TAB$Has a [city_holding|E] and [prosperity|E] is [EmptyScope.ScriptValue('burgher_faction_min_prosperity_value')|0V] or higher#!"
+ agitate_civic_unrest_no_eligble_county_desc: "You are currently #bold not#! able to [scheme|E] against any of [recipient.GetShortUINamePossessive] [counties|E]"
 
  dissolve_the_hanse_cb: "$DISSOLVE_THE_HANSE_CB_NAME$"
  DISSOLVE_THE_HANSE_CB_NAME: "Dissolve the Hanse"

@@ -272,7 +272,7 @@
  subsume_province_neighboring_duchy_tt: "Ha de ser vecino tuyo y poseer un [duchy|lE] [de_jure|lE] y la mayoría de sus [counties|lE]"
  subsume_province_must_neighbor_tt: "El título debe ser vecino [de_jure|lE] de uno de los [counties|lE] de tu [realm|lE]"
  subsume_province_existing_target_tt: "[target.GetHolder.GetShortUIName] ya intenta subsumir tu [governorship|lE]"
- subsume_province_recipient_scheming_against_you_tt: "[recipiente.GetShortUIName] ya intenta subsumir tu [governorship|lE]"
+ subsume_province_recipient_scheming_against_you_tt: "[recipient.GetShortUIName] ya intenta subsumir tu [governorship|lE]"
  subsume_province_recipient_house_power_or_gov_efficiency_tt: "[house|E] [recipient.GetHouse.GetName] es tan poderosa o más que tu [house|lE]"
  subsume_province_more_than_half_tt: "Ya controlas más de la mitad de los [counties|lE] [de_jure|lE] de [target.GetNameNoTier]\n#weak (usa mejor la [scheme|lE] $dispute_border$)"
  subsume_province_scheme_success_outcome_tt: "Si tiene éxito, [actor.GetShortUIName] [Select_CString( actor.IsLocalPlayer, 'ganas', 'gana' )] [target.GetBaseName]"

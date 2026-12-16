@@ -260,7 +260,7 @@
  tgp_decision_events.0100.desc_change_province_no_petitioner: "И в нашей стране немало областей, которые нуждаются в этом."
  tgp_decision_events.0100.desc_change_province_house: "Тем более, мой сородич [house_movement_member.GetName] горячо поддерживает эту реформу."
  tgp_decision_events.0100.desc_change_province_disciple: "Но мне не стоит забывать, что у меня есть [Select_CString(disciple_movement_member.IsFemale, 'послушница', 'послушник')] [disciple_movement_member.GetName]."
- tgp_decision_events.0100.desc_change_province_other: "Впрочем, [Select_CString(other_movement_member.IsFemale, 'моя соратница', 'мой соратник')] по движению, [other_clique_member.GetName], тоже достойный кандидат."
+ tgp_decision_events.0100.desc_change_province_other: "Впрочем, [Select_CString(other_movement_member.IsFemale, 'моя соратница', 'мой соратник')] по движению, [other_movement_member.GetName], тоже достойный кандидат."
  change_province_effect.can_choose: "Вы можете выбрать #V себя#!, члена вашего [Concept('house', 'дома')|E], вашего [Concept('disciple', 'послушника')|E] или другого члена вашего [Concept('movement', 'движения')|E]. Выбранная [Concept('province_administration', 'провинциальная администрация')|E] сменится на разновидность"
  change_province_metropolitan_effect.no_scope: "$change_province_effect.can_choose$ «[GetSubjectContractType( 'celestial_provinces' ).GetObligationNameShort( 'celestial_province_metropolitan' )]»"
  change_province_industrial_effect.no_scope: "$change_province_effect.can_choose$ «[GetSubjectContractType( 'celestial_provinces' ).GetObligationNameShort( 'celestial_province_industrial' )]»"

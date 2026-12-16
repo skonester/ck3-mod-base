@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "[ec_conservatives|E] ambitieux (#V [feature_conservatives_size_halved]#!)"
  ecumenical_council_events.0110.innovators_custom: "[ec_innovators|E] ambitieux (#V [feature_innovators_size]#!)"
  ecumenical_council_events.0110.innovators_custom_halved: "[ec_innovators|E] ambitieux (#V [feature_innovators_size_halved]#!)"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "La plainte des cheveux gris"
  ecumenical_council_events.0111.desc: "Les anciens aux cheveux gris vont et viennent en se lamentant.\n\n« Nous avons vu les conciles se succéder, tout comme les erreurs. Plutôt que de corriger ces perversions, on dirait que l’on continue à en adopter de nouvelles ! » marmonne [lead_conservative.Custom('FR_le_Char_Pi')][lead_conservative.GetTitledFirstName].\n\n« Espèce de sale [lead_conservative.Custom('RegionalFarmAnimal')|l] ! Vous avez déjà dit ça la dernière fois, et vous emporterez vos jérémiades jusque dans la tombe ! » lui répond [lead_innovator.Custom('FR_le_Char_Pi')][lead_innovator.GetTitledFirstName]."
  ecumenical_council_events.0111.support: "Ce changement corrigera les erreurs du passé !"

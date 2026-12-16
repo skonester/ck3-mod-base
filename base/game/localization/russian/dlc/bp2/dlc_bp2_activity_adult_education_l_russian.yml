@@ -93,7 +93,7 @@
  bp2_adult_education.1000.a.success.tt: "[student.GetFirstNameNoTooltip] прислушивается к вам"
  bp2_adult_education.1000.a.failure: "Вы признаете, что [student.GetFirstNameNoTooltip] [Select_CString(student.IsFemale, 'права', 'прав' )]"
  bp2_adult_education.1000.a.failure.tt: "[student.GetFirstNameNoTooltip] [Select_CString(student.IsFemale, 'победила', 'победил' )] вас"
- university_debate_won_log: "[CHARACTER.GetTitledFirstName|U] [Select_CString(CHARACTER.IsFemale, 'победила', 'победил' )] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, '', 'персонажа ' )][TARGET_CHARACTER.GetTitledFirstNamePossessiveOrMy][Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'его персонажа', '' )] в философских дебатах"
+ university_debate_won_log: "[CHARACTER.GetTitledFirstName|U] [Select_CString(CHARACTER.IsFemale, 'победила', 'победил' )] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, '', 'персонажа ' )][TARGET_CHARACTER.GetFirstNamePossessiveOrMy][Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'его персонажа', '' )] в философских дебатах"
  university_debate_won_log_title: "Победа в философских дебатах"
  #The Language of the People/of Knowledge/of the Master
  bp2_adult_education.1010.t: "Язык народа"

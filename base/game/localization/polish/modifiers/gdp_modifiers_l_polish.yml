@@ -67,6 +67,7 @@
  trade_category_all_buy_price_mult: "[trade_goods_i] [trade_goods|E] – [buy_price|El]"
  trade_category_all_xp_gain_mult: "[trade_goods_i] [trade_goods|E] – zysk [Concept('trade_expertise', 'biegłości w handlu')|E]"
  artifact_trade_category_all_xp_gain_mult_1_modifier: "[trade_goods|E] – zysk [Concept('trade_expertise', 'biegłości w handlu')|E]"
+ artifact_trade_competitiveness_add_1_modifier: "[trade_competitiveness|E]"
  trade_category_cereals_xp_gain_mult: "@trade_category_cereals! [GetTradeGoodCategory('trade_category_cereals').GetName] – zysk [Concept('trade_expertise', 'biegłości w handlu')|E]"
  trade_category_meat_xp_gain_mult: "@trade_category_meat! [GetTradeGoodCategory('trade_category_meat').GetName] – zysk [Concept('trade_expertise', 'biegłości w handlu')|E]"
  trade_category_comforts_xp_gain_mult: "@trade_category_comforts! [GetTradeGoodCategory('trade_category_comforts').GetName] – zysk [Concept('trade_expertise', 'biegłości w handlu')|E]"

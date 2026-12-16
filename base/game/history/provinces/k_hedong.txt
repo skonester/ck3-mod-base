@@ -948,9 +948,18 @@
 	culture = shatuo
 	rite = sukhavati
 	holding = castle_holding
-	special_district_slot = pagoda_of_fogong_temple_01_district
+	special_district_slot = hanging_temple_01_district
 
 	# History
+
+	500.1.1 = {
+		districts = {
+			district = {
+				type = hanging_temple_01_district
+				level = 1
+			}
+		}
+	}
 
 	867.1.1 = {
 		districts = {
@@ -961,21 +970,9 @@
 			district = {
 				type = villages_district
 			}
-		}
-	}
-
-	1056.1.1 = {
-		districts = {
 			district = {
-				type = pagoda_of_fogong_temple_01_district
+				type = hanging_temple_01_district
 				level = 1
-			}
-			district = {
-				type = wool_district
-				level = 2
-				buildings = {
-					textiles_wool_building_2
-				}
 			}
 		}
 	}
@@ -989,7 +986,7 @@
 				}
 			}
 			district = {
-				type = pagoda_of_fogong_temple_01_district
+				type = hanging_temple_01_district
 				level = 1
 			}
 			district = {
@@ -1016,7 +1013,7 @@
 				}
 			}
 			district = {
-				type = pagoda_of_fogong_temple_01_district
+				type = hanging_temple_01_district
 				level = 1
 			}
 			district = {

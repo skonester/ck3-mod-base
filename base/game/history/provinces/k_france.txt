@@ -3172,7 +3172,7 @@
 		province_size = 2
 		districts = {
 			district = {
-				type = fruit_district
+				type = stone_district
 			}
 			district = {
 				type = villages_district
@@ -3201,7 +3201,7 @@
 				level = 2
 			}
 			district = {
-				type = fruit_district
+				type = stone_district
 				level = 2
 			}
 			district = {
@@ -3230,11 +3230,11 @@
 				}
 			}
 			district = {
-				type = fruit_district
+				type = stone_district
 				level = 6
 				buildings = {
-					fruit_distillery_2
-					cider_brewery_2
+					grindstone_maker_2
+					stone_masons_2
 				}
 			}
 			district = {

@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "Некоторые угодья лучше других подходят для охоты: так, [Concept('hunt_success_chance_no_prefix', 'шанс успеха')|E] будет выше в необжитых провинциях и провинциях, где недавно [Concept('hunt_sightings_no_prefix', 'были замечены звери')|E] либо есть особые [Concept('buildings', 'здания')|E]."
  hunt_success_bar: "[Concept( 'hunt_success_chance_no_prefix', 'Шанс успеха' )|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt: "[Concept( 'culture', 'культура' )|E] не может охотиться"
+ hunt_cannot_hunt_rite_parameter_tt: "[Concept('rite', 'Течение')|E] не дозволяет убийство живых существ"
  #Province Descs
  activity_hunt_province_desc: "Вы проводите охоту во владении [ROOT.Province.GetName]\nНа [hunt_success_chance|El] влияют различные факторы\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')|U] в провинции#!\n"

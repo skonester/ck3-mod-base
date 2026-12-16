@@ -106,6 +106,9 @@ housing_comfort_need = basic_resource_need #Comfort needs of Housing Districts u
 housing_comfort_popular_opinion = 1
 housing_comfort_price_mult = 0.015
 manor_comfort_need = rural_resource_need #Comfort needs of Manor Houses under the housing_*_demand culture parameters.
+entertainment_comfort_need = basic_resource_need #Comfort needs of Entertainment Districts under the housing_*_demand culture parameters.
+entertainment_comfort_popular_opinion = 1
+entertainment_comfort_price_mult = 0.015
 votive_offering_need = luxury_resource_need #Votive offering needs under the votive_*_demand culture parameters.
 votive_offering_popular_opinion = 1
 votive_offering_price_mult = 0.015
@@ -712,9 +715,9 @@ cheese_output_from_salt_per_level = 10
 monthly_tax_per_cheese_level = 0.05
 
 #Secondary Cattle Buildings:
-minor_cattle_output_1 = 10
-minor_cattle_output_2 = 20
-minor_cattle_output_3 = 30
+minor_cattle_output_1 = 20
+minor_cattle_output_2 = 40
+minor_cattle_output_3 = 60
 
 tallow_size_growth_tier_1 = 0.01
 tallow_size_growth_tier_2 = 0.02
@@ -750,9 +753,9 @@ cheese_cave_agricultural_tax_tier_5 = 0.25
 ##### Ceramics #####
 
 #Minor Ceramics
-minor_ceramics_output_1 = 10
-minor_ceramics_output_2 = 20
-minor_ceramics_output_3 = 30
+minor_ceramics_output_1 = 20
+minor_ceramics_output_2 = 40
+minor_ceramics_output_3 = 60
 ceramics_salt_artisan_tax_per_need = 0.05
 ceramics_salt_ceramics_mult_per_need = 0.05
 
@@ -827,9 +830,9 @@ cotton_tier_9_main_resource = 335
 cotton_tier_10_main_resource = 370
 
 #Minor Cotton
-minor_cotton_output_1 = 10
-minor_cotton_output_2 = 20
-minor_cotton_output_3 = 30
+minor_cotton_output_1 = 15
+minor_cotton_output_2 = 30
+minor_cotton_output_3 = 45
 
 #Wickmaker
 wickmaker_income_tier_1 = resource_tier_1_main_income
@@ -877,9 +880,9 @@ mixed_fabric_weaver_artisan_tax_per_wool_need = 0.03
 ##### Dyes #####
 
 #Minor Dyes
-minor_dyes_output_1 = 10
-minor_dyes_output_2 = 20
-minor_dyes_output_3 = 30
+minor_dyes_output_1 = 20
+minor_dyes_output_2 = 40
+minor_dyes_output_3 = 60
 
 #Lake Pigment Workshop
 lake_pigment_artisan_tax_per_dyes_need = 0.05
@@ -930,9 +933,9 @@ fishermen_tier_9_tradition_tax_bonus = 0.225
 fishermen_tier_10_tradition_tax_bonus = 0.25
 
 #Minor Fish
-minor_fish_output_1 = 10
-minor_fish_output_2 = 20
-minor_fish_output_3 = 30
+minor_fish_output_1 = 20
+minor_fish_output_2 = 40
+minor_fish_output_3 = 60
 
 #Fish Salteries
 fish_saltery_income_tier_1 = resource_tier_1_main_income
@@ -1053,9 +1056,9 @@ flax_tier_9_main_resource = 335
 flax_tier_10_main_resource = 370
 
 #Minor Flax
-minor_flax_output_1 = 10
-minor_flax_output_2 = 20
-minor_flax_output_3 = 30
+minor_flax_output_1 = 15
+minor_flax_output_2 = 30
+minor_flax_output_3 = 45
 
 #Varnishing Workshop
 varnishing_workshop_income_tier_1 = resource_tier_1_main_income
@@ -1072,9 +1075,9 @@ linseed_oil_cattle_mult_per_flax_need = 0.05
 ##### Fruit #####
 
 #Minor Fruit Gardens
-minor_fruit_output_1 = 10
-minor_fruit_output_2 = 20
-minor_fruit_output_3 = 30
+minor_fruit_output_1 = 20
+minor_fruit_output_2 = 40
+minor_fruit_output_3 = 60
 
 #Drying Terraces
 drying_terraces_agricultural_tax_tier_1 = resource_tier_1_main_income
@@ -1110,9 +1113,9 @@ syrup_boiling_vats_agricultural_tax_per_wine_need = 0.05
 ##### Furs #####
 
 #Minor Furs
-minor_furs_output_1 = 10
-minor_furs_output_2 = 20
-minor_furs_output_3 = 30
+minor_furs_output_1 = 20
+minor_furs_output_2 = 40
+minor_furs_output_3 = 60
 furriers_prosperity_per_fur_need = 0.01
 
 #Fur Trading Post
@@ -1203,9 +1206,9 @@ grain_multiplier_per_iron_need = 0.15
 grain_multiplier_per_beast_need = 0.05 #Fillable once more every second level, so up to 25% at the top of the chain
 
 #Secondary Grain Buildings:
-minor_grain_output_1 = 10
-minor_grain_output_2 = 20
-minor_grain_output_3 = 30
+minor_grain_output_1 = 20
+minor_grain_output_2 = 40
+minor_grain_output_3 = 60
 
 #Biscuit Bakery
 biscuit_bakery_maa_maintenance_per_grain_need = -0.02
@@ -1266,9 +1269,9 @@ communal_bread_ovens_popular_opinion_per_grain_need = building_tiny_popular_opin
 ##### Hemp #####
 
 #Minor Hemp
-minor_hemp_output_1 = 10
-minor_hemp_output_2 = 20
-minor_hemp_output_3 = 30
+minor_hemp_output_1 = 20
+minor_hemp_output_2 = 40
+minor_hemp_output_3 = 60
 hemp_thatching_district_cost_per_need = -0.02
 ropeworks_artisan_tax_per_hemp_need = 0.03
 hemp_weaving_textiles_output_per_need = 5
@@ -1293,9 +1296,9 @@ breaking_mill_agricultural_tax_mult_tier_5 = 0.10
 ##### Honey #####
 
 #Minor Honey
-minor_honey_output_1 = 10
-minor_honey_output_2 = 20
-minor_honey_output_3 = 30
+minor_honey_output_1 = 20
+minor_honey_output_2 = 40
+minor_honey_output_3 = 60
 
 #Honey Apothecaries
 honey_apothecary_income_tier_1 = luxuries_resource_tier_1_main_income
@@ -1327,9 +1330,9 @@ horse_breeder_tier_9_tradition_tax_bonus = 0.225
 horse_breeder_tier_10_tradition_tax_bonus = 0.25
 
 #Minor Horses
-minor_horses_output_1 = 10
-minor_horses_output_2 = 20
-minor_horses_output_3 = 30
+minor_horses_output_1 = 20
+minor_horses_output_2 = 40
+minor_horses_output_3 = 60
 
 warhorse_training_income_tier_1 = resource_tier_1_main_income
 warhorse_training_income_tier_2 = resource_tier_2_main_income
@@ -1341,9 +1344,9 @@ horse_studfarm_horse_mult_per_grain_need = 0.08
 ##### Incense #####
 
 #Minor Incense
-minor_incense_output_1 = 10
-minor_incense_output_2 = 20
-minor_incense_output_3 = 30
+minor_incense_output_1 = 20
+minor_incense_output_2 = 40
+minor_incense_output_3 = 60
 
 #Compound Perfumery
 compound_perfumery_income_tier_1 = resource_tier_1_main_income
@@ -1401,9 +1404,9 @@ harness_forge_income_tier_5 = resource_tier_5_main_income
 ##### Ivory #####
 
 #Minor Ivory
-minor_ivory_output_1 = 10
-minor_ivory_output_2 = 20
-minor_ivory_output_3 = 30
+minor_ivory_output_1 = 20
+minor_ivory_output_2 = 40
+minor_ivory_output_3 = 60
 
 #Sacred Elephant Compound
 sacred_elephant_compound_income_tier_1 = resource_tier_1_main_income
@@ -1443,9 +1446,9 @@ minor_jade_output_3 = 30
 ##### Medicaments #####
 
 #Minor Medicaments
-minor_medicaments_output_1 = 10
-minor_medicaments_output_2 = 20
-minor_medicaments_output_3 = 30
+minor_medicaments_output_1 = 20
+minor_medicaments_output_2 = 40
+minor_medicaments_output_3 = 60
 
 local_hospital_epidemic_resistance_tier_1 = 1
 local_hospital_epidemic_resistance_tier_2 = 2
@@ -1491,9 +1494,9 @@ stupefactives_apothecary_popular_opinion_per_medicaments_need = building_tiny_po
 ##### Millet #####
 
 #Minor Millet Fields
-minor_millet_output_1 = 10
-minor_millet_output_2 = 20
-minor_millet_output_3 = 30
+minor_millet_output_1 = 20
+minor_millet_output_2 = 40
+minor_millet_output_3 = 60
 
 double_cropping_agricultural_tax_tier_1 = resource_tier_1_main_income
 double_cropping_agricultural_tax_tier_2 = resource_tier_2_main_income
@@ -1579,9 +1582,9 @@ wax_size_growth_tier_4 = 0.04
 wax_size_growth_tier_5 = 0.05
 
 #Minor Oil
-minor_oil_output_1 = 10
-minor_oil_output_2 = 20
-minor_oil_output_3 = 30
+minor_oil_output_1 = 20
+minor_oil_output_2 = 40
+minor_oil_output_3 = 60
 
 ##### Rice #####
 
@@ -1632,16 +1635,16 @@ rice_confectionary_income_tier_5 = resource_tier_5_main_income
 rice_confectionary_artisan_tax_per_rice_need = 0.05
 
 #Minor Rice Paddies
-minor_rice_output_1 = 10
-minor_rice_output_2 = 20
-minor_rice_output_3 = 30
+minor_rice_output_1 = 20
+minor_rice_output_2 = 40
+minor_rice_output_3 = 60
 
 ##### Salt #####
 
 #Minor Salt
-minor_salt_output_1 = 10
-minor_salt_output_2 = 20
-minor_salt_output_3 = 30
+minor_salt_output_1 = 20
+minor_salt_output_2 = 40
+minor_salt_output_3 = 60
 
 #Salt Production
 salt_wood_salt_mult_per_need = 0.05
@@ -1768,9 +1771,9 @@ saddlers_artisan_income_per_leather_need = 0.04
 ##### Silk #####
 
 #Minor Silk
-minor_silk_output_1 = 10
-minor_silk_output_2 = 20
-minor_silk_output_3 = 30
+minor_silk_output_1 = 20
+minor_silk_output_2 = 40
+minor_silk_output_3 = 60
 
 #Mulberry Paper Mill
 mulberry_paper_mill_income_tier_1 = luxuries_resource_tier_1_main_income
@@ -1920,9 +1923,9 @@ confectionary_artisan_income_per_sugar_need = 0.05
 ##### Tea #####
 
 #Minor Tea
-minor_tea_output_1 = 10
-minor_tea_output_2 = 20
-minor_tea_output_3 = 30
+minor_tea_output_1 = 20
+minor_tea_output_2 = 40
+minor_tea_output_3 = 60
 
 #Tea Production
 tea_wood_tea_mult_per_need = 0.05
@@ -1956,9 +1959,9 @@ jar_packing_workshops_tea_buy_price_mult = -0.05
 ##### Wine #####
 
 #Minor Winery
-minor_wine_output_1 = 10
-minor_wine_output_2 = 20
-minor_wine_output_3 = 30
+minor_wine_output_1 = 20
+minor_wine_output_2 = 40
+minor_wine_output_3 = 60
 
 beam_press_wine_mult_tier_1 = 0.08
 beam_press_wine_mult_tier_2 = 0.16
@@ -2074,9 +2077,9 @@ meat_output_from_wood_per_level = 10
 monthly_tax_per_meat_from_wood_level = 0.05
 
 #Secondary Wood Buildings:
-minor_wood_output_1 = 10
-minor_wood_output_2 = 20
-minor_wood_output_3 = 30
+minor_wood_output_1 = 20
+minor_wood_output_2 = 40
+minor_wood_output_3 = 60
 
 ##### Wool #####
 
@@ -2099,9 +2102,9 @@ medicaments_output_from_wool_per_level = 10
 monthly_tax_per_medicament_level = 0.05
 
 #Minor Wool
-minor_wool_output_1 = 10
-minor_wool_output_2 = 20
-minor_wool_output_3 = 30
+minor_wool_output_1 = 15
+minor_wool_output_2 = 30
+minor_wool_output_3 = 45
 
 #Fulling Mills
 fulling_mill_textiles_mult_tier_1 = 0.08

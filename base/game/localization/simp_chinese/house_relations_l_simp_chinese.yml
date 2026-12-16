@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUIName|U]试图破坏[target_char.GetShortUINamePossessive]的特许状"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUIName|U]破坏了[target_char.GetShortUINamePossessive]的[trade_routes|E]"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUIName|U]试图破坏[target_char.GetShortUINamePossessive]的[trade_routes|E]"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUIName|U]打破了[target_char.GetShortUINamePossessive]的[trade_monopoly|E]"

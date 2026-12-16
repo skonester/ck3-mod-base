@@ -143,7 +143,7 @@
  tgp_east_asia_mandala_task_contract_events.1900.b: "Yo siembro, [entourage_character.GetFirstNameNoTooltip] tira del arado…"
  tgp_east_asia_mandala_task_contract_events.1900.c: "Solo plantaré una semilla."
  mandala_realm_contract_0011_contract: "Arboleda marchita"
- mandala_realm_contract_0011_desc: "Un relámpago ha caído sobre un árbol sagrado y ha calcinado la arboleda que lo rodeaba en [TaskContract.GetLocation.GetNameNoToooltip]. Los campesinos están asustados y te piden que realices un rito de fertilidad bajo el árbol."
+ mandala_realm_contract_0011_desc: "Un relámpago ha caído sobre un árbol sagrado y ha calcinado la arboleda que lo rodeaba en [TaskContract.GetLocation.GetNameNoTooltip]. Los campesinos están asustados y te piden que realices un rito de fertilidad bajo el árbol."
  mandala_realm_contract_0011_desc_title: "[GetPlayer.GetTitleAsNameNoTooltip] [TaskContract.MakeScope.Var('loc_compliment').GetFlagName|l],"
  mandala_realm_contract_0011_request: "Preséntate en [TaskContract.GetLocation.GetName] y toma una decisión según tu [mandala_aspect|lE]"
  tgp_east_asia_mandala_task_contract_events.2000.t: "$mandala_ritual_prefix$ arboleda marchita"

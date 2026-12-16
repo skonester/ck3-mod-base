@@ -1,6 +1,6 @@
 ﻿l_russian:
- # Secular Faith & Rite — ambient (yearly pool) events
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Secular Faith and Rite yearly events
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "Ваши мысли обращены к обряду, не входящему в вашу [Concept('faith', 'конфессию')|E]. Вы получили [Concept('agnostic_knowledge', 'знание')|E] о [Concept('core_tenet', 'догмате')|E] «[pam_sf_seeded_tenet.GetBaseName]»."
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
  pam_sf_friend_godparent: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'стали', Select_CString(CHARACTER.IsFemale, 'стала', 'стал' ))] крёстным родителем для [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'вашего персонажа', Concatenate('персонажа ', TARGET_CHARACTER.GetShortUIName))], и духовные узы переросли в дружеские."
@@ -20,7 +20,7 @@
  pam_sf_rival_bought_office_corresponding: "[TARGET_CHARACTER.GetShortUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'продали', Select_CString(TARGET_CHARACTER.IsFemale, 'продала', 'продал' ))] священную должность [Select_CString(CHARACTER.IsLocalPlayer, 'вашего персонажа', Concatenate('персонажа ', CHARACTER.GetShortUINameNoTooltip))] незнакомцу, который мог себе её позволить."
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'вынудили', Select_CString(TARGET_CHARACTER.IsFemale, 'вынудила', 'вынудил' ))] [Select_CString(CHARACTER.IsLocalPlayer, 'вас', Concatenate('персонажа ', CHARACTER.GetShortUIName))] уйти в монастырь и принять священные обеты."
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'вынудили', Select_CString(CHARACTER.IsFemale, 'вынудила', 'вынудил' ))] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'вас', Concatenate('персонажа ', TARGET_CHARACTER.GetShortUIName))] уйти в монастырь и принять священные обеты."
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "преподобный отец"
  pam_my_liege_reverend_mother: "преподобная мать"
  pam_my_liege_captain: "капитан"
@@ -261,13 +261,13 @@
  pam_sf_carnal_art_2: "Восходящая река"
  pam_sf_carnal_art_3: "Сплетение лоз"
  pam_sf_carnal_art_4: "Сжатые объятия"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "Расщепление бамбука"
  pam_sf_carnal_art_6: "Коварство мары"
  pam_sf_carnal_art_7: "Раскрывающийся лотос"
  pam_sf_carnal_art_8: "Супруга Индры"
  pam_sf_carnal_art_9: "Восставшая кобра"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "Любовный узел"
  pam_sf_carnal_art_11: "Роза и шип"
  pam_sf_carnal_art_12: "Секрет трубадура"

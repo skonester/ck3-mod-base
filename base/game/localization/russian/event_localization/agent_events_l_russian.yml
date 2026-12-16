@@ -75,7 +75,7 @@
  agent_events.1001.e.rivals_bicker: "Постоянные ссоры"
  agent_events.1001.e.rivals_bicker_less: "Периодические ссоры"
  agent_events.1011.t: "Незаживающие раны"
- agent_events.1011.desc: "Пожалуй, для помощи с [scheme.Custom('GetSchemeContract_Ru_Inst')] не стоило выбирать людей, которые #EMP ненавидят#! друг друга. [char_1.GetTitledFirstName] и [char_2.GetTitledFirstName] постоянно спорят, пытаются всячески друг друга задеть…\n\nИ всё же, несмотря на взаимное отвращение, они не должны забывать о нашем деле."
+ agent_events.1011.desc: "Пожалуй, для помощи с [scheme.Custom('GetSchemeContract_RU_Inst')] не стоило выбирать людей, которые #EMP ненавидят#! друг друга. [char_1.GetTitledFirstName] и [char_2.GetTitledFirstName] постоянно спорят, пытаются всячески друг друга задеть…\n\nИ всё же, несмотря на взаимное отвращение, они не должны забывать о нашем деле."
  agent_events.1011.a: "Заставить их работать вместе."
  agent_events.1011.b: "Стараться не подпускать их друг к другу."
  agent_events.1011.c: "Оставить всё как есть."

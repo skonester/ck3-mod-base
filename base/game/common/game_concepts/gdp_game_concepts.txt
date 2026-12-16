@@ -180,7 +180,7 @@ buy_price = {
 
 trade_monopoly = {
 	parent = trade
-	alias = { trade_monopolies monopoly monopolies monopoly_i }
+	alias = { trade_monopolies monopoly monopolies monopoly_i monopoly_possessive }
 	texture = "gfx/interface/icons/trade/icon_trade_monopoly.dds"
 }
 
@@ -192,6 +192,11 @@ complete_monopoly = {
 exploitative_monopoly = {
 	parent = trade_monopoly
 	alias = { exploitative_monopoly_short exploitative_monopolies exploitative_monopoly_i }
+}
+
+dormant_monopoly = {
+	parent = trade_monopoly
+	alias = { dormant dormant_monopolies }
 }
 
 trade_competitiveness = {
@@ -594,4 +599,9 @@ republican_army = {
 	texture = "gfx/interface/icons/icon_soldier.dds"
 	parent = republic
 	alias = { republican_armies }
+}
+
+trade_county_conquest_cb = {
+	texture = "gfx/interface/icons/casus_bellis/trade_county_conquest.dds"
+	parent = republic
 }

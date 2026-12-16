@@ -1135,6 +1135,8 @@
  easteregg_artifact_map_lohmander_description: "Este pequeño libro encuadernado en cuero narra las historias de un escribano escandinavo y su viaje desde Occidente a la India. Detalla peligros, caminos y equipo necesario, desde a dónde llevar agua hasta dónde se necesitará el calzado adecuado y así sucesivamente. También tiene una gran cantidad de información sobre tipos locales de comida o bailes.\n\nDentro hay una serie de mapas doblados que describen el subcontinente así como muchos otros sitios, con notas sobre lugares lejanos y sus nombres en el pasado."
  easteregg_artifact_jason_sword: "Espada de San Martín"
  easteregg_artifact_jason_sword_description: "A lo largo de la acanaladura de la espada, alguien ha rayado desordenadamante las palabras «Soy lo que es»."
+ easteregg_artifact_max_book: "De insectos muertos y sus excentricidades"
+ easteregg_artifact_max_book_description: "Un tomo que detalla de modo insoportablemente detallado distintos tipos de insectos y lo que les ocurre al morir. El escrito rápidamente divaga hasta perder el control y acaba decayendo hasta convertirse en un tratado plagado de conspiraciones que cuestiona el mismo concepto de la mortalidad."
  child_toy_template_tt: "Debe ser [child|lE] para equiparse como [inventory_artifact|lE]"
  #Blessed Junk
  fp2_blessed_junk: "$blessed_artifact_modifier$[ROOT.Char.Custom('TrinketLookAdjective')]"

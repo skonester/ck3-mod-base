@@ -32,7 +32,7 @@
  tgp_movement_events.0030.desc: "Como integrantes [Select_CString(And(ROOT.Char.IsFemale, other_ruler.IsFemale), 'las dos', 'los dos')] del [my_movement.GetName], os escribo para pediros que cuidemos de nuestros intereses comunes.\n\nYo hablaré muy bien de vos, si vos hacéis lo mismo por mí."
  tgp_movement_events.0030.a: "En eso podemos estar de acuerdo."
  tgp_movement_events.0030.b: "Lo agradezco, pero no necesito ayuda."
- friend_same_movement_reason: "[CHARACTER.GetShortUINameU] y [TARGET_CHARACTER.GetShortUIName] [Select_CString(Or(CHARACTER.IsLocalPlayer, TARGET_CHARACTER.IsLocalPlayer), 'acordasteis', 'acordaron')] tener en cuenta sus respectivos intereses como integrantes del mismo movimiento."
+ friend_same_movement_reason: "[CHARACTER.GetShortUIName|U] y [TARGET_CHARACTER.GetShortUIName] [Select_CString(Or(CHARACTER.IsLocalPlayer, TARGET_CHARACTER.IsLocalPlayer), 'acordasteis', 'acordaron')] tener en cuenta sus respectivos intereses como integrantes del mismo movimiento."
  friend_same_movement_reason_corresponding: "$friend_same_movement_reason$"
  tgp_movement_events.0040.t: "La gratitud del Cielo"
  tgp_movement_events.0040.desc: "«Vuestro trabajo no ha pasado desapercibido, [ROOT.Char.GetTitledFirstNameNoTooltip|l]». Una voz tranquila dice mi nombre. [courtier.Custom('ES_ElLa')|U] [courtier.GetWomanMan] que se inclina ante mí lleva el sello [hegemon.Custom('ES_DelDela')] [hegemon.GetTitledFirstNameNoTooltip|ll].\n\n«[hegemon.Custom('ES_ElLa')|U] [hegemon.GetTitledFirstName|l] agradece vuestro apoyo y desea recompensaros por ello. El [my_movement.GetName] será ensalzado en los pasillos de palacio, y vuestros nombres, recordados»."

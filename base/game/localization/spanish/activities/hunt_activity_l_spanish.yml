@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "Algunos terrenos son más adecuados para la caza que otros; la [hunt_success_chance_no_prefix|lE] será mayor en provincias salvajes, remotas, que hayan tenido [hunt_sightings_no_prefix|lE] recientes o cuenten con [buildings|lE] especiales."
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1] %#!"
  hunt_cannot_hunt_parameter_tt: "La [culture|lE] es incapaz de cazar"
+ hunt_cannot_hunt_rite_parameter_tt: "El [rite|El] no permite matar"
  #Province Descs
  activity_hunt_province_desc: "Celebras una cacería en [ROOT.Province.GetName]\nDistintos factores influyen en la [hunt_success_chance|lE]\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ Avistamiento de [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')]#!\n"

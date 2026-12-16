@@ -1279,6 +1279,8 @@
 
  easteregg_artifact_jason_sword:0 "Sword of St. Martin"
  easteregg_artifact_jason_sword_description:0 "Along the blade's fuller, someone has messily scraped the words "I am that is.""
+ easteregg_artifact_max_book: "Dead Insects and Their Oddities"
+ easteregg_artifact_max_book_description: "A tome that goes into excruciating detail about different types of bugs and what happens when they die. The writing quickly spirals out of control and descends into a conspiracy ridden tract questioning the very concept of mortality."
 
  child_toy_template_tt:0 "Must be a [child|E] to equip as an [inventory_artifact|E]"
 

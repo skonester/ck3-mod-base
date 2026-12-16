@@ -970,7 +970,7 @@
  assimilate_local_traditions_decision: "土地のしきたりを領国に採用する"
  assimilate_local_traditions_decision_desc: "我らの体にはどんな時でも冒険者の血が流れているが、我らの故郷、凍えるようなスカンディナヴィアの地から遠く離れた場所まで来てしまったことは認めなければならない。土地のしきたりはそこに住む人々によく合ったものであり、彼らはその土地を知り尽くし、そして彼らが崇拝する神々は強大だ。我らはそれを尊重する。遠からず、我々も彼らのようになるのだ。"
  assimilate_local_traditions_decision_confirm: "我らは適合しなければならない"
- assimilate_local_traditions_decision_tooltip: "あなた自身とノース人の[vassals|E]全員が、あなたの[capital|E]の[culture|E]と[faith|E]になります"
+ assimilate_local_traditions_decision_tooltip: "あなた自身とノース人の[vassals|E]全員が、あなたの[capital|E]の[culture|E]と[rite|E]になる"
  every_norse_vassal: "あなたと同じ[culture|E]をもつすべての[vassal|E]とその[close_family|E]"
  non_zealous_convert: "[new_faith.GetName]に改宗します #weak （そうでない場合）#!"
  secede_from_empire_decision: "[ROOT.Char.GetLiege.GetPrimaryTitle.GetNameNoTierNoTooltip]からの脱退"

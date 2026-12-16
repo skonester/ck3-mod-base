@@ -584,11 +584,6 @@
 		texture = "gfx/interface/icons/flat_icons/declare_war.dds"
 	}
 
-	type button_army_automation = button_icon
-	{
-		texture = "gfx/interface/icons/flat_icons/army_automation_off.dds"
-	}
-
 	type button_make_request = button_icon
 	{
 		texture = "gfx/interface/icons/flat_icons/make_request_interaction.dds"

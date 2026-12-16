@@ -1,5 +1,5 @@
 ﻿l_spanish:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "Evangelizar dogma"
  spread_personal_tenet_intent_desc: "Quieres predicar tu propio [personal_tenet|El] a invitados receptivos, que lo puedan adoptar como suyo propio, lo cual aumentaría la [tenet_popularity|El]."

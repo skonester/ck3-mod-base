@@ -195,3 +195,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUIName|U] attempted to disrupt [target_char.GetShortUINamePossessive] charter"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUIName|U] disrupted [target_char.GetShortUINamePossessive] [trade_routes|E]"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUIName|U] attempted to disrupt [target_char.GetShortUINamePossessive] [trade_routes|E]"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUIName|U] had [target_char.GetShortUINamePossessive] [trade_monopoly|E] broken"

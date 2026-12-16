@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "Résistance aux épidémies"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "La résistance aux épidémies diminue le [infection_rate|El] d’une [barony|El] ou d’un [county|El], atténuant ainsi les effets d’une [epidemic|El].\n\nElle peut augmenter grâce aux [buildings|El] tels que des $building_type_hospices_01|l$ ou un $building_type_burial_site_01|l$ #weak (dans un [duchy_district|El])#!, aux [court_position_tasks|El] effectuées par le $court_physician_court_position|l$, aux [decisions|El] ou aux événements."
+ game_concept_epidemic_resistance_desc: "La résistance aux épidémies diminue le [infection_rate|El] d’une [holding|El], atténuant ainsi les effets d’une [epidemic|El].\n\nPlus la [settlement_size|El] augmente, plus la $game_concept_epidemic_resistance|l$ diminue.\n\nElle peut augmenter grâce :\n$BULLET_WITH_TAB$Aux [districts|El], comme le [GetDistrictType('endowment_district').GetName|l]\n$BULLET_WITH_TAB$Aux [court_position_tasks|El] effectuées par le $court_physician_court_position|l$"
  game_concept_epidemic_res: "Résistance aux épidémies"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "Risque d’infection"

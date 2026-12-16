@@ -83,7 +83,7 @@
  apa_vista_of_monument_title: "[first.GetShortUIName|U] [Select_CString(first.IsLocalPlayer, 'насладились', Select_CString(first.IsFemale, 'насладилась', 'насладился' ))] зрелищем, которое представляет [location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.CalcTriggeredNameNoTooltip(location.Self)]"
  apa_vista_of_monument_key_title: "Монумент, достойный восхищения"
  apa_vista_of_monument_key: "Меня поразила красота монумента."
- apa_monument_insight_title: "[location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialBuildingType.GetNameNoTooltip] вызывает [Select_CString(first.IsLocalPlayer, 'у вас озарение', Concatenate('озарение у персонажа ', first.GetShortUIName))]"
+ apa_monument_insight_title: "[location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.CalcTriggeredNameNoTooltip(location.Self)] вызывает [Select_CString(first.IsLocalPlayer, 'у вас озарение', Concatenate('озарение у персонажа ', first.GetShortUIName))]"
  apa_monument_insight_key_title: "Монументальное озарение"
  apa_monument_insight_key: "Во время наблюдений за монументом на меня снизошло озарение."
  apa_ate_local_food_title: "[first.GetShortUIName|U] [Select_CString(first.IsLocalPlayer, 'попробовали', Select_CString(first.IsFemale, 'попробовала', 'попробовал' ))] местное блюдо — [location.GetCounty.GetTitle.GetAdjectiveNoTooltip] [first.Custom('GetLocalStreetFood')|U]"

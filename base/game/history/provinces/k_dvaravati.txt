@@ -2054,7 +2054,7 @@
 				type = rice_district
 				level = 4
 				buildings = {
-					small_sugar_plantations_1
+					tea_gardens_1
 				}
 			}
 			district = {
@@ -2093,7 +2093,7 @@
 				type = rice_district
 				level = 6
 				buildings = {
-					small_sugar_plantations_1
+					tea_gardens_1
 				}
 			}
 			district = {

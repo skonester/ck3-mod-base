@@ -43,7 +43,7 @@
  ep3_travel_events.3002.admin: "この[local_lord.GetCulture.GetNameNoTooltip]の[local_lord.GetTitleAsNameNoTooltip|l]は、幸いなことに、賢明な[ROOT.Char.GetCulture.GetName]流の統治を行っている。[local_lord.GetHerHis]の[local_lord.GetPrimaryTitle.GetTierAsNameNoTooltip|l]での旅は、親しみがあり安全である。\n\n"
  ep3_travel_events.3002.non_admin: "嘘くさい絆や汚い手段を頼って土地を支配している[local_lord.GetCulture.GetNameNoTooltip]の[local_lord.GetTitleAsNameNoTooltip|l]は、小汚い[local_lord.GetGovernment.GetNameNoTooltip|l]の小君主にすぎない。\n\n"
  ep3_travel_events.3002.armenian: "騎兵たちが近づくにつれ、暗黒の時代に帝国を守り、教義を受け入れたときの苦しみと同じくらいに剣を置くことを痛切に拒む勇敢なアルメニア人に思いを馳せる。奇妙な縁で出会った者たち…しかし、ローマ人の友人であり称賛者でもある。"
- ep3_travel_events.3002.georgian: "[local_lord.GetCulture.GetCollectiveNounounNoTooltip]を訪れるのは不思議な気分だ。我々と同じように、彼らは長いあいだ真の信条を歌い、大浴場を作り、アルメニア人を相手にしてきた…しかし、彼らは果てしないステップを見詰め、高い山々を信頼している。"
+ ep3_travel_events.3002.georgian: "[local_lord.GetCulture.GetCollectiveNounNoTooltip]を訪れるのは不思議な気分だ。我々と同じように、彼らは長いあいだ真の信条を歌い、大浴場を作り、アルメニア人を相手にしてきた…しかし、彼らは果てしないステップを見詰め、高い山々を信頼している。"
  ep3_travel_events.3002.bulgarian: "半ば飼いならされた[Glossary( 'Scythians', 'SCYTHIAN_GLOSS' )]がヤギに道を渡らせるなか、私は[Glossary( 'St. Cyril and St. Methodius', 'CYRIL_AND_METHODIUS_GLOSS' )]に思いを巡らせる…帝国の栄光に支えられた彼らがどれほど幸運だったか。その栄光を今は私が背負っている。"
  SCYTHIAN_GLOSS: "#bold スキタイ#!。現在では消滅したイランのステップ文化の人々。北の遊牧民やスラヴ人を無差別に表す言葉として、ギリシャ人が使用している。"
  CYRIL_AND_METHODIUS_GLOSS: "#bold キュリロスとメトディオス#!は「スラヴの使徒」として知られる兄弟である。南スラヴ人をキリスト教化し、スラヴ語による布教を可能にするため、グラゴル文字を創案した功績により、聖人として崇敬されている。"

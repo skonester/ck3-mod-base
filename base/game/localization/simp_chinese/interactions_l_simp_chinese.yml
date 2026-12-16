@@ -2243,6 +2243,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP: "选择贸易商品"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP: "选择贸易类别"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "选择区划"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "选择贸易垄断"
  debug_non_market_owners_can_only_commission_players: "非[market_owners|E]只能[commission|E]玩家"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.GetShortUIName]已经在该[market|E]贸易该[good|E]"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.GetShortUIName]不会运输该[good|E]进入该[market|E]：它在那里的需求已经被满足，或者范围内没有[market|E]能够供应"

@@ -375,7 +375,7 @@
  crime_indef_disputed_heritage_desc: "$crime_deceiver_desc$"
  crime_indef_unmarried_illegitimate_child_desc: "$crime_deceiver_desc$"
  crime_indef_disguised_usury_desc: "$crime_deceiver_desc$"
- #Fragments for GetSecretCrimeConfessionIndef; each must read naturally after "confessed to".
+ #Fragments for GetSecretCrimeConfessionIndef, each must read naturally after "confessed to"
  crime_confession_murder: "[GetSecretType('secret_murder').GetName]を犯したこと"
  crime_confession_murder_attempt: "[GetSecretType('secret_murder_attempt').GetName]こと"
  crime_confession_deviant: "[GetSecretType('secret_deviant').GetName]であること"

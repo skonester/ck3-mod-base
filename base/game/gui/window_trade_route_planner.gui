@@ -46,11 +46,16 @@
 
 		vbox = {
 			layoutpolicy_vertical = expanding
+			margin_top = 130 #below the top bar, where the needs mode grows up to
 			margin_bottom = 40 #above the time controls
 
-			expand = {}
+			expand = {
+				visible = "[TradeRoutePlanner.IsInProfitMode]"
+				layoutpolicy_vertical = expanding
+			}
 
 			hbox = {
+				visible = "[TradeRoutePlanner.IsInProfitMode]"
 				layoutpolicy_horizontal = expanding
 				margin_bottom = 70
 				expand = {}
@@ -77,7 +82,9 @@
 				}
 			}
 
-			trade_route_confirm_hbox = {}
+			trade_route_confirm_hbox = {
+				layoutpolicy_vertical = growing
+			}
 		}
 	}
 
@@ -96,7 +103,7 @@
 
 	# Recommended goods / all goods share one panel. Toggle swaps the list in place. See [TIT-74388]
 	widget = {
-		visible = "[Not( IsLeftWindowOpen )]"
+		visible = "[Nor( IsLeftWindowOpen, IsBottomLeftWindowOpen )]"
 		parentanchor = left|bottom
 		position = { -10 10 }
 		alwaystransparent = no
@@ -643,70 +650,69 @@ types TradeRoutePlannerTypes
 
 	type vbox_route_needs_summary = vbox {
 		layoutpolicy_horizontal = expanding
-		spacing = 4
-
-		text_single = {
-			layoutpolicy_horizontal = expanding
-			text = "TRADE_ROUTE_PLANNER_ROUTE_NEEDS_TITLE"
-			tooltip = "TRADE_ROUTE_PLANNER_ROUTE_NEEDS_TITLE_TT"
-			align = left|nobaseline
-			margin = { 4 4 }
-			background = {
-				using = Background_Area_Dark
-				margin = { 15 0 }
-
-				modify_texture = {
-					texture = "gfx/interface/component_masks/mask_fade_horizontal_short.dds"
-					mirror = horizontal
-					blend_mode = alphamultiply
-				}
-
-				modify_texture = {
-					texture = "gfx/interface/component_masks/mask_fade_horizontal_short.dds"
-					blend_mode = alphamultiply
-				}
-
-				modify_texture = {
-					texture = "gfx/interface/component_masks/mask_fade_horizontal_right.dds"
-					blend_mode = alphamultiply
-				}
-			}
-		}
-
-		text_single = {
-			visible = "[Not( TradeRoutePlanner.HasEnoughTradeMarketsOnRoute )]"
-			layoutpolicy_horizontal = expanding
-			margin = { 8 4 }
-			text = "TRADE_ROUTE_PLANNER_NO_MARKETS_ADDED"
-			align = nobaseline
-		}
+		layoutpolicy_vertical = expanding
 
 		widget = {
-			size = { 400 50 }
-			allow_outside = yes
-			widget = {
-				parentanchor = right
-				size = { 132% 100% }
-				position = { 49 0 }
-				hbox = {
-					visible = "[TradeRoutePlanner.HasEnoughTradeMarketsOnRoute]"
-					layoutpolicy_horizontal = expanding
+			name = "header"
+			size = { 0 90 }
+			layoutpolicy_horizontal = expanding
+			scissor = yes
 
-					datamodel = "[TradeRoutePlanner.GetRouteNeedsMarkets]"
-					item = {
-						button_tab = {
-							datacontext = "[TradeRouteMarketNeeds.GetMarket]"
-							onclick = "[TradeRoutePlanner.SelectRouteNeedsMarket( TradeMarket.Self )]"
-							down = "[TradeRoutePlanner.IsRouteNeedsMarketSelected( TradeMarket.Self )]"
+			background = { 
+				texture = "gfx/interface/illustrations/decisions/tgp_silk_road.dds"
+				alpha = 0.5
+				fittype = centercrop
+				using = Mask_Rough_Edges
 
-							blockoverride "tab_label" {
-								text = "[TradeMarket.GetShortNameNoTooltip]"
-								max_width = 140
-							}
+				modify_texture = {
+					texture = "gfx/interface/component_masks/mask_fade_horizontal_middle_thick.dds"
+					blend_mode = alphamultiply
+				}				
+			}
 
-							button_icon_view_trade_market = {
-								parentanchor = right|vcenter
-								position = { -8 3 }
+			text_label_left = {
+				text = "[distribution_route|E]"
+				parentanchor = bottom|left
+				position = { 10 -4 }
+			}
+
+			text_label_right = {
+				text = "[TradeRouteDraft.GetName|V]"
+				visible = "[TradeRoutePlanner.HasEnoughTradeMarketsOnRoute]"
+				parentanchor = bottom|right
+				position = { -10 -4 }
+			}
+
+			flowcontainer = {
+				visible = "[Not( IsDataModelEmpty( TradeRouteDraft.GetTradeGoods ) )]"
+				direction = horizontal
+				ignoreinvisible = yes
+				
+				datamodel = "[TradeRouteDraft.GetTradeGoods]"
+				parentanchor = bottom|right
+
+				#the sizing of items, spacing and position is set such that it fits neatly in its parent without an item being half cut off if you have LOTS of trade goods being carried
+				position = { -20 -35 }
+				spacing = 9
+
+				item = {
+					icon = {
+						visible = "[GreaterThan_CFixedPoint( TradeRouteDraft.GetPurchasedAmountOfGood( TradeGoodType.Self ), '(CFixedPoint)0' )]"
+						size = { 40 40 }
+						texture = "[TradeGoodType.GetIcon]"
+						tooltipwidget = trade_good_type_tooltip
+
+						text_single = {
+							parentanchor = bottom|right
+							position = { 2 2 }
+							text = "[TradeRouteDraft.GetPurchasedAmountOfGood( TradeGoodType.Self )|V1^]"
+							align = nobaseline
+							alwaystransparent = yes
+
+							background = {
+								using = Background_Area_Dark
+
+								margin = { 5 0 }
 							}
 						}
 					}
@@ -714,73 +720,226 @@ types TradeRoutePlannerTypes
 			}
 		}
 
-		hbox = {
-			visible = "[TradeRoutePlanner.HasEnoughTradeMarketsOnRoute]"
+		
+
+		text_multi = {
+			name = "not_two_markets"
+			visible = "[Not( TradeRoutePlanner.HasEnoughTradeMarketsOnRoute )]"
 			layoutpolicy_horizontal = expanding
-			margin = { 8 4 }
-
-			button_checkbox_label = {
-				onclick = "[TradeRoutePlanner.ToggleShowAllRouteNeeds]"
-				tooltip = "TRADE_ROUTE_PLANNER_ROUTE_NEEDS_YOUR_HOLDINGS_TT"
-
-				blockoverride "checkbox" {
-					checked = "[Not( TradeRoutePlanner.IsShowingAllRouteNeeds )]"
-				}
-
-				blockoverride "text" {
-					text = "MARKET_WINDOW_PLAYER_HOLDINGS"
-				}
-			}
-
-			expand = {}
+			layoutpolicy_vertical = expanding
+			text = "TRADE_ROUTE_PLANNER_DISTRIBUTION_NOT_TWO_MARKETS"
+			default_format = "#weak"
+			align = center
 		}
 
 		vbox = {
-			layoutpolicy_horizontal = expanding
-			ignoreinvisible = yes
-			margin_right = 10
+			name = "route_impact"
+			visible = "[TradeRoutePlanner.HasEnoughTradeMarketsOnRoute]"
+ 			layoutpolicy_horizontal = expanding
+			layoutpolicy_vertical = expanding
+			margin = { 0 8 }
+			spacing = 4
 
-			vbox = {
+			background = { 
+				using = Background_Area
+			}
+
+			hbox = {
+				name = "filter_buttons"
 				layoutpolicy_horizontal = expanding
-				visible = "[And( TradeRoutePlanner.HasEnoughTradeMarketsOnRoute, Not( TradeRoutePlanner.HasRouteNeeds ) )]"
-				margin_top = 50
-
-				text_multi = {
+				margin = { 8 0 }
+				visible = "[Not( TradeRoutePlanner.ShouldShowNoRouteChangesMessage )]"
+				
+				button_standard = {
+					size = { 0 33 }
 					layoutpolicy_horizontal = expanding
-					margin = { 8 4 }
-					autoresize = yes
-					max_width = 600
-					text = "[SelectLocalization( TradeRoutePlanner.IsShowingAllRouteNeeds, 'TRADE_ROUTE_PLANNER_ROUTE_NEEDS_NONE_ALL', 'TRADE_ROUTE_PLANNER_ROUTE_NEEDS_NONE' )]"
-					align = center|nobaseline
+					using = tooltip_se
+					text = "TRADE_ROUTE_PLANNER_DISTRIBUTION_RESULTS"
+					tooltip = "TRADE_ROUTE_PLANNER_DISTRIBUTION_RESULTS_TT"
+					onclick = "[TradeRoutePlanner.ToggleShowRouteNeedsMode]"
+					down = "[Not( TradeRoutePlanner.IsShowingRouteNeedsMode )]"
+					alwaystransparent = "[Not( TradeRoutePlanner.IsShowingRouteNeedsMode )]"
+				}
 
-					background = {
-						using = Background_Area_Dark
-						margin = { 10 20 }
-
-						modify_texture = {
-							texture = "gfx/interface/component_masks/mask_fade_horizontal_middle.dds"
-							blend_mode = alphamultiply
-						}
-					}
+				button_standard = {
+					size = { 0 33 }
+					layoutpolicy_horizontal = expanding
+					using = tooltip_se
+					text = "TRADE_ROUTE_PLANNER_DISTRIBUTION_NEEDS"
+					tooltip = "TRADE_ROUTE_PLANNER_DISTRIBUTION_NEEDS_TT"
+					onclick = "[TradeRoutePlanner.ToggleShowRouteNeedsMode]"
+					down = "[TradeRoutePlanner.IsShowingRouteNeedsMode]"
+					alwaystransparent = "[TradeRoutePlanner.IsShowingRouteNeedsMode]"
 				}
 			}
 
-			scrollbox = {
-				visible = "[TradeRoutePlanner.HasRouteNeeds]"
-				layoutpolicy_horizontal = expanding
-				autoresizescrollarea = yes
-				minimumsize = { 0 170 }
-				maximumsize = { -1 170 }
 
-				blockoverride "scrollbox_content" {
+			text_multi = {
+				visible = "[TradeRoutePlanner.ShouldShowNoRouteChangesMessage]"
+				layoutpolicy_horizontal = expanding
+				layoutpolicy_vertical = expanding
+				text = "[TradeRoutePlanner.GetNoRouteChangesMessage]"
+				default_format = "#weak"
+				align = center
+			}
+
+			
+			vbox = {
+				name = "route_market_summaries"
+				visible = "[DataModelHasItems( TradeRoutePlanner.GetRouteEffects )]"
+				layoutpolicy_horizontal = expanding
+				layoutpolicy_vertical = expanding
+				spacing = 10
+				datamodel = "[TradeRoutePlanner.GetRouteEffects]"
+
+				item = {
 					vbox = {
 						layoutpolicy_horizontal = expanding
-						spacing = 8
+						layoutpolicy_vertical = expanding
+						visible = "[Or( And( TradeRoutePlanner.IsShowingRouteNeedsMode, TradeRouteEffects.HasNeeds ), And( Not( TradeRoutePlanner.IsShowingRouteNeedsMode ), TradeRouteEffects.HasEffects ) )]"
 
-						datamodel = "[TradeRoutePlanner.GetRouteNeeds]"
-						item = {
-							trade_route_need_row = {}
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							margin_left = 12
+							margin_right = 8
+
+							text_label_left = {
+								layoutpolicy_horizontal = expanding
+								text = "[TradeRouteEffects.GetMarket.GetNameNoTooltip]"							
+							}
+
+							button_icon_view_trade_market = {
+								datacontext = "[TradeRouteEffects.GetMarket]"
+							}
 						}
+
+						vbox = {
+							layoutpolicy_horizontal = expanding
+							layoutpolicy_vertical = expanding
+							margin_right = 4
+
+
+							scrollbox = {
+								layoutpolicy_horizontal = expanding
+								layoutpolicy_vertical = expanding
+								minimumsize = { 0 170 }
+								
+								blockoverride "scrollbox_content" {
+									vbox = {
+										layoutpolicy_horizontal = expanding
+										spacing = 8
+
+										vbox = {
+											name = "needs_mode"
+											visible = "[TradeRoutePlanner.IsShowingRouteNeedsMode]"
+											layoutpolicy_horizontal = expanding
+											spacing = 8
+											datamodel = "[TradeRouteEffects.GetNeeds]"
+
+											item = {
+												trade_route_need_row = {}
+											}
+										}
+
+										vbox = {
+											name = "effects_mode"
+											visible = "[Not( TradeRoutePlanner.IsShowingRouteNeedsMode )]"
+											layoutpolicy_horizontal = expanding
+											spacing = 8
+
+											vbox_trade_route_effects_section = {
+												name = "own_holdings_effects_section"
+												visible = "[DataModelHasItems( TradeRouteEffects.GetOwnHoldings )]"
+												blockoverride "header" {
+													text = "TRADE_ROUTE_PLANNER_EFFECTS_YOUR_HOLDINGS"
+												}
+
+												blockoverride "effects" {
+													datamodel = "[TradeRouteEffects.GetOwnHoldings]"
+												}
+											}
+
+											vbox_trade_route_effects_section = {
+												name = "county_targets_effects_section"
+												visible = "[DataModelHasItems( TradeRouteEffects.GetCountyTargets )]"
+												blockoverride "header" {
+													text = "[counties|E]"
+												}
+
+												blockoverride "effects" {
+													datamodel = "[TradeRouteEffects.GetCountyTargets]"
+												}
+											}
+
+											vbox_trade_route_effects_section = {
+												name = "entire_market_effects_section"
+												visible = "[Not( StringIsEmpty( TradeRouteEffects.GetMarketDescription ) )]"
+
+												blockoverride "header" {
+													text = "TRADE_ROUTE_PLANNER_EFFECTS_ENTIRE_MARKET"
+												}
+
+												blockoverride "effects" {
+													text_multi = {
+														layoutpolicy_horizontal = expanding
+														margin_left = 12
+														autoresize = yes
+														max_width = 440
+														text = "[TradeRouteEffects.GetMarketDescription]"
+													}
+												}
+											}
+
+											vbox_trade_route_effects_section = {
+												name = "character_targets_effects_section"
+												visible = "[DataModelHasItems( TradeRouteEffects.GetCharacterTargets )]"
+												blockoverride "header" {
+													text = "[characters|E]"
+												}
+
+												blockoverride "effects" {
+													datamodel = "[TradeRouteEffects.GetCharacterTargets]"
+												}
+											}
+
+											vbox_trade_route_effects_section = {
+												name = "other_holdings_effects_section"
+												visible = "[DataModelHasItems( TradeRouteEffects.GetOtherHoldings )]"
+
+												blockoverride "header" {
+													text = "TRADE_ROUTE_PLANNER_EFFECTS_OTHER_HOLDINGS"
+												}
+
+												blockoverride "effects" {
+													datamodel = "[TradeRouteEffects.GetOtherHoldings]"
+												}
+											}											
+										}
+									}
+								}
+							}
+						}
+					}
+				}				
+			}
+
+			hbox = {
+				layoutpolicy_horizontal = expanding
+				margin_right = 16
+
+				expand = {}
+
+				button_checkbox_label = {
+					name = "show_all_holdings_checkbox"
+					onclick = "[TradeRoutePlanner.ToggleShowAllRouteNeeds]"
+					tooltip = "TRADE_ROUTE_PLANNER_ROUTE_NEEDS_YOUR_HOLDINGS_TT"
+
+					blockoverride "checkbox" {
+						checked = "[Not( TradeRoutePlanner.IsShowingAllRouteNeeds )]"
+					}
+
+					blockoverride "text" {
+						text = "MARKET_WINDOW_PLAYER_HOLDINGS"
 					}
 				}
 			}
@@ -1152,6 +1311,47 @@ types TradeRoutePlannerTypes
 		}
 	}
 
+	# Holdings, counties or characters whose effects the route draft changes, each with its summed effects. datacontext: TradeRouteEffects
+	type vbox_trade_route_effects_section = vbox {
+		layoutpolicy_horizontal = expanding
+		spacing = 8
+
+		text_label_left = {
+			layoutpolicy_horizontal = expanding
+			block "header" {}
+			default_format = "#S"
+		}
+
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			spacing = 4
+			margin_left = 16
+			block "effects" {}
+
+			item = {
+				vbox = {
+					layoutpolicy_horizontal = expanding
+					spacing = 2
+
+					text_multi = {
+						layoutpolicy_horizontal = expanding
+						autoresize = yes
+						max_width = 450
+						text = "[TradeRouteEffectTarget.GetName]"
+					}
+
+					text_multi = {
+						layoutpolicy_horizontal = expanding
+						margin_left = 12
+						autoresize = yes
+						max_width = 440
+						text = "[TradeRouteEffectTarget.GetDescription]"
+					}
+				}
+			}
+		}
+	}
+
 	type trade_route_need_row_tooltip = trade_route_need_change_tooltip {
 		blockoverride "trade_route_need_effect_changes_visible" {
 			visible = no
@@ -1166,17 +1366,16 @@ types TradeRoutePlannerTypes
 		datacontext = "[GetPlayer]"
 	}
 
-	# Mode bodies: fixed size lives on the widget (not on hbox/vbox). Shell sizes from active mode.
+	# Mode bodies: size lives on the widget (not on hbox/vbox). Shell sizes from active mode; the needs body grows upward.
 	type confirm_body_needs = widget {
 		size = { 500 310 }
+		layoutpolicy_vertical = expanding
 		name = "trade_route_planner_needs_tutorial_uses_this"
 		widgetid = "distribution_route_planner_tutorial_uses_this"
 
 		vbox = {
 			layoutpolicy_vertical = expanding
-			spacing = 10
 			vbox_route_needs_summary = {}
-			expand = {}
 		}
 	}
 
@@ -1753,6 +1952,7 @@ types TradeRoutePlannerTypes
 		}
 
 		vbox = {
+			layoutpolicy_vertical = expanding
 			margin = { 8 8 }
 			margin_bottom = 10
 			spacing = 10

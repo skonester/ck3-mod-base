@@ -139,6 +139,7 @@ adoption.0003 = {
 		if = {
 			limit = {
 				exists = scope:adoptee_becomes_heir
+				scope:recipient = { is_child_of = root }
 				is_valid_designated_heir = scope:recipient
 			}
 			set_designated_heir = scope:recipient

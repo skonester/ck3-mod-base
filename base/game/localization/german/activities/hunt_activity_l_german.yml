@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "Manche Orte sind besser für eine Jagd geeignet als andere. Die [hunt_success_chance_no_prefix|E] ist in solchen Provinzen erhöht, die wild und abgelegen sind, in denen es kürzlich [hunt_sightings_no_prefix|E] gab oder die besondere [buildings|E] aufweisen."
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var('hunt_success_chance').GetValue|V1] %#!"
  hunt_cannot_hunt_parameter_tt: "[culture|E] kann nicht jagen"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E] erlaubt keine Ermordung"
  #Province Descs
  activity_hunt_province_desc: "Ihr veranstaltet eine Jagd in [ROOT.Province.GetName]\nVerschiedenste Faktoren beeinflussen die [hunt_success_chance|E]\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ Sichtung [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType_DE_ART_IND_G')] [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType_DE_GEN')]#!\n"

@@ -108,6 +108,7 @@ types BigWindowTypes {
 			parentanchor = top|hcenter
 			position = { 0 34 }
 			size = { 95% 100% }
+			scissor = yes
 
 			## LEFT CHARACTER ###
 			widget = {

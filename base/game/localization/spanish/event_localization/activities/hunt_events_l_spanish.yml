@@ -234,7 +234,7 @@
  hunt.1014.all_who_dislike_or_are_evil: "Todos los asistentes a [activity.GetShortName|l] a quienes no les cae bien [murder_target.GetFirstNameNoTooltip] o disfrutan del sufrimiento:"
  hunt.1014.b: "¿No estaba [participant_to_blame.GetFirstNameNoTooltip] justo detrás de vos…?"
  hunt.1014.c: "¿Nos estáis culpando de vuestra propia torpeza?"
- hunt.1015.desc: "«¡¿[ROOT.Char.GetTitledFirstNameNoTooltip]?! ¡Argh! ¿Sois vos, [ROOT.Char.Custom('FormOfAddressForLiege')]?».\n\nLa mirada desencajada [hated_participant.Custom('ES_DelDela')] [hated_participant.GetTitledFirstName|l] va del arco en mi mano a la flecha alojada en su brazo.\n\n«¡¿En qué estabais pensando?!»."
+ hunt.1015.desc: "«¡¿[ROOT.Char.GetTitledFirstNameNoTooltip]?! ¡Argh! ¿Sois vos, [ROOT.Char.Custom('FormOfAddressForLiege')]?».\n\nLa mirada desencajada [murder_target.Custom('ES_DelDela')] [murder_target.GetTitledFirstName|l] va del arco en mi mano a la flecha alojada en su brazo.\n\n«¡¿En qué estabais pensando?!»."
  hunt.1015.a: "Oh, cielos, ¡hay que tratar ese brazo!"
  hunt.1015.b: "Haréis bien en #EMP olvidar#! todo esto."
  hunt.1015.c: "Nunca fallo dos veces."

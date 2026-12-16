@@ -88,7 +88,7 @@ challenge_competitor = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market ?= {
@@ -143,7 +143,7 @@ challenge_competitor = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -336,7 +336,7 @@ promote_goods = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				promote_goods_apply_trade_opportunity_outcome_effect = { VALUE = 0.005 }
@@ -354,7 +354,7 @@ promote_goods = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -456,7 +456,7 @@ market_investment = {
 						multiply = trade_opportunity_contract_tier_value
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_route ?= {
@@ -480,7 +480,7 @@ market_investment = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -650,7 +650,7 @@ exploit_upheaval = { # PAIRED: alleviate_upheaval
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = minor_gold_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					stress_and_fulfillment_impact = {
 						greedy = minor_stress_impact_loss
@@ -689,7 +689,7 @@ exploit_upheaval = { # PAIRED: alleviate_upheaval
 						value = minor_gold_value
 						add = merchant_contract_gold_reward_critical_value
 					}
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 					stress_and_fulfillment_impact = {
@@ -824,7 +824,7 @@ alleviate_upheaval = { # PAIRED: exploit_upheaval
 						multiply = trade_opportunity_contract_tier_value
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					stress_and_fulfillment_impact = {
 						generous = minor_stress_impact_loss
@@ -861,7 +861,7 @@ alleviate_upheaval = { # PAIRED: exploit_upheaval
 						multiply = trade_opportunity_contract_tier_value
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 					stress_and_fulfillment_impact = {
@@ -993,7 +993,7 @@ support_guilds = {
 						TRAIT_XP = trade_opportunity_xp_success_standard
 						LIFESTYLE_XP = minor_lifestyle_xp
 					}
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				task_contract_location.county = {
@@ -1017,7 +1017,7 @@ support_guilds = {
 						TRAIT_XP = trade_opportunity_xp_success_critical
 						LIFESTYLE_XP = medium_lifestyle_xp
 					}
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -1125,7 +1125,7 @@ seek_debtors = {
 						LIFESTYLE_XP = minor_lifestyle_xp
 					}
 					merchant_creditor_capstone_prestige_effect = yes
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				if = {
@@ -1233,7 +1233,7 @@ sabotage_competition = {
 						value = medium_gold_value
 						multiply = trade_opportunity_contract_tier_value
 					}
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market ?= {
@@ -1288,7 +1288,7 @@ sabotage_competition = {
 						multiply = trade_opportunity_contract_tier_value
 						add = merchant_contract_gold_reward_critical_value
 					}
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -1469,7 +1469,7 @@ build_category_connections = {
 						CATEGORY = scope:task_contract.var:task_contract_trade_category
 						VALUE = 300
 					}
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 			}
@@ -1585,7 +1585,7 @@ disrupt_charter = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				task_contract_target = {
@@ -1662,7 +1662,7 @@ disrupt_charter = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -1841,7 +1841,7 @@ entrepot_buy = { # PAIRED: entrepot_sell
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market = {
@@ -1868,7 +1868,7 @@ entrepot_buy = { # PAIRED: entrepot_sell
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -2005,7 +2005,7 @@ entrepot_sell = { # PAIRED: entrepot_buy
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market = {
@@ -2032,7 +2032,7 @@ entrepot_sell = { # PAIRED: entrepot_buy
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -2166,7 +2166,7 @@ negotiate_tolls = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market = {
@@ -2225,7 +2225,7 @@ negotiate_tolls = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market = {
@@ -2346,6 +2346,17 @@ smuggle_goods = {
 				years = 10
 			}
 		}
+		if = { # Stops many AI merchants piling onto the same target
+			limit = {
+				scope:contract.task_contract_taker ?= { is_ai = yes }
+			}
+			scope:contract.task_contract_target ?= {
+				add_character_flag = {
+					flag = trade_opportunity_target_cooldown_smuggle_goods
+					years = 2
+				}
+			}
+		}
 	}
 
 	on_accepted = {
@@ -2375,7 +2386,7 @@ smuggle_goods = {
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_market = {

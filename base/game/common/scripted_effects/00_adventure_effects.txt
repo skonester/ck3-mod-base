@@ -30,6 +30,14 @@ start_adventure_effect = {
 	}
 }
 
+end_adventure_effect = {
+	if = {
+		limit = { has_variable = gone_adventuring }
+		remove_variable = gone_adventuring
+	}
+	set_location_to_default = yes
+}
+
 
 set_adventure_distance_variable_effect = {
 	# Requires ADVENTURER = character

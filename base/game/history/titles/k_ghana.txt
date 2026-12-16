@@ -107,6 +107,7 @@ d_wagadu = {
 		holder = 161007
 	}
 	1160.1.1 = {
+		government = feudal_government
 		holder = 161008
 	}
 	1180.1.1 = {

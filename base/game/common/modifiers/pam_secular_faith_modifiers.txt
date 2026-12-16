@@ -188,7 +188,7 @@ pam_sf_lingering_stench_modifier = {
 
 # Site of a Miracle
 pam_sf_site_of_miracle_county_modifier = {
-	icon = county_modifier_prosperity_mixed
+	icon = county_modifier_prosperity_positive
 	prosperity_growth = 0.3
 	popular_opinion_add = 5
 	church_holding_build_gold_cost = -0.2

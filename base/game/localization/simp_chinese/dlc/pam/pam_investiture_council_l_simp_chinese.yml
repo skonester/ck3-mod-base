@@ -5,13 +5,13 @@
  activity_investiture_council_province_desc: "在此地举行叙任权会议。"
  activity_investiture_council_host_desc: "召开叙任权会议以解决神职人员的任命问题。"
  activity_investiture_council_guest_desc: "参加叙任权会议，表达你对神职人员任命的意见。"
- # Travel plan name (engine looks up TRAVEL_NAME_FOR_<activity key>); without it the raw key showed on travellers.
+ # Travel plan name, looked up as TRAVEL_NAME_FOR_<activity key>
  TRAVEL_NAME_FOR_activity_investiture_council: "[Character.GetFirstNamePossessiveNoTooltip]参加叙任权会议的旅行"
  # Reason shown on the guest invite-acceptance for the clergy summoned to the council.
  pam_investiture_council_summons_clergy_value: "被召唤参加叙任权会议"
  pam_investiture_council_start_log_title: "叙任权会议召开"
  pam_investiture_council_start_log: "[CHARACTER.GetTitledFirstName]召开会议以解决神职人员任命问题。"
- # Conclusion-page log entries; their nested effect renders as the activity's "Effects from ..." section
+ # Conclusion page log entries, their effects show in the "Effects from ..." section
  pam_investiture_council_concluded_spiritual_log_title: "教会获胜"
  pam_investiture_council_concluded_spiritual_log: "[CHARACTER.GetTitledFirstName]宣布了会议的裁决：此后，神职人员仅由教会任命，任何君主皆无权将其罢免。"
  pam_investiture_council_concluded_temporal_log_title: "王权获胜"
@@ -24,7 +24,7 @@
  activity_window_character_secular_guest_arrived: "[activity_guest_short|E]\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_church_rep: "保守派\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_crown_rep: "革新派\n[Character.GetShortUINameNoTooltip|U]"
- # The ruling as a single line under the conclusion page's "Effects from ..." readout
+ # The ruling as one line under "Effects from ..." on the conclusion page
  pam_investiture_resolution_spiritual_tt: "以[GetDoctrineType('doctrine_clerical_succession_spiritual_fixed_appointment').GetBaseName]替换[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]的神职人员任命[doctrine|E]"
  pam_investiture_resolution_temporal_tt: "以[GetDoctrineType('doctrine_clerical_succession_spiritual_appointment').GetBaseName]替换[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]的神职人员任命[doctrine|E]"
  # Activity phase names + descriptions
@@ -58,15 +58,15 @@
  pam_investiture_council_events.0033.c: "我会尝试贿赂他们倾向世俗。"
  pam_investiture_council_events.0033.d: "我会尝试说服他们倾向世俗。"
  pam_investiture_council_events.0033.e: "置身事外。"
- # Persuasion feedback toast: simple header, outcome in the tooltip (numbers coloured)
+ # Persuasion feedback toast, with the outcome in its tooltip
  pam_investiture_persuade_toast_title: "会议作出回应"
  pam_investiture_persuade_toast_swayed_tt: "你拉拢了#P [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!名投票者。"
  pam_investiture_persuade_toast_backfired_tt: "你的失误导致#N [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!名投票者支持另一方。"
- # Secular sway per-side availability (grays the option when there is no one left to win to that side)
+ # Greys out a sway option when nobody is left to win over to that side
  pam_investiture_persuade_target_spiritual_tt: "还有一些尚未站在教会这边的投票者需要争取"
  pam_investiture_persuade_target_temporal_tt: "还有一些尚未站在王权这边的投票者需要争取"
- # Persuasion duel outcome tooltips (shared by 0032 clergy / 0033 secular). Side-specific (the key names the
- # destination camp) so both perspectives read naturally; only numbers coloured; counts must match the duel tiers.
+ # Persuasion duel outcome tooltips, shared by the clergy and secular events
+ # Vote counts must match the duel tiers
  pam_investiture_persuade_tt_great_innovator: "拉拢最多#P 10#!名投票者支持教会。"
  pam_investiture_persuade_tt_great_conservative: "拉拢最多#P 10#!名投票者支持王权。"
  pam_investiture_persuade_tt_good_innovator: "拉拢最多#P 5#!名投票者支持教会。"
@@ -106,6 +106,6 @@
  pam_investiture_council_events.0050.desc.named: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]即将结束，一场会议将解决神职人员的任命问题。\n\n[investiture_nominee_host.GetTitledFirstName]承担了主持此会的职责。作为信仰领袖，你应出席并就此表达你的意见；即便不出席，你也会被告知会议结果。"
  pam_investiture_council_events.0050.desc: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]即将结束，必须召开一次会议解决神职人员的任命问题。既然你不亲自主持，信仰中的一位资深总主教将代你承担这一责任。你仍可出席并发表意见。"
  pam_investiture_council_events.0050.a: "很好。"
- # Deterministic backstop: the crisis lapses in the Church's favour if no council convenes
+ # If no council convenes, the crisis ends in the Church's favour
  pam_investiture_crisis_lapsed_toast: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetNameNoTooltip]结束"
  pam_investiture_crisis_lapsed_tt: "由于未召开任何会议，[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]以有利于教会的方式结束：此后，神职人员的任命权属于教会，并终身任职。"

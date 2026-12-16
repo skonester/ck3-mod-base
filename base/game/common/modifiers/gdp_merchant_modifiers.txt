@@ -55,6 +55,12 @@ gdp_tgf_keeps_the_fast_modifier = {
 	trade_category_meat_xp_gain_mult = 0.1
 }
 
+gdp_tgf_ramadan_charity_modifier = {
+	icon = piety_positive
+	monthly_piety = 0.1
+	trade_category_meat_xp_gain_mult = 0.1
+}
+
 gdp_tgf_parchment_supplier_modifier = {
 	icon = stewardship_positive
 	trade_good_books_paper_sell_price_mult = 0.005
@@ -1301,6 +1307,11 @@ merchant_childhood_suzerain_modifier = {
 	icon = county_modifier_opinion_positive
 	suzerain_opinion = 15
 	monthly_prestige_gain_mult = 0.05
+}
+
+guild_master_teachings_modifier = {
+	icon = wit_positive
+	monthly_lifestyle_xp_gain_mult = 0.05
 }
 
 # Random trade modifiers for trade-good flavor artifacts, tier 1 (common) to 4 (illustrious)

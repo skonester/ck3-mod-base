@@ -585,8 +585,8 @@ action_assign_trader = {
 	unimportant = {
 		NOT = {
 			any_courtier = {
-				is_adult = yes
 				is_trader = no
+				gdp_can_be_trader_trigger = yes
 			}
 		}
 	}

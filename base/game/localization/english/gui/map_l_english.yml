@@ -117,6 +117,7 @@
  MARKET_TT_PLAYER_HAS_MONOPOLY: "@trade_monopoly!You have a $game_concept_monopoly$ on [TradeGoodCategory.GetNameNoTooltip] in this $game_concept_market$"
  MARKET_TT_TITLE_HAS_MONOPOLY: "@trade_monopoly![Title.GetNameNoTooltip] has a $game_concept_monopoly$ on [TradeGoodCategory.GetNameNoTooltip] in this $game_concept_market$"
  MARKET_TT_CONFEDERATION_HAS_MONOPOLY: "@trade_monopoly!The [Confederation.GetName] has a $game_concept_monopoly$ on [TradeGoodCategory.GetNameNoTooltip] in this $game_concept_market$"
+ MARKET_TT_MONOPOLY_DORMANT: "#weak Since the owner of this monopoly is not trading in any $game_concept_goods$ covered by it the monopoly currently has no effects. However if they begin trading in those goods the monopoly will reactivate.#!"
 
  MARKET_TT_MARKET_OWNER: "$game_concept_market_owner$: [Character.GetNameNoTooltip|V]"
  MARKET_TT_MARKET_CAPITAL: "$game_concept_market_capital$: [Title.GetNameNoTooltip|V]"

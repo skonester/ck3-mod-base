@@ -9,7 +9,7 @@
 }
 russian_rite_i_suffix = {
 	seek_from = tail
-	# Оканчивается на -уй / -ой / -уа / -ео / -а -> strip 2
+	# Endings like -ias / -ies / -ios / -ius / -iys -> strip 3
 	rule = {
 		match = { "й" }
 		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
@@ -70,7 +70,6 @@ russian_rite_i_suffix = {
 		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
 		strip = 2
 	}
-	# Оканчивается на -у / -е / -ъ / -ы / -а -> / -о -> / -э -> / -я -> / -и -> / -ь -> / -ю -> strip 1
 	rule = {
 		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
 		strip = 1
@@ -79,18 +78,17 @@ russian_rite_i_suffix = {
 }
 russian_rite_title_suffix = {
 	seek_from = tail
-	# Оканчивается на -ский / -скуй / -скей / -скай / -ской -> / -скяй -> / -скюй -> / -скый -> / -скэй -> strip 4
+	# Endings like -ias / -ies / -ios / -ius / -iys -> strip 3
+	rule = {
+		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
+		strip = 1
+	}
 	rule = {
 		match = { "й" }
 		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
 		match = { "к" }
 		match = { "с" }
 		strip = 4
-	}
-	# Оканчивается на -у / -е / -ъ / -ы / -а -> / -о -> / -э -> / -я -> / -и -> / -ь -> / -ю -> strip 1
-	rule = {
-		match = { "у" "е" "ъ" "ы" "а" "о" "э" "я" "и" "ь" "ю" }
-		strip = 1
 	}
 	# No match -> string unchanged
 }

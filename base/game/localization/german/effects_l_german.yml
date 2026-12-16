@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "[TARGET_CHARACTER.GetUIName] als [trader|E] für [TRADE_ROUTE.GetName] mit „$TASK$“ zuweisen"
  ASSIGN_TRADER_EFFECT_FIRST: "Ihr werdet der [trader|E] für [TRADE_ROUTE.GetName] mit „$TASK$“"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.GetUIName|U] wird [trader|E] für [TRADE_ROUTE.GetName] mit „$TASK$“"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U] erhält [tolls|E] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! ([TOLL_LEVEL.GetName]) in [TRADE_MARKET.GetName] bis #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U] erhält [tolls|E] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! ([TOLL_LEVEL.GetName]) in: [TRADE_MARKET.GetName] (für #V $DURATION$#!)"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "Ihr erhaltet [tolls|E] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! ([TOLL_LEVEL.GetName]) in [TRADE_MARKET.GetName]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "Widerruft die [toll|E]-Befreiung von [TARGET_CHARACTER.GetUIName] in: [TRADE_MARKET.GetName]"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "Wird keinen [Concept('fallback_heir', 'Ersatzerben')|E] oder [fallback_heir_title|E] mehr haben"
  clear_fallback_succession_first: "Ihr werdet keinen [Concept('fallback_heir', 'Ersatzerben')|E] oder [fallback_heir_title|E] mehr haben"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U] wird keinen [Concept('fallback_heir', 'Ersatzerben')|E] oder [fallback_heir_title|E] mehr haben"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "Tritt dem [clergy|E] bei"
  join_organization_global_past: "Trat dem [clergy|E] bei"
  join_organization_first: "Ihr tretet dem [clergy|E] bei"

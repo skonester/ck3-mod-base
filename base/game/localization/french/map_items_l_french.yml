@@ -84,7 +84,7 @@
  sea_cyprus: "Côte de Chypre"
  sea_jerusalem: "Côte de Jérusalem"
  sea_syria: "Côte de Syrie"
- sea_libya: "Mer lybienne"
+ sea_libya: "Mer libyenne"
  sea_gulf_sidra: "Golfe de Syrte"
  sea_gulf_gabes: "Golfe de Gabès"
  sea_tripoli: "Côte de Tripoli"
@@ -193,6 +193,7 @@
  sea_palk_bay: "Baie de Palk"
  sea_gulf_martaban: "Golfe de Martaban"
  sea_andaman: "Mer d’Andaman"
+ sea_indian_ocean_zone: "Océan Indien"
  #SEA ZONES EAST ASIA
  sea_pacific_ocean: "Océan Pacifique"
  sea_tungur_bay: "Baie de Tugur"

@@ -17,7 +17,7 @@
  gdp_trade_good_flavor.1003.a: "Каждая подробность стоит денег."
  gdp_trade_good_flavor.1003.b: "Теперь я знаю точную цену этого товара."
  gdp_trade_good_flavor.1003.c: "Торговый люд должен уважать друг друга."
- # 1004 - An Open Road
+ # 1004 - Open for Trade
  gdp_trade_good_flavor.1004.t: "Открытая дорога"
  gdp_trade_good_flavor.1004.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] улыбается так, будто уже [Select_CString(tgf_trader.IsFemale, 'потратила', 'потратил')] свою долю. «Дорога полностью открыта, а местные жители уже спрашивают, где [tgf_good.Custom('GetTgfGoodLook')|l]».\n\nХорошие годы проходят быстро. Их надо выжимать досуха."
  gdp_trade_good_flavor.1004.a: "Надо продавать, пока дорога добра."
@@ -46,9 +46,8 @@
  gdp_trade_good_flavor.1008.t: "[tgf_good.GetNameNoTooltip|U]: требуется оценка"
  gdp_trade_good_flavor.1008.desc: "[tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'прислала', 'прислал')] мне письмо, заверенное своей печатью. «Мне предложили партию товара. Это [tgf_good.Custom('GetTradeGood')|l], примерно [tgf_good.Custom('GetTradeGoodUnit')], но мой эконом совершенно не умеет отличить хороший товар от плохого. Не могли бы вы взглянуть своим опытным глазом?»\n\nЛьстит. Лесть обычно хорошо оплачивается."
  gdp_trade_good_flavor.1008.a: "Истина, взвешенная и отмеренная."
- gdp_trade_good_flavor.1008.b: "Великолепный товар. Лучший, который мне доводилось видеть."
- gdp_trade_good_flavor.1008.c: "Мнение эксперта стоит денег."
- # 1009 - Learn to Count
+ gdp_trade_good_flavor.1008.b: "Сделаю. Но не бесплатно."
+ # 1009 - An Heir in the Making
  gdp_trade_good_flavor.1009.t: "Учимся считать"
  gdp_trade_good_flavor.1009.desc: "Я захожу на склад. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] на месте. И тут я вижу, как [Select_CString(tgf_heir.IsFemale, 'моя наследница', 'мой наследник')] [tgf_heir.GetFirstName] разглядывает товар с таким видом, будто [tgf_good.Custom('GetTradeGoodUnit')] скрывает в себе монетку.\n\n"
  gdp_trade_good_flavor.1009.desc.livestock: "Я захожу в загон для [tgf_good.Custom('GetTradeGood_RU_Gen')|l]. Их там [tgf_good.Custom('GetTradeGoodUnit')]. И тут я замечаю, что [Select_CString(tgf_heir.IsFemale, 'моя наследница', 'мой наследник')] [tgf_heir.GetFirstName] разглядывает их с таким видом, будто у них под шкурами спрятаны монетки.\n\n"
@@ -63,51 +62,52 @@
  gdp_trade_good_flavor.1010.a: "Покончить с этими подделками любой ценой!"
  gdp_trade_good_flavor.1010.b: "Пусть все дома узнают об этом оскорблении."
  gdp_trade_good_flavor.1010.c: "Этот подражатель делает мне бесплатную рекламу."
+ gdp_trade_good_flavor.1010.c.flavor: "Всем всё равно уже известно, чего стоит [ROOT.Char.Custom('GetTgfCompanyWord')|l] [ROOT.Char.GetHouse.GetName]…"
  house_relation_tgf_imitation_desc: "[ROOT.Char.GetShortUINameNotMe|U] [Select_CString(ROOT.Char.IsFemale, 'инициировала', 'инициировал')] разбирательство между домами по поводу подделок, которые выпускает [tgf_rival.GetShortUINameNotMe]."
  house_relation_reason_tgf_imitation_desc: "[char.GetShortUINameNotMe|U] [Select_CString(char.IsFemale, 'инициировала', 'инициировал')] разбирательство между домами по поводу подделок, которые выпускает [target_char.GetShortUINameNotMe]."
  # 1011 - The Price of Names
  gdp_trade_good_flavor.1011.t: "Почём нынче [tgf_good.GetNameNoTooltip|l]"
- gdp_trade_good_flavor.1011.desc: "[tgf_envoy.GetFirstName|U], [Select_CString(tgf_envoy.IsFemale, 'приказчица', 'приказчик')], [tgf_rival.Custom('GetTgfCompanyWord')] [tgf_rival.GetHouse.GetBaseNameNoTooltip], [Select_CString(tgf_envoy.IsFemale, 'нашла', 'нашёл')] меня на складе и [Select_CString(tgf_envoy.IsFemale, 'положила', 'положил')] на стол тяжёлый кошель. «[Select_CString(tgf_rival.IsFemale, 'Моя госпожа', 'Мой господин')] [tgf_rival.GetFirstName] хочет получить список поставщиков, у которых вы закупаете [tgf_good.Custom('GetTradeGood_RU_Acc')|l]. Всех до единого. Кошель подкрепляет просьбу».\n\n[Select_CString(tgf_envoy.IsFemale, 'Она', 'Он')] покупает не имена. [Select_CString(tgf_envoy.IsFemale, 'Она', 'Он')] покупает годы моей работы."
+ gdp_trade_good_flavor.1011.desc: "[tgf_envoy.GetFirstName|U], чьими услугами пользуется [tgf_rival.Custom('GetTgfCompanyWord')|l] [tgf_rival.GetHouse.GetBaseNameNoTooltip], прибывает в поместье с тугим кошельком в руках. Охрана провожает [Select_CString(tgf_envoy.IsFemale, 'её', 'его')] внутрь.\n\n«[tgf_rival.Custom('GetTgfCompanyWord')] [tgf_rival.GetHouse.GetBaseNameNoTooltip] желает знать продавцов [tgf_good.Custom('GetTradeGood')], с которыми вы ведёте дела. Уверяю, мы готовы поторговаться»."
  gdp_trade_good_flavor.1011.a: "Имена — это просто чернила. Плати."
  gdp_trade_good_flavor.1011.b: "Моё преимущество не продаётся."
- # 1012 - A Truce of Traders
+ # 1012 - Truce of Traders
  gdp_trade_good_flavor.1012.t: "Торговое перемирие"
  gdp_trade_good_flavor.1012.desc: "[tgf_ally.GetFirstName|U], как и я, торгует [tgf_good.Custom('GetTradeGood_RU_Inst')|l] в графстве [tgf_source_county.GetNameNoTier]. Каждый сезон мы сбиваем цены, едва не разоряя друг друга. Но в этот раз [Select_CString(tgf_ally.IsFemale, 'она прислала', 'он прислал')] письмо с предложением прекратить эту практику и есть досыта.\n\nОказывается, мир — это тоже товар, который можно купить."
  gdp_trade_good_flavor.1012.a: "Я соглашусь. Мы будем есть досыта."
  gdp_trade_good_flavor.1012.b: "Я могу голодать дольше [Select_CString(tgf_ally.IsFemale, 'неё', 'него')]."
  house_relation_tgf_truce_desc: "[ROOT.Char.GetShortUINameNotMe|U] и [tgf_ally.GetShortUINameNotMe] договорились не сбивать цены."
  house_relation_reason_tgf_truce_desc: "[char.GetShortUINameNotMe|U] и [target_char.GetShortUINameNotMe] договорились не сбивать цены."
- # 1013 - A Private Price
+ # 1013 - Private Price
  gdp_trade_good_flavor.1013.t: "Особая цена"
  gdp_trade_good_flavor.1013.desc: "[tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'прислала', 'прислал')] мне письмо, заверенное своей печатью. «Ты закупаешь [tgf_good.Custom('GetTradeGood_RU_Acc')|l] на моём рынке. Если согласишься покупать его только у меня, то я предложу тебе цены, какие и не снились другим торговцам».\n\nЭксклюзивность — другое название ошейника. Но цены приятные."
  gdp_trade_good_flavor.1013.a: "[Select_CString(tgf_market_holder.IsFemale, 'Её', 'Его')] рынок, моя скидка. По рукам."
  gdp_trade_good_flavor.1013.b: "Я не склонюсь перед чужой мошной."
  # 1014 - Ask the Old Hands
  gdp_trade_good_flavor.1014.t: "Опыт прожитых лет"
- gdp_trade_good_flavor.1014.desc: "К вам [Select_CString(tgf_porter.IsFemale, 'обратилась пожилая грузчица, которая принесла', 'обратился пожилой грузчик, который принёс')] тюк с товаром на склад в графстве [tgf_source_county.GetNameNoTier]. «Прошу прощения, но [tgf_good.Custom('GetTradeGood')|l] — товар непростой, его надо проверять совсем не так». [Select_CString(tgf_porter.IsFemale, 'Она показала', 'Он показал')] как надо: здесь, здесь и здесь.\n\nКак оказалось, бесчисленные перенесённые [tgf_good.Custom('GetTradeGoodUnitPlural')] научили [Select_CString(tgf_porter.IsFemale, 'её', 'его')] многому."
- gdp_trade_good_flavor.1014.desc.livestock: "К вам [Select_CString(tgf_porter.IsFemale, 'обратилась пожилая пастушка, пригнавшая', 'обратился пожилой пастух, пригнавший')] стадо на рынок в графстве [tgf_source_county.GetNameNoTier]. «Прошу прощения, но [tgf_good.Custom('GetTradeGood')|l] — скотина непростая, её надо оценивать совсем не так». [Select_CString(tgf_porter.IsFemale, 'Она показала', 'Он показал')] как надо: здесь, здесь и здесь.\n\nКак оказалось, долгая работа на местном рынке научила [Select_CString(tgf_porter.IsFemale, 'её', 'его')] многому."
- gdp_trade_good_flavor.1014.a: "Вот. Мудрость стоит денег."
+ gdp_trade_good_flavor.1014.desc: "Ко мне подходит старый носильщик, таскающий товары на мой склад во владении [tgf_source_county.GetNameNoTier].\n\n«Вы уж простите, но при таком размещении [tgf_good.Custom('GetTradeGood')] места уходит больше необходимого, да и товары могут упасть при перемещении».\n\nНаша [ROOT.Char.Custom('GetTgfCompanyWord')|l] ещё не привыкла иметь дела с этим товаром, и, возможно, [Select_CString(tgf_porter.IsFemale, 'она права', 'он прав')]?"
+ gdp_trade_good_flavor.1014.desc.livestock: "Ко мне подходит старый погонщик, пригоняющий животных на мой рынок во владении [tgf_source_county.GetNameNoTier].\n\n«Вы уж простите, но при таком обращении вы без [tgf_good.Custom('GetTradeGood')] можете остаться, да и не продадите потом калечных».\n\nНаша [ROOT.Char.Custom('GetTgfCompanyWord')|l] ещё не привыкла иметь дела с этими животными, и, возможно, [Select_CString(tgf_porter.IsFemale, 'она права', 'он прав')]?"
+ gdp_trade_good_flavor.1014.a: "Не хочешь работать на меня?"
  gdp_trade_good_flavor.1014.b: "Продолжай. Я слушаю."
- # 1015 - A Beginner's Mistake
+ # 1015 - Beginner's Mistake
  gdp_trade_good_flavor.1015.t: "Ошибка новичка"
- gdp_trade_good_flavor.1015.desc: "Где-то в графстве [tgf_source_county.GetNameNoTier] уличный торговец пьёт за моё здоровье. Казалось бы, [tgf_good.Custom('GetTradeGood')|l] — совсем простой товар, но цена, которую он с меня содрал, как оказалось, была совершенно непомерной.\n\nЧто ж. Дураки учатся... не быть дураками."
+ gdp_trade_good_flavor.1015.desc: "Я возвращаюсь домой с рынка, заключив неправдоподобно выгодную сделку, и замечаю, что среди товаров очень много некачественных предметов.\n\nТорговец, вероятно, уже сбежал из города с моими деньгами."
  gdp_trade_good_flavor.1015.a: "Дорогой урок — тоже урок."
  gdp_trade_good_flavor.1015.b: "Хватит. На сегодня дела окончены."
- # 1016 - The Merchant's Handbook
+ # 1016 - Merchant's Handbook
  gdp_trade_good_flavor.1016.t: "Справочник торговца"
- gdp_trade_good_flavor.1016.desc.intro: "В одном из ящиков с [tgf_good.Custom('GetTradeGood_RU_Inst')|l] я обнаруживаю завёрнутый в кожу томик"
- gdp_trade_good_flavor.1016.desc.intro_livestock: "Проверяя [tgf_good.Custom('GetTradeGood_RU_Acc')|l] , я обнаруживаю среди упряжи завёрнутый в кожу томик под названием"
- gdp_trade_good_flavor.1016.desc.book_1: "«Практика коммерции»."
- gdp_trade_good_flavor.1016.desc.book_2: "«Книга дорог и рынков»."
- gdp_trade_good_flavor.1016.desc.book_3: "«Зеркало купца»."
- gdp_trade_good_flavor.1016.desc.outro: "Торговец, который нашёл время заполнить его страницы бесчисленными сведениями о мерах, весах и ценах, явно не нуждался во сне.\n\nКто-то потерял своё сокровище. Я им воспользуюсь."
+ gdp_trade_good_flavor.1016.desc.intro: "С последней партией [tgf_good.Custom('GetTradeGood')] мне попалась копия книги"
+ gdp_trade_good_flavor.1016.desc.book_1: "#EMP «Практика коммерции»#!,"
+ gdp_trade_good_flavor.1016.desc.book_2: "#EMP «Книга дорог и рынков»#!,"
+ gdp_trade_good_flavor.1016.desc.book_3: "#EMP «Зеркало купца»#!,"
+ gdp_trade_good_flavor.1016.desc.outro: "аккуратно завёрнутая и запакованная. Внутри лежат краткие заметки о весах, мерах, дорогах и ценах.\n\nОчевидно, кто-то потратил немало времени и сил, ведь в этих записях содержатся все необходимые торговцу сведения."
  gdp_trade_good_flavor.1016.a: "Буду читать до рези в глазах."
  gdp_trade_good_flavor.1016.b: "Редкие книги стоят редких денег."
- # 1017 - The Feel of It
- gdp_trade_good_flavor.1017.t: "Плата за опыт"
- gdp_trade_good_flavor.1017.desc: "На рынке графства [tgf_source_county.GetNameNoTier] один #L [FOUNDER.GetCulture.GetNameNoTooltip|l]ий#! торговец предлагает мне свой товар. [tgf_good.Custom('GetTradeGood_RU_Nom')|U], вроде бы, ничего, вот только [tgf_good.Custom('GetTradeGoodUnit')|l] обычно стоит примерно втрое дешевле. «Ты ведь недавно в этом деле? Вот и плати за опыт».\n\n"
- gdp_trade_good_flavor.1017.desc.livestock: "На рынке графства [tgf_source_county.GetNameNoTier] один #L [FOUNDER.GetCulture.GetNameNoTooltip|l]ий#! торговец показывает мне свой товар. [tgf_good.Custom('GetTradeGood_RU_Nom')|U], вроде бы, ничего, вот только [tgf_good.Custom('GetTradeGoodUnit')|l] обычно стоит примерно втрое дешевле. «Ты ведь недавно в этом деле? Вот и плати за опыт».\n\n"
- gdp_trade_good_flavor.1017.desc.outro: "Дерзко. Правильно, но дерзко."
+ # 1017 - A Local Teacher
+ gdp_trade_good_flavor.1017.t: "Местный учитель"
+ gdp_trade_good_flavor.1017.desc.intro: "Во владении [tgf_source_county.GetNameNoTier] покупатель из числа #L [tgf_seller.GetCulture.GetCollectiveNoun|l]ого#! народа"
+ gdp_trade_good_flavor.1017.desc: "протягивает мне [tgf_good.Custom('GetTradeGoodUnit')] [tgf_good.Custom('GetTradeGood')]."
+ gdp_trade_good_flavor.1017.desc.livestock: "демонстрирует мне образец [tgf_good.Custom('GetTradeGood')]."
+ gdp_trade_good_flavor.1017.desc.outro: "[Select_CString(tgf_seller.IsFemale, 'Она', 'Он')] бессовестно мне ухмыляется.\n\n«Вам это в новинку, не так ли? За определённую мзду я могу многое рассказать о покупке и продаже [tgf_good.Custom('GetTradeGood')]»."
  gdp_trade_good_flavor.1017.a: "Вот тебе монета. Учи меня."
  gdp_trade_good_flavor.1017.b: "Ни за что."
  # 1018 - Wrong Measure
@@ -116,72 +116,77 @@
  gdp_trade_good_flavor.1018.a: "Исправить гири. Все до единой."
  gdp_trade_good_flavor.1018.b: "Разница остается в моём кошельке."
  gdp_trade_good_flavor.1018.c: "Взвесить по местному обычаю и громко сказать об этом."
- # 1019 - Two Goods, One Buyer
+ # 1019 - Marketable Opportunity
  gdp_trade_good_flavor.1019.t: "Два товара, один покупатель"
- gdp_trade_good_flavor.1019.desc: "[tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'прислала', 'прислал')] мне письмо. «Меня интересуют следующие товары: [tgf_good.Custom('GetTradeGood_RU_Nom')] и [tgf_good_b.Custom('GetTradeGood_RU_Nom')]. Только комплектом — одно не имеет смысла без другого».\n\n"
- gdp_trade_good_flavor.1019.desc.generic: "[tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'прислала', 'прислал')] мне письмо. «Меня интересуют следующие товары: [tgf_good.Custom('GetTradeGood_RU_Nom')] и [tgf_good_b.Custom('GetTradeGood_RU_Nom')]. Прошу отправить их в одной партии».\n\n"
- gdp_trade_good_flavor.1019.desc.outro: "Два товара, один покупатель, одна цена. Люблю такую арифметику."
+ gdp_trade_good_flavor.1019.desc.intro: "[tgf_market_holder.GetTitledFirstName] из державы [tgf_market_holder.GetPrimaryTitle.GetNameNoTier] [Select_CString(tgf_market_holder.IsFemale, 'прислала', 'прислал')] мне письмо.\n\n«Вы уже давно являетесь поставщиком [tgf_good.Custom('GetTradeGood')] в мои земли. Не желаете ли стать ещё и поставщиком [tgf_good_b.Custom('GetTradeGood')],"
+ gdp_trade_good_flavor.1019.desc: "раз они так хорошо сочетаются»."
+ gdp_trade_good_flavor.1019.desc.generic: "в следующей доставке»."
+ gdp_trade_good_flavor.1019.desc.outro: "\n\nВозможно, теперь я буду продавать их по более высокой цене?"
  gdp_trade_good_flavor.1019.a: "Продажа комплектом — цена за комплект."
  gdp_trade_good_flavor.1019.b: "Только по отдельности. Деньги сейчас стоят дороже, чем деньги потом."
- # 1020 - The Builder's Rate
+ # 1020 - Builder's Rate
  gdp_trade_good_flavor.1020.t: "Скидка для строителей"
  gdp_trade_good_flavor.1020.desc: "В графстве [tgf_build_county.GetNameNoTier] повсюду поднимаются леса: [tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'затеяла', 'затеял')] грандиозную стройку, материалы для которой поставляю в том числе и я. И сейчас [Select_CString(tgf_market_holder.IsFemale, 'она', 'он')] просит меня продавать такой товар, как [tgf_good.Custom('GetTradeGood_RU_Nom')|l], немного дешевле, пока стены не будут воздвигнуты.\n\nА ведь каждая из этих стен уже наполовину моя."
  gdp_trade_good_flavor.1020.a: "Скидка так скидка."
  gdp_trade_good_flavor.1020.b: "Скидку сделаю. Подарков не будет."
- gdp_trade_good_flavor.1020.c: "Услуга за услугу."
+ gdp_trade_good_flavor.1020.c: "В свою очередь, вырастут и мои цены."
  gdp_trade_good_flavor.1020.d: "Лучший товар я придержу."
  # 1021 - Know the Goods
  gdp_trade_good_flavor.1021.t: "Знай свой товар"
- gdp_trade_good_flavor.1021.desc: "В каждом деле есть свои мастера, которые #EMP продолжают#! учиться всю жизнь. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] — непростая вещь, заслуживающая тщательного изучения. Сегодня вечером я возьму лампу и буду рассматривать лучшие образцы своего товара, пока не кончится масло.\n\nМне надо выяснить, почему мои [tgf_good.Custom('GetTradeGoodUnitPlural')|l] продаются, а чужие — нет."
- gdp_trade_good_flavor.1021.desc.livestock: "В каждом деле есть свои мастера, которые продолжают учиться всю жизнь. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] — непростые животные, заслуживающие тщательного изучения. Сегодня вечером я возьму фонарь и буду исследовать лучших особей из своего стада от зубов до хвоста.\n\nМне надо выяснить, почему мой скот продаётся, в чужой — нет."
- gdp_trade_good_flavor.1021.desc.books: "В каждом деле есть свои мастера, которые #EMP продолжают#! учиться всю жизнь. Сегодня вечером я возьму лампу и буду читать лучшие книги из своих запасов, пока не кончится масло.\n\nМне надо выяснить, почему мои книги продаются, а чужие — нет."
+ gdp_trade_good_flavor.1021.desc.intro: "Наша [ROOT.Char.Custom('GetTgfCompanyWord')|l] давно прославилась контролем над потоками [tgf_good.Custom('GetTradeGood')], но я нередко спрашиваю себя, чем мы отличаемся от конкурентов. Почему наши товары продаются, а их нет?"
+ gdp_trade_good_flavor.1021.desc.livestock: "\n\nПередо мной стоит лучший образец [tgf_good.Custom('GetTradeGood')], что отыскали мои приказчики. Теперь я вижу, что за уникальным товаром мы торгуем."
+ gdp_trade_good_flavor.1021.desc: "\n\nПередо мной лежит [tgf_good.Custom('GetTradeGoodUnit')] [tgf_good.Custom('GetTradeGood')], что принесли мои приказчики. Теперь я вижу, что за уникальным товаром мы торгуем."
  gdp_trade_good_flavor.1021.a: "Это будет мой эталон. С ним я буду сравнивать другие товары."
- gdp_trade_good_flavor.1021.b: "Учиться никогда не поздно."
- # 1022 - A Name for the Trade
+ gdp_trade_good_flavor.1021.b: "Продайте. Мне достаточно увиденного."
+ # 1022 - Trading Names
  gdp_trade_good_flavor.1022.t: "Торговое имя"
  gdp_trade_good_flavor.1022.desc: "В графстве [tgf_source_county.GetNameNoTier] меня уже никто не называет по имени. Достаточно сказать «[tgf_good.Custom('GetTgfGoodNickname')]» — и все сразу понимают, о ком идёт речь. #bold Обо мне.#!\n\nКороли награждают титулами, а рынки — подобными прозвищами, которые ещё надо заслужить."
- gdp_trade_good_flavor.1022.a: "Вульгарно. Полезно, но вульгарно."
+ gdp_trade_good_flavor.1022.a: "[tgf_good.Custom('GetTgfGoodNickname')] — это прозвище будет звучать на каждом рынке."
  gdp_trade_good_flavor.1022.b: "Пускай. Это хорошо для дела."
- # 1023 - A Choke on Supply
+ # 1023 - Few Hands
  gdp_trade_good_flavor.1023.t: "Дефицит поставок"
  gdp_trade_good_flavor.1023.desc: "«Вы скупаете их быстрее, чем мы делаем, — говорит [Select_CString(tgf_foreman.IsFemale, 'смотрительница', 'смотритель')] [tgf_foreman.GetFirstName] из графства [tgf_source_county.GetNameNoTier], пока я наблюдаю, как [tgf_good.Custom('GetTradeGood_RU_Nom')] из моего заказа [tgf_good.Custom('GetTgfGoodMade')]. — Больше работников у меня нет».\n\nРаботники стоят денег, но отказ покупателю может обойтись ещё дороже."
  gdp_trade_good_flavor.1023.a: "Наймите ещё работников. Я заплачу."
  gdp_trade_good_flavor.1023.b: "Иди лучше работать ко мне."
  gdp_trade_good_flavor.1023.c: "Ну-ка, покажи, как это делается."
- # 1024 - Under the Hammer
+ # 1024 - [Good] Auction
  gdp_trade_good_flavor.1024.t: "Продано!"
  gdp_trade_good_flavor.1024.desc: "«[tgf_good.Custom('GetTradeGood_RU_Nom')], [tgf_good.Custom('GetTradeGoodUnitPlural')|l], сорок штук!» [tgf_source_province.Custom('GetRegionalMarketTerm')|U] графства [tgf_source_county.GetNameNoTier], как обычно, шумит. Торги в самом разгаре. [tgf_rival.GetFirstName] из дома [tgf_rival.GetHouse.GetBaseNameNoTooltip] поднимает руку, прежде чем аукционист успевает опустить молоток.\n\n[Select_CString(tgf_rival.IsFemale, 'Она', 'Он')] смотрит на меня с улыбкой, считая, что лот уже у [Select_CString(tgf_rival.IsFemale, 'неё', 'него')] в кармане..."
  gdp_trade_good_flavor.1024.a: "Добавлять по одной монете к [Select_CString(tgf_rival.IsFemale, 'её', 'его')] ставкам."
  gdp_trade_good_flavor.1024.b: "Поднимаем, поднимаем, поднимаем... а вот теперь покупай, [tgf_rival.GetFirstNameNoTooltip]!"
+ gdp_trade_good_flavor.1024.b.flavor: "Когда я с [Select_CString(tgf_rival.IsFemale, 'ней', 'ним')] закончу, [Select_CString(tgf_rival.IsFemale, 'она', 'он')] поймёт, что дороже [tgf_good.Custom('GetTradeGood')] в жизни не [Select_CString(tgf_rival.IsFemale, 'покупала', 'покупал')]."
  gdp_trade_good_flavor.1024.c: "Пусть [Select_CString(tgf_rival.IsFemale, 'она', 'он')] сделает ставку. Я посмотрю, кто выиграет."
  # 1025 - First at the Quay
  gdp_trade_good_flavor.1025.t: "Первые в порту"
- gdp_trade_good_flavor.1025.desc: "«У нас один кран на двадцать судов, — говорит [tgf_docks_boss.GetFirstName], [Select_CString(tgf_foreman.IsFemale, 'начальница', 'начальник')] портовых грузчиков графства [tgf_source_county.GetNameNoTier]. — Кто первым выгрузит товар, тому и решать, почём [tgf_good.Custom('GetTradeGood_RU_Nom')] в этом сезоне. И это можешь быть ты».\n\n[Select_CString(tgf_foreman.IsFemale, 'Она', 'Он')] поднимает руку ладонью вверх."
+ gdp_trade_good_flavor.1025.desc: "«У нас один кран на двадцать судов, — говорит [tgf_docks_boss.GetFirstName], [Select_CString(tgf_docks_boss.IsFemale, 'начальница', 'начальник')] портовых грузчиков графства [tgf_source_county.GetNameNoTier]. — Кто первым выгрузит товар, тому и решать, почём [tgf_good.Custom('GetTradeGood_RU_Nom')] в этом сезоне. И это можешь быть ты».\n\n[Select_CString(tgf_docks_boss.IsFemale, 'Она', 'Он')] поднимает руку ладонью вверх."
  gdp_trade_good_flavor.1025.a: "Цену назначает тот, кто первый высадится с лодки."
  gdp_trade_good_flavor.1025.b: "Тогда я продам свой товар прямо с палубы."
+ gdp_trade_good_flavor.1025.b.flavor: "Мы сможем сэкономить немного денег, поскольку больше не придётся платить рабочим за выгрузку товаров."
  gdp_trade_good_flavor.1025.c: "Пусть другие разгружаются первыми. Посмотрим, что они предложат."
  # 1026 - By the Handful
  gdp_trade_good_flavor.1026.t: "Оптом и в розницу"
  gdp_trade_good_flavor.1026.desc: "«[tgf_good.Custom('GetTgfGoodSmallest')|U] за раз, так покупают бедняки», — говорит [tgf_stallholder.GetFirstName], [Select_CString(tgf_stallholder.IsFemale, 'хозяйка', 'владелец')] лавки на рынке графства [tgf_source_county.GetNameNoTier]. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] уже на месте. [tgf_good.Custom('GetTradeGoodUnit')|U] этого товара превращается у него в сотню крошечных пакетиков, каждый из которых продаётся чуть дороже себестоимости.\n\n«Ты меня снабжаешь, я тебе плачу»."
  gdp_trade_good_flavor.1026.a: "[tgf_good.Custom('GetTradeGoodUnit')|U] высшего качества в любое время. По рукам."
  gdp_trade_good_flavor.1026.b: "Продать им товар по той цене, которую они могут себе позволить."
+ gdp_trade_good_flavor.1026.b.flavor: "Они будут помнить, как щедра наша [ROOT.Char.Custom('GetTgfCompanyWord')|l], и мы сможем выдавить жадных посредников."
  gdp_trade_good_flavor.1026.c: "Забирай всё. Уже заплачено."
  # 1027 - Market Day
  gdp_trade_good_flavor.1027.t: "Рыночный день"
  gdp_trade_good_flavor.1027.desc: "«[tgf_good.Custom('GetTradeGood_RU_Nom')|U]! [tgf_good.Custom('GetTgfGoodLook')|U]! Кому [tgf_good.Custom('GetTradeGood_RU_Nom')|l]?» В графстве [tgf_source_county.GetNameNoTier] рыночный день, а моего зазывалу почти не слышно. А ведь здесь собрались все местные покупатели, да ещё и при деньгах.\n\nЯ хочу, чтобы они отдали эти деньги #EMP мне!#!"
- gdp_trade_good_flavor.1027.a: "Мне нужен лучший зазывала. За любые деньги."
+ gdp_trade_good_flavor.1027.a: "Найдите того, кого выслушают."
  gdp_trade_good_flavor.1027.b: "Не будем терять время. Я пойду [Select_CString(ROOT.Char.IsFemale, 'сама', 'сам')] зазывать клиентов."
  # 1028 - Foreign Coin
  gdp_trade_good_flavor.1028.t: "Чужеземная монета"
  gdp_trade_good_flavor.1028.desc: "[tgf_buyer.GetFirstName], [Select_CString(tgf_buyer.IsFemale, 'клиентка', 'клиент')] из графства [tgf_source_county.GetNameNoTier], хочет заключить сделку: с меня [tgf_good.Custom('GetTradeGood_RU_Nom')|l], с него [tgf_buyer.Custom('GetCurrencyDenominationGlossPlural')|l]. «Монета есть монета», — говорит [Select_CString(tgf_buyer.IsFemale, 'она', 'он')].\n\nЯ соглашаюсь и называю курс обмена. [Select_CString(tgf_buyer.IsFemale, 'Она', 'Он')] сразу же перестаёт улыбаться."
  gdp_trade_good_flavor.1028.a: "Ладно. Серебро есть серебро."
- gdp_trade_good_flavor.1028.b: "Хорошо, но курс будет мой."
+ gdp_trade_good_flavor.1028.a.flavor: "Я продам остатки запасов ради быстрой прибыли, пусть даже придётся срезать цену."
+ gdp_trade_good_flavor.1028.b: "#emp Именно#! это я вам и говорю."
+ gdp_trade_good_flavor.1028.b.flavor: "Я заставлю покупателя с этого момента торговать со мной на более выгодных условиях."
  gdp_trade_good_flavor.1028.c: "Я лучше возьму в уплату товар. [tgf_good_b.Custom('GetTradeGood_RU_Nom')|U] — неплохой вариант."
  # 1029 - Years on the Road
  gdp_trade_good_flavor.1029.t: "Годы на дороге"
  gdp_trade_good_flavor.1029.desc: "«Твои товары, [tgf_good.Custom('GetTradeGood_RU_Nom')], ездят по этой дороге уже три года, — говорит [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], поднимая кубок. — И пока за ними [Select_CString(tgf_trader.IsFemale, 'присматривала', 'присматривал')] я, у тебя ни разу ничего не пропало!»\n\nНа самом деле, пропало целых пять грузов. Но пусть в этот раз [Select_CString(tgf_trader.IsFemale, 'она', 'он')] насладится своим триумфом."
  gdp_trade_good_flavor.1029.a: "Ты отлично поработал!"
- gdp_trade_good_flavor.1029.b: "Пусть это продлится ещё три года."
  gdp_trade_good_flavor.1029.c: "Ты пойдёшь дальше. Намного дальше."
  # 1030 - Watching It Sell
  gdp_trade_good_flavor.1030.t: "Приятные моменты"
@@ -194,13 +199,13 @@
  gdp_trade_good_flavor.1031.a: "С вас деньги, с меня прибыль. Точнее, её часть."
  gdp_trade_good_flavor.1031.b: "Это дело останется семейным."
  gdp_tgf_kept_in_family_unity_desc: "Семейное дело сохранено"
- # 1032 - The Display Room
+ # 1032 - Display of Wealth
  gdp_trade_good_flavor.1032.t: "Зал славы"
  gdp_trade_good_flavor.1032.desc: "«Это что, [tgf_good.Custom('GetTradeGood_RU_Nom')|l]?» — говорит каждый, кто входит в парадный зал моего особняка. Да, это лучший мой товар, [tgf_good.Custom('GetTgfGoodLook')|l]. Он специально выложен там, где его точно заметят.\n\nНикто не уйдёт из моего дома, не зная, чем я торгую."
  gdp_trade_good_flavor.1032.desc.livestock: "«Это что, [tgf_good.Custom('GetTradeGood_RU_Nom')|l]?» — говорит каждый, кто входит в парадный зал моего особняка, осторожно глядя под ноги. Да, это мой лучший товар, [tgf_good.Custom('GetTgfGoodLook')|l], стойла которых устроены на само видном месте.\n\nНикто не уйдёт из моего дома, не узнав, чем я торгую. И не проверив обувь."
  gdp_trade_good_flavor.1032.a: "Пусть смотрят. И рассказывают."
  gdp_trade_good_flavor.1032.b: "Берите, это подарок."
- # 1033 - Keeping Your Hand In
+ # 1033 - Keeping My Hand In
  gdp_trade_good_flavor.1033.t: "Богатый опыт"
  gdp_trade_good_flavor.1033.desc: "Мне написал старый поставщик, с которым мы когда-то вели дела: «[tgf_good.Custom('GetTradeGood_RU_Nom')|U] в этом году — высший сорт. Я отложил для тебя немного, не хочешь купить?»\n\nЭти дела давно остались в прошлом, но в таких товарах, как [tgf_good.Custom('GetTradeGood_RU_Nom')], я по-прежнему разбираюсь. И на этом можно заработать."
  gdp_trade_good_flavor.1033.a: "Написать в ответ. Не стоит терять хватку."
@@ -210,7 +215,8 @@
  gdp_trade_good_flavor.1034.t: "Дорожные заметки"
  gdp_trade_good_flavor.1034.desc: "[Select_CString(tgf_pilgrim.IsFemale, 'Паломница', 'Паломник')] [tgf_pilgrim.GetFirstName], [Select_CString(tgf_pilgrim.IsFemale, 'встреченная', 'встреченный')] мной на постоялом дворе графства [tgf_source_county.GetNameNoTier], достаёт потрёпанную книжицу. «Здесь каждая дорога, каждый трактир и каждый брод отсюда до самого моря. А на полях выписаны все рынки, где хорошо платят за такие товары, как [tgf_good.Custom('GetTradeGood_RU_Nom')]. Могу продать».\n\nМои приказчики так далеко ещё не забирались."
  gdp_trade_good_flavor.1034.a: "Назови свою цену, паломник."
- gdp_trade_good_flavor.1034.b: "Перепишу её за ночь. Утром верну."
+ gdp_trade_good_flavor.1034.a.flavor: "Вы купите [Select_CString(tgf_pilgrim.IsFemale, 'её', 'его')] книгу, чтобы побольше узнать о рынках [tgf_good.Custom('GetTradeGood')] в регионе."
+ gdp_trade_good_flavor.1034.b: "Предложить [Select_CString(tgf_pilgrim.IsFemale, 'ей', 'ему')] работу"
  gdp_trade_good_flavor.1034.c: "Лучше расскажи, что ты [Select_CString(tgf_pilgrim.IsFemale, 'видела', 'видел')] на рынках."
  # 1035 - Talking Shop
  gdp_trade_good_flavor.1035.t: "Деловой разговор"
@@ -218,13 +224,13 @@
  gdp_trade_good_flavor.1035.a: "Обсудим условия за десертом?"
  gdp_trade_good_flavor.1035.b: "Хватит обо мне. Ты вот у кого закупаешься?"
  gdp_trade_good_flavor.1035.c: "Вот, послушай, как мне удалось сколотить своё первое состояние."
- # 1036 - The Packing Floor
+ # 1036 - Packed to Bursting
  gdp_trade_good_flavor.1036.t: "Упаковка"
  gdp_trade_good_flavor.1036.desc: "«Добавим ещё [tgf_good.Custom('GetTradeGoodUnitPlural')] — по трети в каждую телегу, — говорит [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], комментируя процесс погрузки. — Кое-что, конечно, рассыплется по дороге, покупатели будут ворчать. Но большая часть доедет».\n\n«Большая часть» — это хорошо. А «кое-что» — терпимо."
  gdp_trade_good_flavor.1036.a: "Упаковать плотнее. Пусть все щели заполняет прибыль."
  gdp_trade_good_flavor.1036.b: "Упаковать надёжнее. Покупатели будут судить по первой открытой упаковке."
  gdp_trade_good_flavor.1036.c: "Оставить как есть. До сих пор всё было нормально."
- # 1037 - The Market Seal
+ # 1037 - Seal of Approval
  gdp_trade_good_flavor.1037.t: "Рыночная печать"
  # Market sealers, such as the English aulnager who measured and sealed cloth - https://en.wikipedia.org/wiki/Aulnager
  TGF_SEALER_GLOSS: "Специальный чиновник, проверяющий качество товаров и точность мер у торговцев. Проверенные товары он заверяет специальной свинцовой или восковой печатью. За каждую такую печать взимается плата, а продавать ткань и другие товары без неё запрещено во иногих городах."
@@ -237,7 +243,7 @@
  gdp_trade_good_flavor.1038.desc: "«Я знаю купцов, о которых вы никогда не слыхали, из городов, где вы никогда не бывали, — говорит человек с хитрым лицом из таверны в графстве [tgf_source_county.GetNameNoTier], наливая мне чашу, которую я не заказывал. — У вас [tgf_good.Custom('GetTradeGood_RU_Nom')|l], у них деньги, а у меня свой небольшой интерес».\n\nТри стороны. И лишь одна из них получает бесплатный напиток."
  gdp_trade_good_flavor.1038.a: "Найдите их. И возьмите свою долю."
  gdp_trade_good_flavor.1038.b: "Спасибо, я [Select_CString(ROOT.Char.IsFemale, 'сама', 'сам')] найду себе покупателей."
- # 1039 - The Trader's Apprentice
+ # 1039 - [Tradername]'s Apprentice
  gdp_trade_good_flavor.1039.t: "Подмастерье приказчика"
  gdp_trade_good_flavor.1039.desc: "«[Select_CString(tgf_youth.IsFemale, 'Этот парень', 'Эта девчонка')] считает быстрее меня», — говорит [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')], выталкивая вперёд [Select_CString(tgf_youth.IsFemale, 'тощую девицу', 'тощего юнца')] по имени [tgf_youth.GetFirstName]. Едва я успеваю спросить, почём нынче [tgf_good.Custom('GetTradeGood_RU_Nom')|l], [Select_CString(tgf_youth.IsFemale, 'она', 'он')] уверенно называет цены на обоих наших рынках.\n\nУмного ребёнка содержать дорого. Умный ребёнок, работающий на меня, возместит все расходы с лихвой."
  gdp_trade_good_flavor.1039.a: "[tgf_youth.GetFirstNameNoTooltip] останется со мной."
@@ -247,22 +253,20 @@
  # 1040 - Swimming in It
  gdp_trade_good_flavor.1040.t: "Купание в богатстве"
  gdp_trade_good_flavor.1040.desc: "Поздняя ночь. На складе нет никого, кроме меня. Кругом [tgf_good.Custom('GetTgfGoodLook')]. Огромные груды, которые поднимаются выше моей головы. Я зачёрпываю горсть и пропускаю её между пальцев — [tgf_good.Custom('GetTgfGoodSmallest')] за раз.\n\nВ голову закрадывается мысль. А что, если... #EMP нырнуть?#!"
- gdp_trade_good_flavor.1040.desc.precious_metals: "Поздняя ночь. На складе нет никого, кроме меня. Кругом [tgf_good.Custom('GetTgfGoodLook')]. Огромные груды, которые поднимаются выше моей головы.\n\nВ голову закрадывается мысль. А что, если... #EMP нырнуть?#!"
  gdp_trade_good_flavor.1040.a: "Ныряй, как довольная утка!"
  gdp_trade_good_flavor.1040.a.toast: "Жёсткое приземление"
  gdp_trade_good_flavor.1040.b: "Нет. Лучше пересчитать. [tgf_good.Custom('GetTgfGoodSmallest')|U] раз, [tgf_good.Custom('GetTgfGoodSmallest')] два..."
- gdp_trade_good_flavor.1040.b.precious_metals: "Нет. Лучше пересчитать. Слиток раз, слиток два..."
- # 1041 - The First Sale
+ # 1041 - My First Sale
  gdp_trade_good_flavor.1041.t: "Первая продажа"
- gdp_trade_good_flavor.1041.desc: "Я открываю старый сундук и достаю свёрток. Внутри [tgf_good.Custom('GetTradeGood_RU_Nom')|l]. Всего лишь [tgf_good.Custom('GetTgfGoodSmallest')], но это первый товар, который я [Select_CString(ROOT.Char.IsFemale, 'продала', 'продал')] за свою жизнь. Много лет назад я [Select_CString(ROOT.Char.IsFemale, 'выкупила', 'выкупил')] его за двойную цену.\n\nКогда никто не видит, я достаю его и рассказываю, какой долгий путь мы прошли. Каждая заработанная мной монетка — его дитя."
+ gdp_trade_good_flavor.1041.desc: "Я открываю старый сундук и достаю свёрток. Внутри [tgf_good.Custom('GetTgfGoodKeepsake')|l]. Это первый товар, который я [Select_CString(ROOT.Char.IsFemale, 'продала', 'продал')] за свою жизнь. Много лет назад я [Select_CString(ROOT.Char.IsFemale, 'выкупила', 'выкупил')] его за двойную цену.\n\nКогда никто не видит, я достаю его и рассказываю, какой долгий путь мы прошли. Каждая заработанная мной монетка — его дитя."
  gdp_trade_good_flavor.1041.a: "В раму — и повесить на стену."
  gdp_trade_good_flavor.1041.b: "Эта вещица помнит, с чего всё начиналось. За неё наверняка хорошо заплатят."
- # 1042 - Coin Under the Pillow
+ # 1042 - Sleep on It
  gdp_trade_good_flavor.1042.t: "Монеты под подушкой"
  gdp_trade_good_flavor.1042.desc: "У меня появилась новая традиция: перед тем как лечь спать, я кладу под подушку туго набитый кошель и желаю ему спокойной ночи. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] — вот что принесло мне богатство.\n\nНикогда прежде мне не доводилось спать на столь твёрдой — и столь дорогой — подушке."
  gdp_trade_good_flavor.1042.a: "Нет в мире подушки милее этой."
  gdp_trade_good_flavor.1042.b: "Деньги не должны лежать без дела. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] — вот что мне нужно, куплю-ка ещё!"
- # 1043 - Portrait With Coins
+ # 1043 - Portrait of Wealth
  gdp_trade_good_flavor.1043.t: "Портрет с монетами"
  gdp_trade_good_flavor.1043.desc: "«Вы сидите за столом, по одну сторону — [tgf_good.Custom('GetTradeGood_RU_Nom')|l], по другую — монеты, — произносит [Select_CString(tgf_painter.IsFemale, 'художница', 'художник')] [tgf_painter.GetFirstName] и складывает пальцы, словно обрамляя картину; здесь [Select_CString(tgf_painter.IsFemale, 'она', 'он')] проездом, и [tgf_source_county.GetNameNoTier] для [Select_CString(tgf_painter.IsFemale, 'неё', 'него')] — не более чем возможность подзаработать. — Конечно, я нарисую каждую монету, которую вы [Glossary( 'считаете', 'TGF_MONEYLENDER_PORTRAIT_GLOSS' )]».\n\nСчитать — это хорошо. Я уважаю счёт."
  gdp_trade_good_flavor.1043.a: "Прорисуйте каждую монету."
@@ -270,7 +274,7 @@
  gdp_trade_good_flavor.1043.c: "Художник — не то же самое, что клиент."
  # Petrus Christus, A Goldsmith in His Shop (1449) - https://en.wikipedia.org/wiki/A_Goldsmith_in_his_Shop
  TGF_MONEYLENDER_PORTRAIT_GLOSS: "Купцы и менялы нередко заказывали художникам свои портреты, изображающие их за работой, среди монет и весов. В 1449 году Петрус Кристус изобразил ювелира, взвешивающего кольцо для обручённой пары."
- # 1044 - A Purse Too Heavy
+ # 1044 - Heavy Purse
  gdp_trade_good_flavor.1044.t: "Слишком тяжёлый кошель"
  gdp_trade_good_flavor.1044.desc: "«Прикажете привести ещё слугу, [ROOT.Char.Custom('FormOfAddressForLiege')]?» — спрашивает меня [tgf_servant.GetFirstName]. Торговля таким товаром, как [tgf_good.Custom('GetTradeGood_RU_Nom')|l], — прибыльное дело: мой кошель потяжелел настолько, что его вынужден носить слуга.\n\nВозможно, лучше будет погрузить его на телегу."
  gdp_trade_good_flavor.1044.a: "Да. Будете ходить вдвоём — и без спешки."
@@ -297,32 +301,30 @@
  gdp_trade_good_flavor.1047.desc: "[tgf_rival.Custom('GetTgfCompanyWord')|U] семейства [tgf_rival.GetHouse.GetBaseNameNoTooltip] в лице такого человека, как [tgf_rival.GetFirstName], торгует себе в убыток: [tgf_source_county.GetNameNoTier] относительно неблизко, и [tgf_good.Custom('GetTradeGood_RU_Nom')|l] — товар, на доставку которого они тратят больше, чем зарабатывают на его продаже. [Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] в ярости.\n\nМеня же обуревает любопытство. Грех не закупиться по такой цене. Грех вдвойне, если закупаться будет кто-то ещё."
  gdp_trade_good_flavor.1047.a: "Если [tgf_rival.GetFirstNameNoTooltip] предлагает свой товар задёшево — я не стану отказываться."
  gdp_trade_good_flavor.1047.b: "Пусть [tgf_rival.GetFirstNameNoTooltip] торгует в убыток. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] на моих прилавках — другой разговор: я не стану снижать цены."
- # 1048 - Manuscript in a Bale
+ # 1048 - Reading Material
  gdp_trade_good_flavor.1048.t: "Рукопись в кипе"
  gdp_trade_good_flavor.1048.desc: "Чьи-то заботливые руки во владении [tgf_source_county.GetNameNoTier] завернули мой товар — это [tgf_good.Custom('GetTradeGood_RU_Nom')|l], —в страницы старой книги, чтобы уберечь его от сырости. [Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] аккуратно разворачивает «упаковку». «Смотрите, [Glossary( 'книга', 'TGF_HOUSE_OF_WISDOM_GLOSS' )], — даже почти что целая. Кто-то её наверняка хватится».\n\nДеньги уплачены только за товар. Книгу мне отдали бесплатно — и, возможно, её тоже получится продать."
  gdp_trade_good_flavor.1048.a: "Оставлю её себе."
  gdp_trade_good_flavor.1048.b: "Продам её вместе с товаром."
  gdp_trade_good_flavor.1048.c: "Отправлю её обратно во владение [tgf_source_county.GetNameNoTierNoTooltip]."
- # Translation in Baghdad - https://en.wikipedia.org/wiki/House_of_Wisdom
- TGF_HOUSE_OF_WISDOM_GLOSS: "Купцы возили через границу не только товары, но и книги. В багдадском Доме мудрости учёные переводили попавшие к ним труды греческих, персидских и индийских мыслителей на арабский язык. Позднее многие из этих сочинений были переведены с арабского на латынь."
- # 1049 - Merchants From Home
+ # 1049 - Goods from Home
  gdp_trade_good_flavor.1049.t: "Купцы вдали от дома"
  gdp_trade_good_flavor.1049.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] пишет мне из владения [tgf_source_county.GetNameNoTier]: «Здесь есть целый #L [ROOT.Char.GetCulture.GetCollectiveNoun|l]ий#! [Glossary( 'квартал', 'TGF_DIASPORA_GLOSS' )], и каждый в нём скучает по дому. Стоит им только услышать знакомое имя „[ROOT.Char.GetHouse.GetBaseNameNoTooltip]“, как вокруг немедленно собирается толпа».\n\nЗначит, на тоске по родине тоже можно заработать."
  gdp_trade_good_flavor.1049.a: "Будем торговать с ними так же, как торгуем у себя на родине."
  gdp_trade_good_flavor.1049.b: "Пусть их старейший дом войдёт в мою компанию."
  gdp_trade_good_flavor.1049.c: "За знакомые вкусы можно и заплатить."
- # Trade diasporas - https://en.wikipedia.org/wiki/Trade_diaspora
+ # Trade diasporas - https://en.wikipedia.org/wiki/Trading_diaspora
  TGF_DIASPORA_GLOSS: "Оседавшие за границей купцы нередко основывали собственные кварталы: согдийцы селились вдоль Шёлкового пути, венецианцы — в Константинополе, а еврейские торговцы — от Каира до Адена. Через них их земляки на родине вели торговлю с другими странами."
  # 1050 - The Salt Road
  gdp_trade_good_flavor.1050.t: "[tgf_good.GetNameNoTooltip|U] на пути"
- gdp_trade_good_flavor.1050.desc: "Меня знакомят с человеком по имени [tgf_smuggler.GetFirstName] — [Glossary( 'контрабандистом', 'TGF_SMUGGLER_GLOSS' )] из владения [tgf_source_county.GetNameNoTier], хорошо поднаторевшим в науке торговли: [tgf_good.Custom('GetTradeGoodUnit')|l] товара, что лежит сверху на каждой повозке, — хуже всех остальных, описать это зрелище можно только словами «[tgf_good.Custom('GetTgfGoodFlaw')|l]», поэтому сборщики налогов, которых присылает [tgf_market_holder.GetTitledFirstName|l], быстро теряют интерес.\n\n«В половину рыночной цены, — произносит [tgf_smuggler.GetFirstNameNoTooltip]. — Всё, что ниже, — превосходного качества»."
- gdp_trade_good_flavor.1050.a: "Половина — это моя любимая цена."
+ gdp_trade_good_flavor.1050.desc: "Обыскав все закоулки владения [tgf_source_county.GetNameNoTier], я наконец-то нахожу [Select_CString(tgf_smuggler.IsFemale, 'известную разбойницу', 'известного разбойника' )] по имени [tgf_smuggler.GetFirstName]. [Select_CString(tgf_smuggler.IsFemale, 'Эта женщина', 'Этот человек' )] давно промышляет [Glossary( 'контрабандой', 'TGF_SMUGGLER_GLOSS' )], и вступить с [Select_CString(tgf_smuggler.IsFemale, 'ней', 'ним' )] в контакт было очень непросто. [Select_CString(tgf_smuggler.IsFemale, 'Ей', 'Ему' )] известно, как перевезти мой груз [tgf_good.Custom('GetTradeGood')|l] таким образом, чтобы [tgf_market_holder.GetTitledFirstName] и [Select_CString(tgf_market_holder.IsFemale, 'её', 'его' )] сборщики податей ни о чём не пронюхали. Этот способ уже не раз [Select_CString(tgf_smuggler.IsFemale, 'её', 'его' )] выручал.\n\n«Цена [tgf_good.Custom('GetTradeGood')|l] окажется куда выгоднее, если [tgf_market_holder.GetTitleAsNameNoTooltip|l] останется в неведении», — с уверенностью заявляет [tgf_smuggler.GetFirstNameNoTooltip]. [Select_CString(tgf_smuggler.IsFemale, 'Ей', 'Ему' )] явно не впервой этим заниматься."
+ gdp_trade_good_flavor.1050.a: "Дело рискованное, но оно того стоит."
  gdp_trade_good_flavor.1050.a.toast: "Молва разносится"
  gdp_trade_good_flavor.1050.b: "[tgf_market_holder.GetTitledFirstNameNoTooltip] будет [Select_CString(tgf_market_holder.IsFemale, 'благодарна', 'благодарен')] — за твою голову."
  gdp_trade_good_flavor.1050.c: "Мне всегда нужны люди, умеющие обманывать сборщиков налогов."
  # Huang Chao, salt smuggler and rebel - https://en.wikipedia.org/wiki/Huang_Chao
  TGF_SMUGGLER_GLOSS: "Там, где правители облагали товары пошлинами, всегда находились те, кто умел их обходить. Особенно прибыльной была контрабанда соли — товара, облагавшегося налогом почти повсюду. В Китае эпохи Тан контрабандист Хуан Чао даже сумел поднять восстание и захватить столицу — Чанъань."
- # 2001 - A Heavy Harvest
+ # 2001 - A Year of Bounty
  gdp_trade_good_flavor.2001.t: "Небывалые плоды труда"
  gdp_trade_good_flavor.2001.desc: "Из владения [tgf_source_county.GetNameNoTier], откуда ко мне попадает такой товар, как [tgf_good.Custom('GetTradeGood_RU_Nom')|l], поступила весть: #L [tgf_source_culture.GetCollectiveNoun|l]ие#! крестьяне собрали небывалый за последние 20 лет урожай, настолько обильный, что он даже не помещается в амбары.\n\n"
  gdp_trade_good_flavor.2001.desc.livestock: "Из владения [tgf_source_county.GetNameNoTier], откуда ко мне попадает такой товар, как [tgf_good.Custom('GetTradeGood_RU_Nom')|l], поступила весть: #L [tgf_source_culture.GetCollectiveNoun|l]ие#! пастухи взрастили столько скота, сколько здесь не видели за последние 20 лет. Поголовье настолько обильно, что его невозможно ни прокормить, ни поставить в загоны.\n\n"
@@ -330,31 +332,33 @@
  gdp_trade_good_flavor.2001.a: "Пусть празднуют; а мы пока закрепим цены."
  gdp_trade_good_flavor.2001.b: "Нужно отправиться туда и выяснить, как они вырастили такую жатву."
  gdp_trade_good_flavor.2001.b.livestock: "Нужно отправиться туда и выяснить, как они вырастили столько скота."
- # 2002 - The Hunter's Haul
+ # 2002 - Best of the Season
  gdp_trade_good_flavor.2002.t: "Добыча охотников"
- gdp_trade_good_flavor.2002.desc: "«[tgf_good.Custom('GetTgfGoodGatherers')|U] из владения [tgf_source_county.GetNameNoTier] превзошли сами себя, — сообщает [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — [tgf_good.Custom('GetTradeGood_RU_Nom')|U] в таком количестве, сколько собирают за один сезон, да ещё и превосходного качества — и за один раз. Нам уже поступают предложения».\n\nПродать всё без остатка или оставить себе лучшие экземпляры? Такие трудные вопросы мне по душе."
- gdp_trade_good_flavor.2002.a: "Продать всё, пока цена высока."
+ gdp_trade_good_flavor.2002.desc: "[tgf_market.GetShortName] уже давно славится как источник [tgf_good.Custom('GetTradeGood')|l] превосходного качества. Охотники с гордостью приносят домой особенно красивые трофеи, а [tgf_sell_market.GetShortName] обеспечивает надёжный сбыт — покупатели там готовы доплачивать сверху за одно лишь происхождение товара.\n\n[tgf_trader.GetFirstName], мой приказчик на этом торговом пути, неплохо справляется с возросшим спросом. Сегодня [tgf_trader.GetSheHe] [Select_CString(tgf_trader.IsFemale, 'принесла', 'принёс' )] особо выдающийся экземпляр, за который можно выручить серьёзные деньги."
+ gdp_trade_good_flavor.2002.a: "Пусть все знают, что [ROOT.Char.Custom('GetTgfCompanyWord')|l] [ROOT.Char.GetHouse.GetBaseNameNoTooltip] — это знак качества."
+ gdp_trade_good_flavor.2002.a.flavor: "[ROOT.Char.Custom('GetTgfCompanyWord')|U] [ROOT.Char.GetHouse.GetBaseNameNoTooltip] прославится великолепным качеством [tgf_good.Custom('GetTradeGood')]."
  gdp_trade_good_flavor.2002.b: "Лучший экземпляр останется у меня."
- gdp_trade_good_flavor.2002.c: "Заполнить все прилавки! Пусть каждому достанется хоть немного."
- # 2003 - A Rich Vein
+ gdp_trade_good_flavor.2002.c: "Лучше подумать о том, как наладить отношения с охотниками."
+ gdp_trade_good_flavor.2002.c.flavor: "Мы должны поддержать охотничье сообщество."
+ # 2003 - Riches from the Earth
  gdp_trade_good_flavor.2003.t: "Хорошая жила"
- gdp_trade_good_flavor.2003.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] только что [Select_CString(tgf_trader.IsFemale, 'побывала', 'побывал')] на дороге, ведущей во владение [tgf_source_county.GetNameNoTier]; на [Select_CString(tgf_trader.IsFemale, 'её', 'его')] лице играет ухмылка. «Обнаружили новую жилу: обильную, совсем близкую к земле. Все рудокопы уже выстроились в очередь — каждый хочет до неё добраться. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] сегодня дешевле некуда. Вернее, есть куда, — надо лишь выкупить жилу».\n\nЯ не знаю таких жил, которые не дорожали бы стремительно."
- gdp_trade_good_flavor.2003.desc.amber: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] только что [Select_CString(tgf_trader.IsFemale, 'побывала', 'побывал')] на дороге, ведущей во владение [tgf_source_county.GetNameNoTier]; на [Select_CString(tgf_trader.IsFemale, 'её', 'его')] лице играет ухмылка. «Осенние ветры к нам благосклонны: [tgf_good.Custom('GetTradeGood_RU_Nom')|l] на берегу в таком количестве, что все уже высыпали с корзинами. Цены сейчас низки, а будут ещё ниже, если платить сборщикам начнём #EMP мы#!».\n\nНужно успеть воспользоваться щедростью моря."
+ gdp_trade_good_flavor.2003.desc.intro: "Мой приказчик [tgf_trader.GetFirstName] только что [Select_CString(tgf_trader.IsFemale, 'прибыла', 'прибыл')] с рудников [tgf_good.Custom('GetTradeGood')] во владении [tgf_mine_barony.GetNameNoTier].\n\n"
+ gdp_trade_good_flavor.2003.desc.intro.gems: "Мой приказчик [tgf_trader.GetFirstName] только что [Select_CString(tgf_trader.IsFemale, 'прибыла', 'прибыл')] с самоцветных приисков владения [tgf_mine_barony.GetNameNoTier].\n\n"
+ gdp_trade_good_flavor.2003.desc.outro: "«Качество продукции просто невероятное! Буквально на днях там нашли новую жилу, довольно глубокую. Я никогда не [Select_CString(tgf_trader.IsFemale, 'встречала', 'встречал')] [tgf_good.Custom('GetTradeGood')] такой чистоты!» — говорит [tgf_trader.GetFirstNameNoTooltip], открывая шкатулку с доставленными образцами."
  gdp_trade_good_flavor.2003.a: "Выкупить жилу."
- gdp_trade_good_flavor.2003.a.amber: "Заплатить сборщикам."
  gdp_trade_good_flavor.2003.b: "Начать скупать товар, заполоняя каждую повозку."
- # 2004 - Trade Secrets
+ # 2004 - Lucrative Technique
  gdp_trade_good_flavor.2004.t: "Секрет того стоит"
- gdp_trade_good_flavor.2004.desc: "«Новый цвет!» — хвастается [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] и показывает мне образец ткани из владения [tgf_source_county.GetNameNoTier]. Местные красильщики клянутся, что секрет производства знают только они.\n\n"
- gdp_trade_good_flavor.2004.desc.ceramics: "«Новый вид глазури!» — хвастается [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] и показывает мне образец из владения [tgf_source_county.GetNameNoTier]. Местные мастера клянутся, что секрет производства знают только они.\n\n"
- gdp_trade_good_flavor.2004.desc.outro: "Секреты всегда стоят дорого, но за особенно редкие можно и заплатить."
- gdp_trade_good_flavor.2004.a: "Пусть назовут цену. Этим секретом непременно нужно завладеть."
- gdp_trade_good_flavor.2004.b: "Красиво и интересно. А теперь — к другим делам."
- # 2005 - A Matter of Taste
+ gdp_trade_good_flavor.2004.desc: "В последнее время мой приказчик [tgf_trader.GetFirstName] целыми днями пропадает в квартале красильщиков владения [tgf_workshop_barony.GetNameNoTier].\n\nСегодня [tgf_trader.GetSheHe] возвращается в приподнятом настроении и разворачивает передо мной ткани необычного оттенка — [ROOT.Char.Custom('GetComplexColor')]. [Select_CString(ROOT.Char.IsFemale, 'Должна', 'Должен' )] признать, выглядят они весьма эффектно.\n\n«Мы экспериментировали с новыми методами окрашивания!» — возбуждённо объявляет [tgf_trader.GetFirstNameNoTooltip].\nНемного успокоившись, [tgf_trader.GetSheHe] добавляет: «[Select_CString(tgf_trader.IsFemale, 'Уверена', 'Уверен' )], [tgf_sell_market.GetShortName] примет эти ткани на ура»."
+ gdp_trade_good_flavor.2004.desc.ceramics: "Мой приказчик [tgf_trader.GetFirstName] проводит много времени в гончарных лавках владения [tgf_workshop_barony.GetNameNoTier] и почти не уделяет внимания другим делам.\n\nСегодня [tgf_trader.GetSheHe] возвращается и с торжественным видом демонстрирует мне два предмета — покрытые глазурью миску и плитку черепицы, обе [ROOT.Char.Custom('GetComplexColor')]. «Мы улучшили методы глазурования нашей продукции! — с триумфом объявляет [tgf_trader.GetFirstNameNoTooltip]. — [Select_CString(tgf_trader.IsFemale, 'Уверена', 'Уверен' )], [tgf_sell_market.GetShortName] примет этот товар на ура»."
+ gdp_trade_good_flavor.2004.a: "«Мы никому не раскроем эту тайну!»"
+ gdp_trade_good_flavor.2004.b: "Мы поделимся этим секретом с другими красильщиками владения [tgf_workshop_barony.GetNameNoTierNoTooltip]."
+ gdp_trade_good_flavor.2004.b.ceramics: "Мы поделимся новым методом с другими гончарами владения [tgf_workshop_barony.GetNameNoTierNoTooltip]."
+ # 2005 - Tasting the Wares
  gdp_trade_good_flavor.2005.t: "Проба товара"
- gdp_trade_good_flavor.2005.desc: "Каждый купец должен знать свой товар, и [tgf_good.Custom('GetTradeGood_RU_Nom')|l] — не исключение. Каждую партию я пробую на вкус трижды: сначала — из чувства ответственности, затем — чтобы убедиться наверняка, и наконец — просто ради удовольствия. К вечеру вся партия словно растворяется в воздухе.\n\nНевероятно вкусно. [tgf_source_culture.GetName|U] наверняка заплатят мне вдвойне."
- gdp_trade_good_flavor.2005.a: "Вдвойне. Именно что вдвойне."
- gdp_trade_good_flavor.2005.b: "М-м… Ну, ещё штучку, — проверить качество."
+ gdp_trade_good_flavor.2005.desc: "[tgf_seller.GetFirstName] из владения [tgf_source_county.GetNameNoTier] [Select_CString(tgf_seller.IsFemale, 'пригласила', 'пригласил' )] меня к себе в гости — оценить все достоинства [tgf_seller.GetHerHis] [tgf_good.Custom('GetTradeGood')]. Качество и правда недурное — [tgf_seller.GetFirstNameNoTooltip] считает, что [tgf_sell_market.GetShortName] обеспечит [tgf_seller.GetHerHis] продукции бешеный спрос, а покупатели будут готовы заплатить куда больше, чем дают за мой товар сейчас.\n\n[tgf_seller.GetSheHe|U], конечно, [Select_CString(tgf_seller.IsFemale, 'права', 'прав' )]. [tgf_sell_culture.GetName|U] такое с руками оторвут."
+ gdp_trade_good_flavor.2005.a: "«Считайте, что у вас появился новый продавец, [tgf_seller.GetFirstNameNoTooltip]»."
+ gdp_trade_good_flavor.2005.b: "Насладиться вкусом, но от сделки отказаться. Качество [tgf_good.Custom('GetTradeGood')] — далеко не главное в торговле."
  # 2006 - Dress the Part
  gdp_trade_good_flavor.2006.t: "Подобающая одежда"
  gdp_trade_good_flavor.2006.desc: "Хочешь торговать [tgf_good.Custom('GetTradeGood_RU_Inst')|l] — носи [tgf_good.Custom('GetTradeGood_RU_Acc')|l]? Я прибываю на рынок, нарядившись в лучший образец своего товара, и ловлю на себе любопытствующие взгляды.\n\nЯ — лишь посланник. Товар говорит сам за себя."
@@ -366,9 +370,13 @@
  gdp_trade_good_flavor.2006.b: "Я предоставлю слово товару."
  # 2007 - Face Value
  gdp_trade_good_flavor.2007.t: "За чистую монету"
- gdp_trade_good_flavor.2007.desc: "«Новые [tgf_market_holder.Custom('GetCurrencyDenominationGlossPlural')|l] будут с изображением моего лица, — говорит мне [tgf_market_holder.GetTitledFirstName|l]. — Будет там и ваш товар — [tgf_good.Custom('GetTradeGood_RU_Nom')|l]. Мне нужны постоянные поставки по выгодным ценам».\n\nОт одного человека — лицо, от другого — металл. История запечатлеет нас обоих на одной и той же монете."
+ gdp_trade_good_flavor.2007.t_mint: "Чеканные фразы"
+ gdp_trade_good_flavor.2007.desc: "«Я нуждаюсь в регулярных поставках [tgf_good.Custom('GetTradeGood')] для монетного двора. [tgf_top_liege.GetTitledFirstName|U] желает, чтобы отчеканенные там [tgf_market_holder.Custom('GetCurrencyDenominationGlossPlural')] несли [tgf_top_liege.GetHerHis] изображение», — [tgf_market_holder.GetTitledFirstName] показывает новенькую монету. На аверсе отчеканен знакомый профиль.\n\n«Дайте мне хорошую цену, и я надолго это запомню»."
+ gdp_trade_good_flavor.2007.desc_independent: "«Я нуждаюсь в регулярных поставках [tgf_good.Custom('GetTradeGood')] для монетного двора. Отчеканенные там [tgf_market_holder.Custom('GetCurrencyDenominationGlossPlural')] будут нести моё изображение», — [tgf_market_holder.GetTitledFirstName] показывает новенькую монету. На аверсе отчеканен знакомый профиль.\n\n«Дайте мне хорошую цену, и я надолго это запомню»."
+ gdp_trade_good_flavor.2007.desc_mint: "«Я нуждаюсь в регулярных поставках [tgf_good.Custom('GetTradeGood')] для монетного двора. Отчеканенные там [tgf_market_holder.Custom('GetCurrencyDenominationGlossPlural')] должны быть особой чистоты», — нахмурившись, [tgf_market_holder.GetTitledFirstName] показывает новенькую монету.\n\n«Дайте мне хорошую цену, и я надолго это запомню»."
  gdp_trade_good_flavor.2007.a: "Пусть будет по выгодным ценам! Отчеканьте для меня первую монету."
  gdp_trade_good_flavor.2007.b: "Монеты есть монеты. Могу предложить только полную цену."
+ gdp_trade_good_flavor.2007.b.flavor: "Предложить цену повыше."
  gdp_trade_good_flavor.2007.c: "По выгодным ценам? Как будто мне больше нечего делать…"
  # 2008 - Intact
  gdp_trade_good_flavor.2008.t: "В целости"
@@ -382,12 +390,13 @@
  gdp_trade_good_flavor.2009.a: "Война всегда платит наперёд."
  gdp_trade_good_flavor.2009.b: "Сначала — привилегии. В письменном виде."
  gdp_trade_good_flavor.2009.c: "Не забывайте, кто вас вооружает."
- # 2010 - The Guild Knocks
+ # 2010 - Guild Matters
  gdp_trade_good_flavor.2010.t: "Гильдия напоминает о себе"
- gdp_trade_good_flavor.2010.desc: "#L [tgf_source_culture.GetCollectiveNoun|U]ая#! гильдия из владения [tgf_source_county.GetNameNoTier] направила мне весьма вежливое письмо. Её представители недовольны моими ценами, которые ниже гильдейских, и предлагают мне договориться о новой цене, пока никто не пострадал.\n\nГильдии всегда вежливы — но только единожды."
+ gdp_trade_good_flavor.2010.desc: "Вежливо постучавшись, в мою контору во владении [tgf_market_barony.GetNameNoTier] входит [tgf_guildmaster.GetWomanMan] с типично #L [tgf_guildmaster.GetCulture.GetCollectiveNoun|l]ими#! повадками. Поклонившись, [tgf_guildmaster.GetSheHe] представляется как глава местной гильдии [tgf_guildmaster.GetFirstName]. По всему выходит, что за [Select_CString(tgf_guildmaster.IsFemale, 'ней', 'ним' )] стоит #L [tgf_source_county.GetAdjective|l]ая#! [SCOPE.Custom('LocalGuildsLoc')|l]…\n\n«Ваше предприятие подрывает доходы достопочтенных мастеров, чьи интересы я представляю. В силу этого мы требуем, чтобы вы заплатили гильдии компенсацию»."
  gdp_trade_good_flavor.2010.a: "Заплатим пошлину и установим новую цену."
  gdp_trade_good_flavor.2010.b: "Осмелились мне угрожать? Ну пусть попробуют."
- # 2011 - Rulers Set Fashions
+ gdp_trade_good_flavor.2010.b.flavor: "[SCOPE.Custom('LocalGuildsLoc')] ничего от меня не получит!"
+ # 2011 - [TitleName] of Fashion
  gdp_trade_good_flavor.2011.t: "Правители задают моду"
  gdp_trade_good_flavor.2011.desc: "Молва всегда разносится стремительно. [tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'явилась', 'явился')] перед двором во владении [tgf_source_county.GetNameNoTier] в одежде из моей лавки, и теперь [tgf_good.Custom('GetTradeGood_RU_Nom')|l] — мечта половины придворных.\n\nПравители задают моду, а купцы — цену."
  gdp_trade_good_flavor.2011.a: "Нужно рассказать всем, откуда [tgf_good.Custom('GetTradeGood_RU_Nom')|l]."
@@ -398,19 +407,19 @@
  gdp_trade_good_flavor.2012.a: "Надо проверить всё без исключения."
  gdp_trade_good_flavor.2012.a.toast: "Слишком много образцов"
  gdp_trade_good_flavor.2012.b: "Нет. Нельзя прикасаться к товарам."
- # 2013 - A Masterwork Order
+ # 2013 - Masterwork Order
  gdp_trade_good_flavor.2013.t: "Мастерский заказ"
- gdp_trade_good_flavor.2013.desc: "«С вас — [tgf_good.Custom('GetTradeGood_RU_Nom')|l], лучший экземпляр, который только есть, — и оплата мастеру», — произносит [tgf_crafter.GetFirstName]. Вряд ли во всём владении [tgf_source_county.GetNameNoTier] сыщется [tgf_good.Custom('GetTgfGoodCrafter')|l] лучше, чем [Select_CString(tgf_crafter.IsFemale, 'она', 'он')]. — «А я вам сделаю такое, чего ещё никто не видывал».\n\nПока моя жадность раздумывает, гордость уже согласна."
+ gdp_trade_good_flavor.2013.desc: "«С вас — [tgf_good.Custom('GetTradeGood_RU_Nom')|l], лучший экземпляр, который только есть, — и оплата мастеру», — произносит [tgf_crafter.GetFirstName]. Вряд ли во всём владении [tgf_source_county.GetNameNoTier] сыщется [SCOPE.Custom('GetTgfGoodCrafter')|l] лучше, чем [Select_CString(tgf_crafter.IsFemale, 'она', 'он')]. — «А я вам сделаю такое, чего ещё никто не видывал».\n\nПока моя жадность раздумывает, гордость уже согласна."
  gdp_trade_good_flavor.2013.a: "Хорошо, будет вам оплата. Удивите меня."
  gdp_trade_good_flavor.2013.b: "Моим товарам не нужны украшения."
- # 2014 - Their Dish, Our Good
+ # 2014 - Borrowed Flavors
  gdp_trade_good_flavor.2014.t: "Их блюдо — наш товар"
  gdp_trade_good_flavor.2014.desc: "«Только представьте, что они выдумали. [tgf_source_province.Custom('GetTgfLocalDish')|U] — знаете такое блюдо? Так вот: теперь [tgf_good.Custom('GetTradeGood_RU_Nom')|l] с ваших прилавков — добавка в него, — произносит [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], проглатывая кусочек. — [tgf_source_county.GetNameNoTier] теперь только так и готовит. Повара говорят, что это новый способ, а какой был старый, никто уже и не помнит».\n\nЯ даже не знаю, каково на вкус это загадочное блюдо — [tgf_source_province.Custom('GetTgfLocalDish')|l], но меня распирает гордость."
  gdp_trade_good_flavor.2014.a: "Тогда пусть платят мне за возможность готовить новым способом."
  gdp_trade_good_flavor.2014.b: "Ещё повозок! Повара голодают!"
  # 2015 - Paid in Goods
  gdp_trade_good_flavor.2015.t: "Оплата товаром"
- gdp_trade_good_flavor.2015.desc: "«Нам нужно больше денег», — произносит [tgf_spokesperson.GetFirstName]. От имени этого человека говорят [tgf_good.Custom('GetTgfGoodGatherers')|l] владения [tgf_source_county.GetNameNoTier]. У меня же есть встречное предложение: [tgf_good.Custom('GetTradeGood_RU_Nom')|l].\n\n«Вы же сами всё это собираете, — подмечаю я. — Наверняка вам нравится!».\n\nНет, им не нравится."
+ gdp_trade_good_flavor.2015.desc: "«Нам нужно больше денег», — произносит [tgf_spokesperson.GetFirstName]. От имени этого человека говорят [tgf_good.Custom('GetTgfGoodGatherers')|l] владения [tgf_source_county.GetNameNoTier]. У меня же есть встречное предложение: [tgf_good.Custom('GetTradeGood_RU_Nom')|l].\n\n«Вы же сами всё это собираете, — подмечаю я. — Наверняка вам нравится!»\n\nНет, им не нравится."
  gdp_trade_good_flavor.2015.a: "Надо заплатить им. Деньгами."
  gdp_trade_good_flavor.2015.b: "Выделим им часть прибыли."
  gdp_trade_good_flavor.2015.c: "Платить можно и товаром."
@@ -439,7 +448,7 @@
  gdp_trade_good_flavor.2018.c: "Их нужно побыстрее забить."
  # The Cattle Raid of Cooley - https://en.wikipedia.org/wiki/T%C3%A1in_B%C3%B3_C%C3%BAailnge
  TGF_CATTLE_RAID_GLOSS: "Набеги на соседские стада — не только старинная забава, но и серьёзное дело: в ирландском эпосе Táin Bó Cúailnge («Похищение быка из Куалнге») рассказывается о войне, разгоревшейся из-за одного-единственного быка."
- # 2019 - A Dry Court's Thirst
+ # 2019 - Thirst for Profit
  gdp_trade_good_flavor.2019.t: "Обуянный жаждой двор"
  gdp_trade_good_flavor.2019.desc: "«[tgf_market_holder.GetTitledFirstName] и [Select_CString(tgf_market_holder.IsFemale, 'её', 'его')] двор пьют что угодно, но не [tgf_good.Custom('GetTradeGood_RU_Nom')|l], — сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — Кроме того, от этого двора нам поступил заказ: [tgf_good.Custom('GetTradeGoodUnitPlural')|l] нашего, сорок штук. Вот такие странные дела».\n\nОчевидно, вера, которую исповедует [tgf_market_holder.GetFirstNameNoTooltip], [Glossary( 'запрещает пить', 'TGF_ABU_NUWAS_GLOSS' )]. Зато нам ничто не запрещает завышать цену."
  gdp_trade_good_flavor.2019.a: "Напишем на бочках, что внутри уксус."
@@ -449,26 +458,26 @@
  gdp_trade_good_flavor.2019.c: "Не хочу рисковать головой. Найдём другого клиента."
  # Abu Nuwas, wine poet at the Abbasid court - https://en.wikipedia.org/wiki/Abu_Nuwas
  TGF_ABU_NUWAS_GLOSS: "Вино запрещали при многих дворах, но любили почти повсюду. Абу Нувас, придворный поэт халифа Харуна ар-Рашида, посвятил этому напитку несколько поистине великолепных стихотворений."
- # 3001 - A Perfect Wheel
+ # 3001 - Aged to Perfection
  gdp_trade_good_flavor.3001.t: "Идеальный круг"
  gdp_trade_good_flavor.3001.desc: "У самых ворот склада мне в нос ударяет запах выдержанного сыра. Исходящий от головы аромат настолько аппетитный, что носильщики приставили к складу охранника — частично в шутку, частично всерьёз.\n\nПродам сыр — и денег будет столько, что я смогу закатить пир. Оставлю на складе — и пиршество уже готово."
  gdp_trade_good_flavor.3001.a: "Защищайте его до последней капли крови!"
  gdp_trade_good_flavor.3001.b: "Купить и продать можно что угодно, даже совершенство."
- # 3002 - A Famous Complaint
+ # 3002 - A Complaint for the Ages
  gdp_trade_good_flavor.3002.t: "Знаменитая жалоба"
  # The complaint tablet to Ea-nasir, c. 1750 BC - https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-nasir
  TGF_EA_NASIR_GLOSS: "Самой древней из известных письменных жалоб считается глиняная табличка из Ура возрастом три тысячи лет: в письме некий Нанни жалуется на торговца Эа-насира за то, что тот поставил ему медные слитки низкого качества и грубо обращался с его слугой."
- gdp_trade_good_flavor.3002.desc: "[tgf_market_holder.GetTitledFirstName] пишет, что моя медь никуда не годится, а мои слитки чересчур легки. Всё это верно.\n\n«За кого вы меня держите, что относитесь так [Glossary( 'неучтиво', 'TGF_EA_NASIR_GLOSS' )]?».\n\nЯ держу [Select_CString(tgf_market_holder.IsFemale, 'её', 'его')] за хорошего клиента: мне уже заплатили."
+ gdp_trade_good_flavor.3002.desc: "Из владения [tgf_source_county.GetNameNoTier], где я торгую медью, поступает [Glossary( 'жалоба', 'TGF_EA_NASIR_GLOSS' )]. [tgf_market_holder.GetTitledFirstName] утверждает, что мои медные слитки скверного качества и весят меньше обещанного.\n\nКлевета! За что мне такое пренебрежение? В моей меди совсем немного шлака, и она #EMP не настолько#! хрупкая…"
  gdp_trade_good_flavor.3002.a: "Ничего, [Select_CString(tgf_market_holder.IsFemale, 'она', 'он')] ещё ко мне вернётся, как и всегда."
  gdp_trade_good_flavor.3002.a.toast: "Больше никогда"
  gdp_trade_good_flavor.3002.a.toast_good: "Этого было мало"
- gdp_trade_good_flavor.3002.b: "Моя медь превосходного качества. Пусть [Select_CString(tgf_market_holder.IsFemale, 'сама', 'сам')] проверит!"
+ gdp_trade_good_flavor.3002.b: "Пусть открыто испытает нашу медь… выберите слиток получше."
  gdp_trade_good_flavor.3002.b.toast_bad: "Уличение во лжи"
  gdp_trade_good_flavor.3002.b.toast_good: "Проверка пройдена"
  rival_tgf_light_ingots: "[TARGET_CHARACTER.GetShortUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'продали', Select_CString(TARGET_CHARACTER.IsFemale, 'продала', 'продал' ))] [Select_CString(CHARACTER.IsLocalPlayer, 'вам', Concatenate('персонажу ', CHARACTER.GetShortUIName))|l] лёгкие слитки, поклявшись, что они настоящие."
  rival_tgf_light_ingots_corresponding: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'продали', Select_CString(CHARACTER.IsFemale, 'продала', 'продал' ))] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'вам', Concatenate('персонажу ', TARGET_CHARACTER.GetShortUIName))|l] лёгкие слитки, поклявшись, что они настоящие."
  gdp_trade_good_flavor.3002.c: "Лучше будет извиниться и в следующий раз продать хорошие слитки."
- # 3003 - Rent in Pepper
+ # 3003 - Pepper Rent
  gdp_trade_good_flavor.3003.t: "Оплата перцем"
  # Peppercorn rents in medieval England - https://en.wikipedia.org/wiki/Peppercorn_(law)
  TGF_PEPPER_GLOSS: "Перец ценился почти на вес серебра и нередко служил платой за товары и услуги. В Лондоне, согласно изданным около 1000 года законам короля Этельреда, часть пошлины с немецких купцов взималась перцем."
@@ -476,16 +485,14 @@
  gdp_trade_good_flavor.3003.a: "Отныне я принимаю оплату перцем."
  gdp_trade_good_flavor.3003.b: "Оплата — только деньгами, пусть даже придётся вывернуть карманы."
  gdp_trade_good_flavor.3003.c: "Будешь работать на меня, а долг подождёт."
- # 3004 - A Letter Full of Complaints
+ # 3004 - Endless Complaints
  gdp_trade_good_flavor.3004.t: "Письмо с жалобами"
- # The Cairo Geniza merchant letters, famously full of flax grievances - https://en.wikipedia.org/wiki/Cairo_Geniza
- TGF_GENIZA_GLOSS: "Купеческие письма, веками хранящиеся в архивах, — подобно тем, что сохранились в Каирской генизе (хранилище при синагоге, куда складывали ненужные бумаги), — подробно и обстоятельно повествуют о торговле на Средиземноморье, не скрывая обид и претензий. Больше всех жалуются торговцы льном."
  gdp_trade_good_flavor.3004.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] [Select_CString(tgf_trader.IsFemale, 'продала', 'продал')] во владении [tgf_source_county.GetNameNoTier] все тюки льна по выгодной цене. Об этом гласит [Select_CString(tgf_trader.IsFemale, 'её', 'его')] письмо, и это — единственная строчка, радующая глаз. Остальные сорок строк — сплошные жалобы: на сырость, на носильщиков, на покупателей, даже на качество упаковки.\n\nСначала — дело, а жалобы — потом. Так и должно быть, и ни в коем случае не наоборот."
  gdp_trade_good_flavor.3004.a: "О прибыли — всего одна строчка, но её я читаю дважды."
  gdp_trade_good_flavor.3004.b: "Сорок строк полезных советов."
- # 3005 - A Subtlety
+ # 3005 - Sugary Subtlety
  gdp_trade_good_flavor.3005.t: "Тонкость"
- # Sugar sculptures served between feast courses - https://en.wikipedia.org/wiki/Sugar_sculpture
+ # Subtleties, the showpieces served between feast courses - https://en.wikipedia.org/wiki/Entremet
  TGF_SUBTLETY_GLOSS: "Между блюдами на пиру подавали затейливые изделия из сахара и миндальной пасты, призванные поразить гостей: замки, корабли, диковинных зверей… Самые роскошные из них были не столько десертами, сколько политическими заявлениями."
  gdp_trade_good_flavor.3005.desc: "«[tgf_market_holder.GetTitledFirstName] хочет заказать у нас птицу, но не простую: [ROOT.Char.Custom('GetRandomRegionalBird')] из сахара — вот каково [Select_CString(tgf_market_holder.IsFemale, 'её', 'его')] пожелание, — говорит [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — Размером вдвое больше настоящей птицы, и чтобы совсем без перьев. Мы должны управиться к середине лета. Эдакий [Glossary( 'тонкий', 'TGF_SUBTLETY_GLOSS' )] намёк всем пирующим».\n\nСахар когда-нибудь растает, но добрая слава неподвластна времени."
  gdp_trade_good_flavor.3005.a: "Будет сделано. Вдвое больше — значит, вдвое больше."
@@ -493,8 +500,8 @@
  gdp_trade_good_flavor.3005.a.failure: "Кривая птица"
  gdp_trade_good_flavor.3005.b: "За заказ к пиру и цены соответствующие."
  gdp_trade_good_flavor.3005.c: "Я торгую сахаром, а не скульптурами."
- # 3006 - The Swarm
- gdp_trade_good_flavor.3006.t: "Рой"
+ # 3006 - Earning their Keep
+ gdp_trade_good_flavor.3006.t: "Заслуженное жалованье"
  gdp_trade_good_flavor.3006.desc: "Пчёл никто не приглашал — они сами поселились под потолочными балками и теперь безвозмездно производят на моём складе мёд.\n\nБывают в жизни вещи похуже, чем жильцы, расплачивающиеся мёдом. А укусы можно и стерпеть."
  gdp_trade_good_flavor.3006.a: "Бесплатный мёд… Интересно, сколько он будет стоить."
  gdp_trade_good_flavor.3006.a.toast: "Укусили!"
@@ -504,12 +511,12 @@
  gdp_trade_good_flavor.3007.desc: "Одну чашку, чтобы распробовать товар. Потом ещё одну — настолько хороша оказалась первая. К полуночи я успеваю трижды пересчитать все доходы и расходы, а заодно написать два письма, и чувствую себя великолепно.\n\nТо ли груз и впрямь превосходный, то ли эта привычка не из доступных."
  gdp_trade_good_flavor.3007.a: "Каждое утро — по чашке."
  gdp_trade_good_flavor.3007.b: "Угостить чаем всю компанию."
- # 3008 - Before It Turns
+ # 3008 - Spoiled Fruit
  gdp_trade_good_flavor.3008.t: "Пока ещё есть время"
  gdp_trade_good_flavor.3008.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] открывает ящик и морщится: [tgf_good.Custom('GetTradeGood_RU_Nom')|l], похоже, не в том состоянии, которое покупатели сочтут приемлемым. «Проклятый речной туман… Смотрите, какие мягкие. К концу недели останется одна плесень».\n\nСухие фрукты могут храниться годами, влажные — всего несколько дней. Время — деньги."
  gdp_trade_good_flavor.3008.a: "Высушить ещё раз — уже как следует."
  gdp_trade_good_flavor.3008.b: "Пусть ещё побродят. Скажем, что это вино."
- # 3009 - The Midnight Oil
+ # 3009 - Burning the Midnight Olive Oil
  gdp_trade_good_flavor.3009.t: "До глубокой ночи"
  gdp_trade_good_flavor.3009.desc: "Масло в лампе заканчивается раньше, чем я успеваю закончить работу с книгами, и мне приходится жечь собственный товар. [tgf_good.Custom('GetTradeGood_RU_Nom')|U] на продажу? Как бы не так… Не говоря уже о том, что света от моего товара не больше, чем от мутных остатков, которые мы обычно выливаем.\n\nНисколько не ярче. И всё же покупатели платят втрое дороже."
  gdp_trade_good_flavor.3009.a: "Будем продавать так: остатки — для ламп, хорошее масло — на столы."
@@ -517,7 +524,7 @@
  gdp_trade_good_flavor.3009.c: "Пора спать. Маслу тоже нужен отдых."
  # 3010 - In the Blade
  gdp_trade_good_flavor.3010.t: "На корню"
- # Buying grain "in the blade", condemned as usury by medieval canon law - https://en.wikipedia.org/wiki/Usury#Middle_Ages
+ # Naviganti (Gregory IX, Decretals X 5.19.19) - buying below the just price is usury unless the future price is genuinely in doubt - https://www.romanmissal.org/denzinger/p210.html
  TGF_IN_THE_BLADE_GLOSS: "Зерно, купленное «на корню», оплачивали ещё до жатвы, пока оно было неспелым. Цена при этом была значительно ниже той, которую можно было выручить после сбора урожая. Проповедники и знатоки церковного права осуждали такую практику как скрытую форму ростовщичества."
  gdp_trade_good_flavor.3010.desc.condemned: "Проповедники говорят — ростовщичество, счётные книги говорят — скидка."
  gdp_trade_good_flavor.3010.desc.permitted: "Некоторые конфессии говорят — ростовщичество, моя говорит — прозорливость."
@@ -530,50 +537,66 @@
  gdp_trade_good_flavor.3011.a: "Немедленно продать их — так поступило бы моё «я» из прошлого."
  gdp_trade_good_flavor.3011.b: "Упаковать его в дорогу. Просо хорошо хранится."
  gdp_trade_good_flavor.3011.c: "Пересчитать все запасы на складе."
- # 3012 - Polished or Not
+ # 3012 - Polished Rice
  gdp_trade_good_flavor.3012.t: "Шлифовать или нет"
- gdp_trade_good_flavor.3012.desc: "Шлифованный рис отличается белизной и лёгкостью, знать охотно ставит его на столы. Нешлифованный — тяжёлый, бурый, но востребованный повсюду. [Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] хочет знать, что ближе моей купеческой душе.\n\nМоей купеческой душе ближе всего деньги."
+ gdp_trade_good_flavor.3012.desc: "Во владении [tgf_source_county.GetNameNoTier] полно мельниц и лавок, где рис шлифуют, а затем продают втридорога. Чем лучше он отшлифован, тем больше готовы платить покупатели. А вот коричневый рис в шелухе стоит дешевле, но его удобнее перевозить.\n\n[tgf_trader.GetFirstName|U], мой приказчик, [Select_CString(tgf_trader.IsFemale, 'предложила', 'предложил')] и нам вложить средства в местные мельницы."
  gdp_trade_good_flavor.3012.a: "Будем шлифовать. Высшие слои — высокие цены."
  gdp_trade_good_flavor.3012.b: "Будем продавать бурый — дёшево, зато всем сразу."
- gdp_trade_good_flavor.3012.c: "Лучшие зёрна будем шлифовать, остальные — продавать бурыми."
+ gdp_trade_good_flavor.3012.c: "Возможно, удастся найти местного делового партнёра?"
+ gdp_trade_good_flavor.3012.c.flavor: "Вы начинаете продавать часть своего риса в местной лавке, где его шлифуют, хотя большая часть продаётся с шелухой."
  # 3013 - Before the Fast
  gdp_trade_good_flavor.3013.t: "Накануне поста"
- gdp_trade_good_flavor.3013.desc: "«Скоро начинается [tgf_source_faith.Custom('GetTgfFastName')]! — торопливым почерком пишет мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] из владения [tgf_source_county.GetNameNoTier]. — Люди неделями не будут есть мясо, а значит, к концу поста изголодаются по нему, словно звери».\n\nГолодный покупатель никогда не торгуется."
- gdp_trade_good_flavor.3013.desc_ramadan: "«Скоро начинается Рамадан! — торопливым почерком пишет мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] из владения [tgf_source_county.GetNameNoTier]. — Люди будут голодать до заката, а после заката — есть только мясо».\n\nГолодный покупатель никогда не торгуется."
- gdp_trade_good_flavor.3013.a: "Я тоже буду поститься. Мясо подождёт."
- gdp_trade_good_flavor.3013.b: "Засолим мясо и будем ждать голодных толп."
+ gdp_trade_good_flavor.3013.desc: "[tgf_trader.GetFirstName|U], мой приказчик в #L [tgf_source_county.GetAdjective|l]их#! владениях, [Select_CString(tgf_trader.IsFemale, 'обратилась', 'обратился')] ко мне за советом:\n\n«Приближается Великий пост. Вскоре [tgf_source_county.GetAdjectiveNoTooltip|l]ий мясной рынок будет закрыт, а торговлю запретят под угрозой штрафов»."
+ gdp_trade_good_flavor.3013.desc_ramadan: "«Рамадан почти наступил, а с ним начнётся и более строгое регулирование завышенных цен».\n\nХотя днём мясо есть нельзя, в Рамадан спрос на него обычно растёт, поскольку [tgf_market_holder.GetTitleAsNameNoTooltip|l] и богатые жители вечером покупают еду для бедняков."
+ gdp_trade_good_flavor.3013.a: "Попросить, пусть [tgf_market_holder.GetTitleAsNameNoTooltip|l] сделает для нас исключение."
+ gdp_trade_good_flavor.3013.a.flavor: "Вы просите разрешения продавать мясо слабым и больным, избавленным от необходимости поститься."
+ gdp_trade_good_flavor.3013.b: "Воспользуемся этим временем, чтобы откормить скот."
+ gdp_trade_good_flavor.3013.b.flavor: "Вы распорядитесь, чтобы [tgf_trader.GetFirstNameNoTooltip] [Select_CString(tgf_trader.IsFemale, 'занялась', 'занялся' )] скупкой животных, которых затем можно откормить. Под нож они пойдут во время Пасхи."
  gdp_trade_good_flavor.3013.c: "Продадим всё на последнем пиру накануне поста."
+ gdp_trade_good_flavor.3013.c.flavor: "Вы пользуетесь случаем продать всё что есть во время большого пира накануне Великого поста."
+ gdp_trade_good_flavor.3013.a_ramadan: "Мы тоже должны раздать милостыню беднякам на закате!"
+ gdp_trade_good_flavor.3013.a_ramadan.flavor: "Вы сохраните часть мяса на еду для бедных и нуждающихся."
+ gdp_trade_good_flavor.3013.b_ramadan: "Отличное время торговать мясом!"
+ gdp_trade_good_flavor.3013.c_ramadan: "Наверняка ведь можно как-то увеличить цены."
  # 3014 - Look It in the Mouth
  gdp_trade_good_flavor.3014.t: "В зубы всё-таки смотрят?"
- gdp_trade_good_flavor.3014.desc: "[Select_CString(tgf_dealer.IsFemale, 'Торговка', 'Торговец')] лошадьми [tgf_dealer.GetFirstName|U] клянётся всеми правдами и неправдами: «Четыре года, ну никак не больше пяти. Вы только посмотрите, какая масть!». Масть и правда хороша. Вот только зубы мне почему-то стараются не показывать.\n\nМне хорошо известна народная мудрость про дарёного коня. Но этот конь — не дарёный."
- gdp_trade_good_flavor.3014.a: "Откройте ему рот пошире, я хочу осмотреть зубы."
+ gdp_trade_good_flavor.3014.desc: "«Великолепное животное, не так ли? Взгляните на эти большие глаза, на этот изгиб шеи, прямые ноги!»\n\n[tgf_dealer.GetFirstName|U] [Select_CString(tgf_dealer.IsFemale, 'права', 'прав')] — конь великолепен, но при осмотре зубов я понимаю, что про возраст [Select_CString(tgf_dealer.IsFemale, 'она солгала', 'он солгал')], и тут уже как ни нахваливай."
+ gdp_trade_good_flavor.3014.a: "Ты кого надуть пытаешься? Я знаю цену этому коню."
+ gdp_trade_good_flavor.3014.a.flavor: "Вы используете истинный возраст коня, чтобы сбить цену."
  gdp_trade_good_flavor.3014.b: "Да хоть двадцать четыре — этот конь будет моим."
  gdp_trade_good_flavor.3014.c: "Я верю вам на слово — и приглашаю поработать на мою компанию."
- # 3015 - Fatten for Market
+ # 3015 - Grazing Rights
  gdp_trade_good_flavor.3015.t: "Рынок любит тучность"
  gdp_trade_good_flavor.3015.desc: "«Скот весь исхудал в пути, только рёбра торчат, — сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — [tgf_source_county.GetNameNoTier] вряд ли согласится таких купить. Но [tgf_market_holder.GetTitledFirstName|l] говорит, что неподалёку есть хорошее пастбище, как раз для нашей скотины… Хоть, разумеется, и не бесплатно».\n\nЖир — это деньги. И доходы перекроют любые расходы на траву."
  gdp_trade_good_flavor.3015.a: "Заплатим за траву, продадим тучный скот."
  gdp_trade_good_flavor.3015.b: "Даже исхудавших животных ещё можно продать."
+ gdp_trade_good_flavor.3015.b.flavor: "Вы сразу продаёте всех животных, не откармливая их."
  # 3016 - Calfskin for the Scribes
  gdp_trade_good_flavor.3016.t: "Телячья кожа для писарей"
  gdp_trade_good_flavor.3016.desc: "[tgf_chaplain.GetTitledFirstName] — капеллан, над [Select_CString(tgf_market_holder.IsFemale, 'которой', 'которым')] стоит [tgf_market_holder.GetTitledFirstName|l], — осматривает мою дубильню с едва ли не большим вожделением, чем паломник — святыню. «Если эти шкуры хорошенько выскоблить, священные тексты на них сохранятся и через тысячу лет», — произносит [Select_CString(tgf_market_holder.IsFemale, 'она', 'он')].\n\nЦелую тысячу лет? Неплохо для коров."
  gdp_trade_good_flavor.3016.a: "Я подарю вам самые лучшие шкуры."
- gdp_trade_good_flavor.3016.b: "Значит, пускай хранятся. Мы обеспечим вам поставки."
+ gdp_trade_good_flavor.3016.b: "«Я с радостью составлю договор»."
  gdp_trade_good_flavor.3016.c: "Лучше продадим эти шкуры сапожникам."
+ gdp_trade_good_flavor.3016.c.flavor: "Вы решаете, что [tgf_chaplain.GetCouncilTitle|l] не годится для сотрудничества, и уделяете внимание традиционным торговым партнёрам вроде сапожников и сафьянщиков."
  # 3017 - Buying the Clip
  gdp_trade_good_flavor.3017.t: "Скупка руна"
- # Cistercian abbeys selling their wool clip years in advance to Italian and Flemish merchants - https://en.wikipedia.org/wiki/Cistercians
+ # Cistercian abbeys selling their wool clip years in advance - Bell, Brooks and Dryburgh, Interest rates and efficiency in medieval wool forward contracts - https://centaur.reading.ac.uk/20495/1/20495.pdf
  TGF_WOOL_CLIP_GLOSS: "Цистерцианские аббатства загодя продавали итальянским и фламандским купцам годовой настриг шерсти, получая деньги за руно, которое поставляли только через несколько лет. Многие семейства, заключавшие такие сделки, погрязли в долгах."
  gdp_trade_good_flavor.3017.desc: "«[tgf_abbot.GetTitledFirstName] говорит, что [tgf_abbey.GetNameNoTier] может поставить нам шерсть на несколько лет вперёд, — сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — [Glossary( 'Настриженное за годы руно', 'TGF_WOOL_CLIP_GLOSS' )] мы оплатим сейчас, а поставлять его будут постепенно, по мере стрижки. Да, деньги они просят вперёд».\n\nВесьма далеко идущие замыслы. Впрочем, мы, купцы, тоже поднаторели в этой науке."
  gdp_trade_good_flavor.3017.a: "Деньги сейчас — шерсть на годы вперёд."
  gdp_trade_good_flavor.3017.b: "Я предпочитаю скупать уже готовую шерсть."
  # 3018 - The Vegetable Lamb
  gdp_trade_good_flavor.3018.t: "Баранец"
+ gdp_trade_good_flavor.3018.t_finest: "Лучший хлопок"
  # The Vegetable Lamb of Tartary, a medieval legend explaining cotton - https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary
  TGF_VEGETABLE_LAMB_GLOSS: "Среди учёных и путешественников долгое время считалось, будто далеко на востоке произрастало растение с плодами в виде живых ягнят. Они питались растущей вокруг травой, а когда та заканчивалась, умирали вместе с растением. Вероятно, таким образом пытались объяснить происхождение хлопка — волокна, напоминавшего шерсть."
  gdp_trade_good_flavor.3018.desc: "[tgf_buyer.GetFirstName|U] — покупатель во владении [tgf_source_county.GetNameNoTier] — с восторгом вертит в руках пучок хлопка. «Неужели правду говорят, что есть такое растение, которое приносит ягнят, и что они пасутся около этого растения, пока то не засохнет?».\n\nБаранец. Диковинки всегда хорошо продаются."
  gdp_trade_good_flavor.3018.a: "Правда, всё правда. Это очень редкое растение."
  gdp_trade_good_flavor.3018.b: "Нет, просто оно очень пушистое."
+ gdp_trade_good_flavor.3018.desc_finest: "[tgf_buyer.GetFirstName|U] тщательно осматривает мою хлопковую ткань. «Лучше хлопка мне видеть не доводилось. Я знаю, на что он пойдёт».\n\n[Select_CString(tgf_buyer.IsFemale, 'Она словно ушла', 'Он словно ушёл' )] в себя, задумчиво поглаживая муслин."
+ gdp_trade_good_flavor.3018.a_finest: "«Только всё самое лучшее!»"
+ gdp_trade_good_flavor.3018.a.flavor: "Вы продаёте хлопок по более высокой цене"
+ gdp_trade_good_flavor.3018.b_finest: "Лучше сосредоточиться на долгосрочных отношениях во владении [tgf_source_county.GetNameNoTierNoTooltip]."
  # 3019 - Spolia
  gdp_trade_good_flavor.3019.t: "Сполии"
  # Reuse of ancient building stone - https://en.wikipedia.org/wiki/Spolia
@@ -581,106 +604,136 @@
  gdp_trade_good_flavor.3019.desc: "«Из каменоломни больше не привозят камень, — пишет мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] из владения [tgf_source_county.GetNameNoTier]. — Теперь его достают из развалин. Не жалеют ничего: ни колонн, ни резьбы».\n\n[Glossary( 'Сполии', 'TGF_SPOLIA_GLOSS' )]. Старый камень можно продавать по новой цене."
  gdp_trade_good_flavor.3019.a: "За древний камень мы заломим соответствующую цену."
  gdp_trade_good_flavor.3019.b: "Самую красивую резьбу пусть привозят мне."
- # 3020 - The Mast Trunk
+ # 3020 - Tall Order
  gdp_trade_good_flavor.3020.t: "Мачтовое дерево"
  gdp_trade_good_flavor.3020.desc: "«[tgf_market_holder.GetTitledFirstName] говорит, что для местных корабелов нет материала более желанного, чем [tgf_good.Custom('GetTradeGood_RU_Nom')|l], что продаём мы, — сообщает [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName]. — Им нужна не просто древесина: на мачты идут самые длинные и крепкие стволы. Уж эти люди хорошо знают, как редко встречается хорошее дерево».\n\nТорговля редкостями не любит спешки."
- gdp_trade_good_flavor.3020.a: "Лучшее дерево — то, которое пойдёт на мой личный корабль."
- gdp_trade_good_flavor.3020.b: "Продано! Мачты всегда идут нарасхват."
+ gdp_trade_good_flavor.3020.a: "«Хороший товар говорит сам за себя»."
+ gdp_trade_good_flavor.3020.b: "Лучшую древесину стоит использовать только для наших же кораблей…"
  gdp_trade_good_flavor.3020.c: "Пусть подождут. Древесина ещё вырастет в цене."
- # 3021 - The Tent of Smoke
+ # 3021 - Tent of Smoke
  gdp_trade_good_flavor.3021.t: "Дым в шатре"
  gdp_trade_good_flavor.3021.t_bhang: "Чашка бханга"
  gdp_trade_good_flavor.3021.t_hashish: "Сладость за закрытыми дверями"
  # Herodotus on the Scythians throwing hemp seed on hot stones in closed tents - https://en.wikipedia.org/wiki/History_of_cannabis
  TGF_HEMP_TENT_GLOSS: "Геродот писал, что скифы бросали семена конопли на раскалённые камни в закрытых войлочных шатрах и затем с упоением вдыхали дым. Этот обычай ещё долгое время сохранялся среди степных народов."
  gdp_trade_good_flavor.3021.desc: "[Select_CString(tgf_hemp_host.IsFemale, 'Она', 'Он')] бросает семена конопли на раскалённые камни шатра, и в воздух вздымаются клубы дыма. «[Glossary( 'Вдыхай', 'TGF_HEMP_TENT_GLOSS' )] полной грудью, купец. А дела обсудим после этого».\n\nЭто, разумеется, исключительно деловая традиция."
- # Bhang among the five sacred plants of the Atharvaveda - https://en.wikipedia.org/wiki/Bhang
+ # Bhang among the five sacred plants of the Atharvaveda - https://en.wikipedia.org/wiki/Cannabis_in_India
  TGF_HEMP_BHANG_GLOSS: "В «Атхарваведе» бханг — одно из пяти священных растений. Его листья растирают с молоком, топлёным маслом и пряностями, приготовляя напиток для празднеств и подношений Шиве."
  gdp_trade_good_flavor.3021.desc_bhang: "[Select_CString(tgf_hemp_host.IsFemale, 'Она', 'Он')] перетирает листья конопли с молоком и пряностями и подаёт мне чашку получившегося напитка. «Выпей нашего [Glossary( 'бханга', 'TGF_HEMP_BHANG_GLOSS' )], купец. На празднествах его пьют все. Значит, и ты тоже».\n\nОтказаться — значит нанести оскорбление и потерять деньги."
  # Hashish in Ayyubid and Mamluk Egypt and Syria - https://en.wikipedia.org/wiki/History_of_cannabis
  TGF_HEMP_HASHISH_GLOSS: "В XII веке в Египте и Сирии получил распространение гашиш — вещество из смолы конопли, которое добавляли в пищу, в том числе в сладости. Некоторые суфии восхваляли этот наркотик и утверждали, что употребление гашиша — лёгкий способ достигнуть экстаза, в то время как правоведы осуждали его употребление, а правители даже приказывали сжигать конопляные поля."
+ gdp_trade_good_flavor.3021.desc_hashish.intro_hemp: "«О да, из пеньки можно делать отличные верёвки, — смеётся [tgf_hemp_host.GetTitledFirstName] из владения [tgf_source_county.GetNameNoTier]. — Но из этих трав можно добывать кое-что поинтереснее».\n\n"
+ gdp_trade_good_flavor.3021.desc_hashish.intro_medicaments: "«О да, из лекарств выходят отличные припарки, — смеётся [tgf_hemp_host.GetTitledFirstName] из владения [tgf_source_county.GetNameNoTier]. — Но из этих трав можно добывать кое-что поинтереснее».\n\n"
  gdp_trade_good_flavor.3021.desc_hashish: "[Select_CString(tgf_hemp_host.IsFemale, 'Она', 'Он')] закрывает дверь и аккуратно снимает обёртку со сладости из спрессованной конопляной смолы. «Гляди, купец: это [Glossary( 'гашиш', 'TGF_HEMP_HASHISH_GLOSS' )]. Правоведы не любят его. Но правоведов здесь с нами нет».\n\nГрубо будет отказывать покупателю."
  gdp_trade_good_flavor.3021.desc.intro: "«Как-как? [tgf_good.Custom('GetTradeGood_RU_Nom')|U]? [tgf_good.Custom('GetTgfHempUse')|U]? — [tgf_hemp_host.GetTitledFirstName|l] разражается громким смехом. — Что вы! Здесь всё-таки [tgf_source_county.GetNameNoTier], совсем другие порядки. Это дело мы употребляем иначе».\n\n"
  gdp_trade_good_flavor.3021.a: "Деловые отношения требуют делового подхода. Передать семена."
  gdp_trade_good_flavor.3021.a_bhang: "Деловые отношения требуют делового подхода. Передать чашку."
+ gdp_trade_good_flavor.3021.a_bhang.flavor: "Вы выпиваете [Glossary( 'бханг', 'TGF_HEMP_BHANG_GLOSS' )] и присоединяетесь к празднику"
  gdp_trade_good_flavor.3021.a_hashish: "Деловые отношения требуют делового подхода. Передать сладости."
+ gdp_trade_good_flavor.3021.a_hashish.flavor: "Вы наслаждаетесь сладостью вместе со своим знакомым."
  gdp_trade_good_flavor.3021.b: "Продадим этот товар. Мне нужно мыслить трезво."
+ gdp_trade_good_flavor.3021.b_bhang: "Я сохраню голову ясной, но узнаю всё, что смогу."
+ gdp_trade_good_flavor.3021.b_bhang.flavor: "Узнать о потребителях [tgf_good.Custom('GetTradeGood')] во владении [tgf_source_county.GetNameNoTier]"
+ gdp_trade_good_flavor.3021.b_hashish: "«Можете показать, как это делается?»"
+ gdp_trade_good_flavor.3021.b_hashish.flavor: "Вы сохраняете ясность ума и узнаёте, как готовить наркотик для покупателей."
  gdp_trade_good_flavor.3021.a.toast_habit: "Новая привычка"
- # 3022 - A Blade From My Best
+ # 3022 - My Best Iron
  gdp_trade_good_flavor.3022.t: "Клинок из лучшего железа"
- gdp_trade_good_flavor.3022.desc: "Кузнец [tgf_smith.GetFirstName] из владения [tgf_source_county.GetNameNoTier] взвешивает на ладони мой слиток железа и ухмыляется: «Дайте мне отборные слитки — и я выкую вам клинок, который будет стоить в десять раз дороже самого железа».\n\nВ десять раз? [Select_CString(tgf_smith.IsFemale, 'Она', 'Он')] знает, с какой стороны подойти к купцу."
+ gdp_trade_good_flavor.3022.desc.merchant: "«Впечатляющее железо! Дайте мне его в достаточном количестве, и я изготовлю вам оружие, которому любой дворянин позавидует».\n\n"
+ gdp_trade_good_flavor.3022.desc.republic: "«Впечатляющее железо! Дайте мне его в достаточном количестве, и я изготовлю вам оружие, которому [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTier] позавидует».\n\n"
+ gdp_trade_good_flavor.3022.desc.outro: "[tgf_smith.GetFirstName], самый прославленный кузнец владения [tgf_source_county.GetNameNoTier], смотрит мне прямо в глаза, опуская один из слитков, привезённых мной в [Select_CString(tgf_smith.IsFemale, 'её', 'его' )] лавку из шахт владения [tgf_supplier_market.GetShortName]."
  gdp_trade_good_flavor.3022.a: "Вот вам слитки. Докажите, что это не пустые слова."
  gdp_trade_good_flavor.3022.b: "Научите меня распознавать хорошие слитки."
- # 3023 - The Lapidary's Claim
+ # 3023 - Medicinal Value
  gdp_trade_good_flavor.3023.t: "Заверения огранщика"
  # Medieval lapidaries, books on the powers of stones - https://en.wikipedia.org/wiki/Lapidary
  TGF_LAPIDARY_GLOSS: "Огранщики занимались не только шлифовкой и обработкой драгоценных камней, но также изучением лапидариев — книг, в которых описываются тайные свойства различных минералов: например, сапфиру приписывали способность защищать от яда, а аметисту — от опьянения."
  gdp_trade_good_flavor.3023.desc: "[tgf_lapidary.GetFirstName|U] — [Glossary( 'огранщик', 'TGF_LAPIDARY_GLOSS' )] из владения [tgf_source_county.GetNameNoTier] — внимательно рассматривает на свету один из моих самоцветов. «Будете носить этот камень — и [ROOT.Char.Custom('GetTgfAilment')|l] вам не грозит. Так сказано в книгах».\n\nЖаль, что в книгах ничего не сказано о цене, — по крайней мере, пока."
  gdp_trade_good_flavor.3023.a: "За такое заявление можно запросить соответствующие деньги."
  gdp_trade_good_flavor.3023.b: "Приглашаю работать на мою компанию. Книги возьмите с собой."
- gdp_trade_good_flavor.3023.c: "Не стану спорить с книгами."
- # 3024 - The Gentleman's Stone
+ gdp_trade_good_flavor.3023.c: "«Я могу поручиться только за красоту»."
+ # 3024 - Passing for Jade
  gdp_trade_good_flavor.3024.t: "Джентльменский камень"
- gdp_trade_good_flavor.3024.desc: "[tgf_connoisseur.GetFirstName|U] превосходно разбирается в разновидностях нефрита. [Select_CString(tgf_connoisseur.IsFemale, 'Она', 'Он')] постукивает разложенными на прилавке камушками по зубам, прислушивается к звуку, два камня откладывает в сторону. «Мыльный камень. Очень хороший». Остальные удостаиваются лишь одобрительного кивка.\n\nЗнаток, способный отличить подделку, стоит даже дороже подлинного камня."
+ gdp_trade_good_flavor.3024.desc.intro: "Я с изумлением наблюдаю за тем, как [tgf_connoisseur.GetFirstName] осматривает мой нефрит. [Select_CString(tgf_connoisseur.IsFemale, 'Она', 'Он' )] тщательно рассматривает каждый камешек, поднося вплотную к огню своей масляной лампы."
+ gdp_trade_good_flavor.3024.desc.teeth: "Затем [Select_CString(tgf_connoisseur.IsFemale, 'она', 'он' )] постукивает каждым камнем по зубам, тщательно прислушиваясь.\n\n"
+ gdp_trade_good_flavor.3024.desc.stone: "Затем [Select_CString(tgf_connoisseur.IsFemale, 'она', 'он' )] осторожно постукивает камешками друг о друга, тщательно прислушиваясь.\n\n"
+ gdp_trade_good_flavor.3024.desc.outro: "«Эти хорошие, — объявляет [Select_CString(tgf_connoisseur.IsFemale, 'она', 'он' )], — но вот эти два как из жировика». [Select_CString(tgf_connoisseur.IsFemale, 'Она', 'Он' )] подталкивает два из моих камней обратно ко мне."
  gdp_trade_good_flavor.3024.a: "Разбить подделки. Назвать поставщика."
+ gdp_trade_good_flavor.3024.a.flavor: "Заново договориться с поставщиком на рынке [tgf_supplier_market.GetShortName]."
  gdp_trade_good_flavor.3024.b: "Приглашаю работать на мою компанию. У вас острый глаз."
- gdp_trade_good_flavor.3024.c: "Научите и меня этому приёму с постукиванием."
+ gdp_trade_good_flavor.3024.b.flavor: "Сделать предложение, которое [tgf_connoisseur.GetFirstName] вряд ли сможет отклонить."
+ gdp_trade_good_flavor.3024.c: "«Обучите меня своим секретам!»"
  # 3025 - Porcelain Ballast
  gdp_trade_good_flavor.3025.t: "Фарфоровый балласт"
- gdp_trade_good_flavor.3025.desc: "[Select_CString(tgf_trader.IsFemale, 'Моя приказчица', 'Мой приказчик')] [tgf_trader.GetFirstName] весьма [Select_CString(tgf_trader.IsFemale, 'довольна', 'доволен')] [tgf_trader.GetFirstName] собой: «Кораблю был нужен балласт, а [tgf_good.Custom('GetTradeGoodUnitPlural')|l] — как раз достаточно тяжёлый груз. Капитан почти ничего с нас не взял».\n\nНет ничего лучше груза, который платит сам за себя."
+ gdp_trade_good_flavor.3025.desc: "[tgf_sea_zone.GetName] плещется перед моими глазами, а [tgf_trader.GetFirstName] хитро смотрит на меня. «В таких плаваниях можно почти забыть про балласт, если правильно уложить фарфор».\n\n[ROOT.Char.Custom('GetTgfCulturalTradeShipIndefinite')|U] такого типа легко может вместить дополнительный груз, если свести прочий балласт к минимуму. А поскольку фарфор тяжёлый и водостойкий, его часто хранят в нижней части корабля…"
  gdp_trade_good_flavor.3025.a: "Вложим сэкономленные деньги в следующую партию груза."
- gdp_trade_good_flavor.3025.b: "Научиться применять груз в качестве балласта."
- # 3026 - The Sap Bites
+ gdp_trade_good_flavor.3025.b: "Нет, нельзя рисковать повредить товар."
+ gdp_trade_good_flavor.3025.b.flavor: "Главное — сохранить фарфор в идеальном состоянии."
+ # 3026 - Hands Off
  gdp_trade_good_flavor.3026.t: "Жгучий сок"
  # Urushi lacquer curing - https://en.wikipedia.org/wiki/Lacquerware
  TGF_LACQUER_CURE_GLOSS: "Лак не высыхает на открытом воздухе. Каждый слой древесной смолы (на хорошее изделие их наносят десятки) должен несколько дней застывать в тёплом влажном помещении. Не затвердевшая смола при соприкосновении с кожей вызывает волдыри."
- gdp_trade_good_flavor.3026.desc: "Новые [tgf_good.Custom('GetTradeGoodUnitPlural')|l] с лаковыми изделиями прибыли ещё до того, как успел [Glossary( 'застыть', 'TGF_LACQUER_CURE_GLOSS' )] последний слой. Поверхность выглядит безупречно: блеск глубокий и ровный — так обычно блестит море. Рука сама тянется проверить, затвердел ли лак.\n\nМастера предупреждают, что смола обжигает кожу. Мне кажется, что они преувеличивают."
- gdp_trade_good_flavor.3026.a: "Построим помещение с высокой влажностью, чтобы лак затвердевал как следует."
+ gdp_trade_good_flavor.3026.desc: "«А здесь лежат самые новые наши изделия», — [tgf_lacquer_master.GetFirstName] проводит меня по мастерской, где изготавливают лаковые изделия, которыми я торгую на рынке [tgf_market.GetShortName].\n\nОни великолепны. На ближайшем ко мне столе лежит несколько небольших шкатулок, отливающих благородным блеском.\n«Обратите внимание, пока они ещё не [Glossary( 'отвердели', 'TGF_LACQUER_CURE_GLOSS' )], древесный сок жжётся. Мы всегда выдерживаем наши изделия перед продажей»."
+ gdp_trade_good_flavor.3026.a: "«Я возьму их сейчас, выдержка пройдёт при перевозке»."
+ gdp_trade_good_flavor.3026.a.flavor_ship: "Вы забираете шкатулки, чтобы они выдерживались уже на борту одного из ваших кораблей."
+ gdp_trade_good_flavor.3026.a.flavor: "Вы забираете шкатулки, чтобы они выдерживались уже в одной из ваших повозок."
  gdp_trade_good_flavor.3026.b: "Коснусь только разок, чтобы убедиться наверняка."
+ gdp_trade_good_flavor.3026.b.flavor: "Вы ощущаете полировку на шкатулках. Ваши пальцы чувствуют работу мастеров."
  gdp_trade_good_flavor.3026.b.toast_rash: "Жгучий лак"
  gdp_trade_good_flavor.3026.c: "Пусть затвердевает. В таких вещах спешка противопоказана."
+ gdp_trade_good_flavor.3026.c.flavor: "Уйти и забрать шкатулки, когда они уже будут готовы."
  # 3027 - Reading Stones
  gdp_trade_good_flavor.3027.t: "Камни для чтения"
- gdp_trade_good_flavor.3027.desc.intro: "[tgf_glassmaker.GetFirstName] — мастер стекольных дел из владения [tgf_source_county.GetNameNoTier] — кладёт на мою счётную книгу два прозрачных гладких камушка, и мелкие цифры тут же увеличиваются прямо на глазах, обретая чёткость и цвет. «Это, друг мой, хорошее средство для стариков — или просто уставших».\n\n"
- gdp_trade_good_flavor.3027.desc.old_eyes: "И старость, и усталость, — мои постоянные спутники. Впервые за много лет я могу разглядеть надписи мелкими буквами."
- gdp_trade_good_flavor.3027.desc.young_eyes: "Старость и усталость — не мой удел. Но теперь я могу разглядеть надписи мелкими буквами."
+ gdp_trade_good_flavor.3027.desc.intro: "[tgf_glassmaker.GetFirstName], [Select_CString(tgf_glassmaker.IsFemale, 'одна', 'один')] из стеклодувов владения [tgf_source_county.GetNameNoTier], [Select_CString(tgf_glassmaker.IsFemale, 'попросила', 'попросил')] меня о встрече. Когда [Select_CString(tgf_glassmaker.IsFemale, 'она', 'он')] входит в мой кабинет, я замечаю, что при себе у [Select_CString(tgf_glassmaker.IsFemale, 'неё', 'него')] маленькая коробочка.\n\n«У меня есть при себе кое-что, что может показаться вам интересным, [ROOT.Char.GetTitledFirstName]», — [Select_CString(tgf_glassmaker.IsFemale, 'она', 'он')] укладывает два полированных куска стекла поверх документов на моём столе. Внезапно буквы становятся крупнее и резче."
+ gdp_trade_good_flavor.3027.desc.old_eyes: "«От этой штучки будет немало проку для старых глаз»."
+ gdp_trade_good_flavor.3027.desc.young_eyes: "«От этой штучки будет немало проку для усталых глаз»."
  gdp_trade_good_flavor.3027.a: "Дайте два. И заверните получше."
- gdp_trade_good_flavor.3027.b: "Пусть [tgf_market_holder.GetTitledFirstNameNoTooltip|l] получит пару таких."
+ gdp_trade_good_flavor.3027.a.old_eyes: "Мне это пригодится, хотя лет мне не так уж и много."
+ gdp_trade_good_flavor.3027.b: "«Я возьму две пары»."
+ gdp_trade_good_flavor.3027.b.flavor: "Пусть [tgf_market_holder.GetTitledFirstNameNoTooltip|l] получит пару таких камней."
  gdp_trade_good_flavor.3027.c: "Мне нужны не сами камни, а их тайна."
- # 3028 - Feast-Day Prices
+ gdp_trade_good_flavor.3027.c.flavor: "Вы просите, чтобы [tgf_glassmaker.GetFirstName] подробнее [Select_CString(tgf_glassmaker.IsFemale, 'рассказала', 'рассказал' )] о принципе работы линз и способах их изготовления."
+ # 3028 - Holy Profits
  gdp_trade_good_flavor.3028.t: "Цены в праздничный день"
- gdp_trade_good_flavor.3028.desc.christian: "«Скоро церковные праздники, — сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], только что [Select_CString(tgf_trader.IsFemale, 'вернувшаяся', 'вернувшийся')] из владения [tgf_source_county.GetNameNoTier]. — Каждый хочет благовония, достойные волхвов. И никто не станет считать деньги, когда речь об алтарях».\n\n"
- gdp_trade_good_flavor.3028.desc: "«Скоро церковные праздники, — сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], только что [Select_CString(tgf_trader.IsFemale, 'вернувшаяся', 'вернувшийся')] из владения [tgf_source_county.GetNameNoTier]. — Каждый хочет благовония, достойные величайших святых. И никто не станет считать деньги, когда речь об алтарях».\n\n"
- gdp_trade_good_flavor.3028.desc.outro: "Покупатели, не считающие деньги, — поистине дар от [ROOT.Char.GetFaith.HighGodNamePossessive]."
+ gdp_trade_good_flavor.3028.desc: "Нечасто мне доводилось видеть, чтобы [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName] [Select_CString(tgf_trader.IsFemale, 'была настолько довольна', 'был настолько доволен')] собой. [Select_CString(tgf_trader.IsFemale, 'Она', 'Он')] красноречиво смотрит на стоящую передо мной внушительную шкатулку, в которой лежат [tgf_coin_char.CustomFixedRandom('GetLocalCurrencyDenominationGlossPlural')].\n\n«[tgf_source_faith.HouseOfWorshipPlural|U] владения [tgf_festival_location.GetNameNoTier] готовятся к тому, что скоро начнётся [tgf_source_faith.Custom('GetTgfFestivalName')]. [tgf_source_faith.Custom('GetTgfEveryShrine')] скупает у нас все благовония»."
  gdp_trade_good_flavor.3028.a: "Немного благовоний я зажгу и у себя — в честь праздника."
  gdp_trade_good_flavor.3028.b: "Первую партию мы предоставим храму — естественно, за деньги."
  gdp_trade_good_flavor.3028.c: "Праздничным дням — праздничные цены."
+ gdp_trade_good_flavor.3028.d: "«Нужно присоединиться и получше узнать покупателей»."
+ gdp_trade_good_flavor.3028.d.flavor: "Вы проводите время во владении [tgf_festival_location.GetNameNoTier], изучаете церемонии и применение благовоний."
  # 3029 - Theriac
  gdp_trade_good_flavor.3029.t: "Териак"
  # Theriac, the medieval cure-all of dozens of ingredients - https://en.wikipedia.org/wiki/Theriac
  TGF_THERIAC_GLOSS: "Знаменитое снадобье, считавшееся лекарством от всех болезней. Его готовили из десятков ингредиентов (в том числе мяса гадюки и опиума), а затем выдерживали несколько лет. Врачи прописывали териак при отравлениях, чуме и множестве других недугов."
  gdp_trade_good_flavor.3029.desc: "[tgf_apothecary.GetFirstName|U] — аптекарь из владения [tgf_source_county.GetNameNoTier] — присылает мне письмо; от бумаги пахнет душистыми травами. «Ваш товар — как раз то, что мне нужно для приготовления [Glossary( 'териака', 'TGF_THERIAC_GLOSS' )]. От отравлений, чумы и прочих хворей!».\n\nПомогает ли это снадобье на самом деле — не моя забота. Моя забота — продать товар."
- gdp_trade_good_flavor.3029.a: "Начать варить териак и продавать его покупателям на торговых путях."
- gdp_trade_good_flavor.3029.b: "Вы получите свои 64 ингредиента — и все от меня."
- gdp_trade_good_flavor.3029.c: "Напишите мне рецепт и сварите пробную дозу."
+ gdp_trade_good_flavor.3029.a: "«Возможно, стоит договориться о сотрудничестве?»"
+ gdp_trade_good_flavor.3029.a.flavor: "[tgf_apothecary.GetFirstName] поступает к вам на службу, чтобы изготавливать териак, который вы сможете продавать параллельно продаже [tgf_good.Custom('GetTradeGood')]."
+ gdp_trade_good_flavor.3029.b: "Хорошего покупателя я узнаю с первого взгляда."
+ gdp_trade_good_flavor.3029.b.flavor: "[tgf_apothecary.GetFirstName] получает от вас все необходимые ингредиенты."
+ gdp_trade_good_flavor.3029.c: "Наша [ROOT.Char.Custom('GetTgfCompanyWord')|l] только выиграет от такого сотрудника."
+ gdp_trade_good_flavor.3029.c.flavor: "[tgf_apothecary.GetFirstName] поступает к вам на службу, чтобы заботиться о вашем здоровье."
  # 3030 - No Paper for Charters
  gdp_trade_good_flavor.3030.t: "Указы не на бумаге"
- # Frederick II forbidding paper for public documents in the Kingdom of Sicily, 1231 - https://en.wikipedia.org/wiki/History_of_paper
+ # Constitutions of Melfi (1231), Title LXXX - public documents by notaries, on parchment only - https://archive.org/details/powell-liber-augustalis
  TGF_PAPER_GLOSS: "В 1231 году император Фридрих II запретил нотариусам Сицилийского королевства составлять официальные документы на бумаге, посчитав её недостаточно прочной. Для этого годился только пергамент."
  gdp_trade_good_flavor.3030.desc: "«[tgf_market_holder.GetTitledFirstName] [Select_CString(tgf_market_holder.IsFemale, 'учудила', 'учудил')]: [Select_CString(tgf_market_holder.IsFemale, 'её', 'его')] писцам больше нельзя [Glossary( 'составлять документы и указы на бумаге', 'TGF_PAPER_GLOSS' )], — с нескрываемым презрением сообщает мне [Select_CString(tgf_trader.IsFemale, 'моя приказчица', 'мой приказчик')] [tgf_trader.GetFirstName], только что [Select_CString(tgf_trader.IsFemale, 'вернувшаяся', 'вернувшийся')] из владения [tgf_source_county.GetNameNoTier]. — Отныне — только на пергаменте. Монахам подражают, что ли?..».\n\nНичего. Каждое постановление можно оспорить."
  gdp_trade_good_flavor.3030.a: "Оспорим это нововведение. За бумагой будущее."
  gdp_trade_good_flavor.3030.a.success: "Канцелярия переходит на бумагу"
  gdp_trade_good_flavor.3030.a.failure: "Канцелярия продолжает пользоваться пергаментом"
  gdp_trade_good_flavor.3030.b: "Значит, будем продавать им пергамент."
- gdp_trade_good_flavor.3030.c: "Значит, я узнаю, что им действительно нужно."
+ gdp_trade_good_flavor.3030.b.flavor: "Вы начинаете задумываться о торговле пергаментом."
+ gdp_trade_good_flavor.3030.c: "Наймём любых изготовителей бумаги, от которых [Select_CString(tgf_market_holder.IsFemale, 'отказалась', 'отказался')] [tgf_market_holder.GetTitleAsNameNoTooltip|l]."
  # 3031 - Gruit or Hops
  gdp_trade_good_flavor.3031.t: "Грюйт или хмель"
  # Gruit, the herb mixture that flavored ale before hops, often taxed by lords - https://en.wikipedia.org/wiki/Gruit
  TGF_GRUIT_GLOSS: "Смесь трав, например восковника (болотного мирта) и тысячелистника, придававшая вкус пиву и помогавшая ему храниться дольше. Перестала использоваться пивоварами после появления хмеля. Во многих странах право на продажу грюйта принадлежало исключительно правителям — они взимали пошлину с каждой сваренной партии."
  gdp_trade_good_flavor.3031.desc: "«Хмель… — шепчет пивовар [tgf_brewer.GetFirstName] из владения [tgf_source_county.GetNameNoTier], [Select_CString(tgf_brewer.IsFemale, 'заворожённая', 'заворожённый')] видом моих бочек. — На хмель налога нет, а пиво будет храниться месяцами». [tgf_source_county.GetNameNoTier] — печальный край: [tgf_market_holder.GetTitledFirstName|l] взимает налог с каждого пивовара, а также обязывает их покупать свой [Glossary( 'грюйт', 'TGF_GRUIT_GLOSS' )].\n\nЗа прогресс всегда приходится платить."
  gdp_trade_good_flavor.3031.a: "Пусть будет хмель. Отправим его в путь."
+ gdp_trade_good_flavor.3031.a.flavor: "Вы начинаете продавать хмельное пиво, которое варит [tgf_brewer.GetFirstName]."
  gdp_trade_good_flavor.3031.b: "Пусть будет грюйт, как того и желает [tgf_market_holder.GetTitleAsNameNoTooltip|l]."
+ gdp_trade_good_flavor.3031.b.flavor: "От вас [tgf_market_holder.GetTitleAsNameNoTooltip|l] узнаёт, что [tgf_brewer.GetFirstName] изо всех сил избегает уплаты налогов."
  gdp_trade_good_flavor.3031.c: "Отправим немного того и немного сего."
+ gdp_trade_good_flavor.3031.c.flavor: "Вы изучаете, как сделать пиво вкуснее с помощью хмеля и грюйта."
  # 3032 - A Basket of Fruit
  gdp_trade_good_flavor.3032.t: "Корзина фруктов"
  gdp_trade_good_flavor.3032.desc: "[tgf_fruit_province.Custom('get_region_fruit_plural')|U], что произрастают во владении [tgf_source_county.GetNameNoTier], — любимая еда местных жителей: проживающие здесь семьи запасают ароматные плоды целыми корзинами. К сожалению, их редко вывозят дальше соседней деревни.\n\nНо в сушёном виде они продержатся гораздо дольше — и успеют найти покупателя. Я откусываю кусочек и тут же тянусь за счётной книгой."

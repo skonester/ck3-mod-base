@@ -1,6 +1,5 @@
 ﻿l_english:
- # Character memories raised by the secular-faith flavor events.
- # Owner = the ruler who remembers; participant role names match the type definitions.
+ # Memories from the secular faith flavor events, owned by the ruler who remembers
 
  pam_sf_kings_touch_healing_memory: "healed the sick with a touch"
  pam_sf_kings_touch_healing_memory_desc: "I laid my hands on [healed_subject.GetTitledFirstName], who was gravely ill, and [healed_subject.GetSheHe] recovered."

@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "$TASK$(을)를 사용하여 [TARGET_CHARACTER.GetUIName](을)를 [TRADE_ROUTE.GetName]의 [trader|E]으로 배정"
  ASSIGN_TRADER_EFFECT_FIRST: "당신이 $TASK$(을)를 사용하여 [TRADE_ROUTE.GetName]의 [trader|E]이 됨"
  ASSIGN_TRADER_EFFECT_THIRD: "$TASK$(을)를 사용하여 [TARGET_CHARACTER.GetUIName](이)가 [TRADE_ROUTE.GetName]의 [trader|E]이 됨"
- ADD_TOLL_EXCEPTION_EFFECT: "#V $END_DATE$#!까지 [TRADE_MARKET.GetName]에서 [TARGET_CHARACTER.GetUIName|U]에게 [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E]가 적용될 것임"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U](은)는 #V $DURATION$#! 동안 [TRADE_MARKET.GetName]에서 [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E]를 적용받게 됨"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "[TRADE_MARKET.GetName]에서 당신에게 [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E]가 적용될 것임"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "[TRADE_MARKET.GetName|l]에서 [TARGET_CHARACTER.GetUINamePossessive] [toll|E] 특례를 철회함"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "더 이상 [fallback_heir|E] 또는 [fallback_heir_title|E]를 갖지 않음"
  clear_fallback_succession_first: "당신이 더 이상 [fallback_heir|E] 또는 [fallback_heir_title|E]를 갖지 않음"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U](이)가 더 이상 [fallback_heir|E] 또는 [fallback_heir_title|E]를 갖지 않음"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "[clergy|E]에 합류함"
  join_organization_global_past: "[clergy|E]에 합류했음"
  join_organization_first: "당신이 [clergy|E]에 합류함"

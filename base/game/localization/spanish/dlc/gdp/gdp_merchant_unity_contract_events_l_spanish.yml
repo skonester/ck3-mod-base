@@ -98,7 +98,7 @@
  gdp_merchant_unity_contract.1021.desc.assurances_given.three: "me he ganado el apoyo de los lugareños."
  gdp_merchant_unity_contract.1021.desc.assurances_given.two: "los lugareños parecen algo satisfechos con mis esfuerzos."
  gdp_merchant_unity_contract.1021.desc.assurances_given.one_or_less: "no me he ganado la confianza de los lugareños."
- gdp_merchant_unity_contract.1021.desc.body: "\n\n[local_ruler.Custom('ES_ElLa')|U] [local_ruler.GetTitleAsNameNoTooltip|l] bosteza, «Veamos, ¿qué pasa con"
+ gdp_merchant_unity_contract.1021.desc.body: "\n\n[local_ruler.Custom('ES_ElLa')|U] [local_ruler.GetTitleAsNameNoTooltip|l] bosteza: «Veamos, ¿qué pasa con"
  gdp_merchant_unity_contract.1021.desc.irregularity.missing: "esos envíos perdidos?»."
  gdp_merchant_unity_contract.1021.desc.irregularity.quality: "esos artículos de mala calidad?»."
  gdp_merchant_unity_contract.1021.desc.irregularity.dues: "esas obligaciones sin pagar?»."

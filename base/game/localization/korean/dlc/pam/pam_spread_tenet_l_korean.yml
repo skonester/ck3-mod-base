@@ -1,5 +1,5 @@
 ﻿l_korean:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "원리 포교"
  spread_personal_tenet_intent_desc: "당신은 가르침에 귀를 기울이는 문객들에게 자신의 [personal_tenet|E]를 설파하여, 이를 자신의 원리로 받아들이게 하고 [tenet_popularity|E]를 높이고자 합니다."

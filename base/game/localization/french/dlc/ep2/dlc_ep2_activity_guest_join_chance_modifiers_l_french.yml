@@ -110,6 +110,7 @@
  ACTIVITY_GUEST_HEALTH_REASON: "[ROOT.Char.GetSheHe|U] est en mauvaise [health|El] : $VALUE|=+0$"
  ACTIVITY_GUEST_ACCIDENTAL_HUNT_DEATH_REASON: "Décès précédents lors de vos chasses : $VALUE|=+0$"
  ACTIVITY_GUEST_CANNOT_HUNT_REASON: "$ACTIVITY_GUEST_HUNTERS_MORE_COMMON_REASON$"
+ ACTIVITY_GUEST_CANNOT_HUNT_RITE_REASON: "Le rite [ROOT.Char.GetRite.GetAdherentName] a la [doctrine|El] $special_doctrine_nothing_of_the_slain_name$ : $VALUE|=+0$"
  ACTIVITY_GUEST_PLAYDATE_CREDIT_REASON: "Planification détaillée de l’hôte : $VALUE|=+0$"
  ACTIVITY_GUEST_ADVENTURER_REASON: "[ROOT.Char.GetSheHe|U] est votre [Concept('follower',Select_CString(ROOT.Char.IsFemale,'partisane','partisan'))|E] : $VALUE|=+0$"
  ACTIVITY_GUEST_AMBITIOUS_REASON: "[ROOT.Char.GetSheHe|U] est [GetTrait('ambitious').GetName( ROOT.Char.Self )|l] : $VALUE|=+0$"

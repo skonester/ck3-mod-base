@@ -1135,6 +1135,8 @@
  easteregg_artifact_map_lohmander_description: "この小さな革表紙の本には、スカンディナヴィア人の書記官の物語と、彼が西方からインドへ旅をした時のことが書かれている。旅をする上で知っておくべき危険な場所や道筋に加えて、水の補給場所や靴の種類といった必要な装備についても詳しく知ることができる。また、土地の食べ物や踊りに関する情報も満載だ。\n\nなかには亜大陸やほかの多くの場所が描かれた地図も多数折り込まれており、はるか遠い場所の地名や、その旧名も記録されている。"
  easteregg_artifact_jason_sword: "聖マルティンの剣"
  easteregg_artifact_jason_sword_description: "刃の先端に沿って、誰かが「私はその存在である」という言葉を荒々しく削った。"
+ easteregg_artifact_max_book: "『死せる虫とその奇妙な性質』"
+ easteregg_artifact_max_book_description: "さまざまな虫を取り上げ、それぞれが死ぬと何が起こるのかを、うんざりするほど事細かに記した分厚い書物。だが記述はたちまち暴走しはじめ、ついには死という概念そのものに疑問を投げかける、陰謀論まみれの怪文書へと成り果てている。"
  child_toy_template_tt: "[inventory_artifact|E]として装備するには[child|E]でなければならない"
  #Blessed Junk
  fp2_blessed_junk: "[ROOT.Char.Custom('TrinketLookAdjective')|U] $blessed_artifact_modifier$"

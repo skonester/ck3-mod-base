@@ -32,6 +32,19 @@ gdp_can_be_trader_trigger = {
 	NOT = { exists = var:partner_contract }
 }
 
+# this = trade route whose trader is in a fit state to act
+gdp_available_trader_route_trigger = {
+	has_trader = yes
+	trader = {
+		is_available_quick = {
+			alive = yes
+			adult = yes
+			incapable = no
+			imprisoned = no
+		}
+	}
+}
+
 # Trigger for the Become Merchant Decision
 gdp_is_valid_for_merchant_trigger = {
 	save_temporary_scope_as = potential_merchant_temp
@@ -872,16 +885,6 @@ domicile_creature_animal_type_trigger = {
 # The target good does not exist yet, so we cannot check it here
 # root is the merchant
 
-# Yes while the commission's contracted term still has time left
-# gdp_commission_merchant_route_modifier is applied for the same duration as the route
-# We use this to tell an early break from a commission that ran to its end date
-commission_route_still_under_contract_trigger = {
-	has_trade_route_modifier_duration_remaining = {
-		modifier = gdp_commission_merchant_route_modifier
-		days >= 1
-	}
-}
-
 commission_trade_route_commissioner_trigger = {
 	# ...landed...
 	is_available_quick = {
@@ -1641,7 +1644,8 @@ gdp_tgf_route_sells_here_trigger = {
 	}
 }
 
-# this = trade market whose holder is an available adult AI other than root. Expects root = the merchant
+# this = trade market whose holder is an available adult AI other than root
+# ROOT = the merchant
 gdp_tgf_stranger_holder_market_trigger = {
 	trade_market_owner ?= {
 		NOT = { this = root }
@@ -1652,7 +1656,7 @@ gdp_tgf_stranger_holder_market_trigger = {
 # this = trade route with a trader that buys a good in a market with a landed origin county
 gdp_tgf_report_route_trigger = {
 	is_commission_route = no
-	has_trader = yes
+	gdp_available_trader_route_trigger = yes
 	save_temporary_scope_as = tgf_report_route_temp
 	any_trade_market_on_route = {
 		gdp_tgf_route_buys_here_trigger = { ROUTE = scope:tgf_report_route_temp }
@@ -1668,7 +1672,7 @@ gdp_tgf_valid_rival_trigger = {
 }
 
 # this = market where $ROUTE$ buys a good whose category root is still fledgling in
-# Expects root = the merchant
+# ROOT = the merchant
 gdp_tgf_fledgling_buy_market_trigger = {
 	save_temporary_scope_as = tgf_fledgling_market_temp
 	exists = trade_market_capital.title_province.county
@@ -1953,33 +1957,31 @@ gdp_tgf_not_livestock_good_trigger = {
 	}
 }
 
-# Trade goods kept in a sack, crate, barrel or vessel a child can reasonably peer into (or livestock)
-gdp_tgf_good_fits_peering_trigger = {
+# this = trade good whose look phrase is singular, so it takes "this" and "is". The
+# phrase can be plural where the good itself is not ("ruddy rounds of copper")
+gdp_tgf_good_look_singular_trigger = {
 	OR = {
 		this = trade_good_type:trade_good_grain
 		this = trade_good_type:trade_good_millet
 		this = trade_good_type:trade_good_rice
-		this = trade_good_type:trade_good_fruit
-		this = trade_good_type:trade_good_tea
-		this = trade_good_type:trade_good_sugar
-		this = trade_good_type:trade_good_spices
-		this = trade_good_type:trade_good_salt
-		this = trade_good_type:trade_good_alum
-		this = trade_good_type:trade_good_dyes
-		this = trade_good_type:trade_good_incense
-		this = trade_good_type:trade_good_medicaments
-		this = trade_good_type:trade_good_amber
-		this = trade_good_type:trade_good_ivory
+		this = trade_good_type:trade_good_meat
 		this = trade_good_type:trade_good_fish
-		this = trade_good_type:trade_good_beer
-		this = trade_good_type:trade_good_wine
+		this = trade_good_type:trade_good_fruit
 		this = trade_good_type:trade_good_oil
 		this = trade_good_type:trade_good_honey
-		this = trade_good_type:trade_good_ceramics
+		this = trade_good_type:trade_good_beer
+		this = trade_good_type:trade_good_wine
+		this = trade_good_type:trade_good_amber
+		this = trade_good_type:trade_good_ivory
+		this = trade_good_type:trade_good_jade
+		this = trade_good_type:trade_good_wood
+		this = trade_good_type:trade_good_wool
+		this = trade_good_type:trade_good_cotton
+		this = trade_good_type:trade_good_flax
+		this = trade_good_type:trade_good_leather
 		this = trade_good_type:trade_good_glass
-		this = trade_good_type:trade_good_lacquerware
-		this = trade_good_type:trade_good_horses
-		this = trade_good_type:trade_good_cattle
+		this = trade_good_type:trade_good_incense
+		this = trade_good_type:trade_good_salt
 	}
 }
 
@@ -2017,6 +2019,15 @@ gdp_tgf_good_fits_sample_trigger = {
 		this = trade_good_type:trade_good_glass
 		this = trade_good_type:trade_good_lacquerware
 	}
+	trade_good_need_category = { save_temporary_scope_as = tgf_fledgling_cat_temp }
+	root = {
+		gdp_tgf_fledgling_in_category_trigger = { CATEGORY = scope:tgf_fledgling_cat_temp }
+	}
+}
+
+# A trade good that can have counterfeits mixed in. Only counts in a trade category root has not yet become renowned in
+gdp_tgf_good_fits_counterfeit_trigger = {
+	gdp_tgf_not_livestock_good_trigger = yes
 	trade_good_need_category = { save_temporary_scope_as = tgf_fledgling_cat_temp }
 	root = {
 		gdp_tgf_fledgling_in_category_trigger = { CATEGORY = scope:tgf_fledgling_cat_temp }
@@ -2115,6 +2126,15 @@ gdp_tgf_good_fits_keepsake_trigger = {
 	}
 }
 
+# this = a keepsake-worthy trade good in a category root is renowned in
+gdp_tgf_keepsake_good_in_renowned_category_trigger = {
+	gdp_tgf_good_fits_keepsake_trigger = yes
+	trade_good_need_category = { save_temporary_scope_as = tgf_keepsake_cat_temp }
+	root = {
+		gdp_tgf_renowned_in_category_trigger = { CATEGORY = scope:tgf_keepsake_cat_temp }
+	}
+}
+
 # No goods that perish quickly
 gdp_tgf_good_fits_flood_trigger = {
 	NOR = {
@@ -2136,6 +2156,25 @@ gdp_tgf_good_fits_hunted_trigger = {
 	OR = {
 		this = trade_good_type:trade_good_furs
 		this = trade_good_type:trade_good_ivory
+	}
+}
+
+# Trade goods grown out in the open
+gdp_tgf_good_fits_outdoor_crop_trigger = {
+	OR = {
+		this = trade_good_type:trade_good_grain
+		this = trade_good_type:trade_good_millet
+		this = trade_good_type:trade_good_rice
+		this = trade_good_type:trade_good_flax
+		this = trade_good_type:trade_good_hemp
+		this = trade_good_type:trade_good_cotton
+		this = trade_good_type:trade_good_fruit
+		this = trade_good_type:trade_good_sugar
+		this = trade_good_type:trade_good_tea
+		this = trade_good_type:trade_good_spices
+		this = trade_good_type:trade_good_dyes
+		this = trade_good_type:trade_good_wine
+		this = trade_good_type:trade_good_oil
 	}
 }
 
@@ -2839,6 +2878,7 @@ patron_request_hunt_available_trigger = {
 			text = patron_request.already_have_permission.tt
 			NOT = { var:merchant_hunt_permission ?= scope:recipient }
 		}
+		allowed_to_hunt_trigger = yes
 	}
 }
 
@@ -3139,12 +3179,6 @@ gdp_ai_can_monopolize_market_trigger = {
 					}
 				}
 			}
-		}
-	}
-	NOT = {
-		any_trade_route_in_market = {
-			trade_route_owner ?= { is_ai = no }
-			any_traded_good = { has_category = $CATEGORY$ }
 		}
 	}
 }
@@ -3689,12 +3723,32 @@ gdp_negotiate_tolls_route_trigger = {
 	}
 }
 
-gdp_smuggle_goods_route_trigger = { # same as above but separate in case of future changes
+# Scope: trade market
+gdp_smuggle_goods_ai_market_target_valid_trigger = {
+	trigger_if = {
+		limit = {
+			$MERCHANT$ = { is_ai = yes }
+			exists = trade_market_capital.title_province.county.holder
+		}
+		trade_market_capital.title_province.county.holder = { save_temporary_scope_as = smuggle_target_temp }
+		scope:smuggle_target_temp = {
+			NOT = { has_character_flag = trade_opportunity_target_cooldown_smuggle_goods }
+		}
+		$MERCHANT$ = {
+			NOT = {
+				has_any_good_relationship_with_character_trigger = { CHARACTER = scope:smuggle_target_temp }
+			}
+		}
+	}
+}
+
+gdp_smuggle_goods_route_trigger = {
 	has_trader = yes
 	trade_route_owner = { save_temporary_scope_as = merchant_temp }
 	any_trade_market_on_route = {
 		save_temporary_scope_as = market_temp
 		pays_any_tolls_in_market_without_exception_trigger = { CHARACTER = scope:merchant_temp }
+		gdp_smuggle_goods_ai_market_target_valid_trigger = { MERCHANT = scope:merchant_temp }
 		scope:merchant_temp = {
 			NOT = {
 				any_character_task_contract = {

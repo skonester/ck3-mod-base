@@ -488,7 +488,7 @@
  coronation_events.0301.a.tooltip: "[first_candidate.GetFirstNameNoTooltip] será [first_candidate.Custom('ES_ElLa')] nuev[first_candidate.Custom('ES_OA')] oficiante de la ceremonia"
  coronation_events.0301.a.c: "No dejaré que su muerte detenga la ceremonia."
  coronation_events.0301.b: "[second_candidate.Custom('ES_ElLa')|U] [second_candidate.GetTitledFirstNameNoTooltip|l] está más cerca de [first_candidate.GetFaith.HighGodName]."
- coronation_events.0301.b.tooltip: "[second_candidate.GetsecondNameNoTooltip] será [second_candidate.Custom('ES_ElLa')] nuev[second_candidate.Custom('ES_OA')] oficiante de la ceremonia"
+ coronation_events.0301.b.tooltip: "[second_candidate.GetFirstNameNoTooltip] será [second_candidate.Custom('ES_ElLa')] nuev[second_candidate.Custom('ES_OA')] oficiante de la ceremonia"
  coronation_events.0301.c: "[dead_officiator.GetSheHe|U] se merece mi máximo respeto. Cancelad la ceremonia."
  coronation_events.0301.c.tooltip: "#N @warning_icon! Se cancelará tu [activity|lE] de [coronation|lE].#!"
  coronation_events.0301.c.tooltip_second: "Podrás celebrar un [funeral|lE] por [dead_officiator.GetFirstName]."

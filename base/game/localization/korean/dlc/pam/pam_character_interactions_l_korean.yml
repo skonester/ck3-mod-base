@@ -111,7 +111,7 @@
  recipient_secondary_request_realm_priest_replacement_interaction: "후보자"
  request_realm_priest_replacement_ai_different_rite: "내 [Concept( 'realm_priest', actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName )|E](이)가 다른 [rite|E]를 따름: $VALUE|=+0$"
  new_realm_priest_toast_title: "새로운 [actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName] 임명됨"
- # Toast for replacing the seat yourself instead of petitioning the Church (councillor_court_chaplain's on_fired_from_position)
+ # Toast when you replace your realm priest yourself instead of petitioning the Church
  pam_replaced_own_realm_priest_toast: "교회의 동의 없이 사제 교체됨"
  pam_replaced_own_realm_priest_catalyst_tt: "[the_christian_church|E] 내 #italic '$catalyst_the_christian_church_requested_realm_priest_replacement_desc$'#! [situation_catalyst|E]를 발동함: \n$BULLET_WITH_TAB$[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] 향한 진행도 [EmptyScope.ScriptValue('major_plus_situation_catalyst_gain')|+0=]\n$BULLET_WITH_TAB$[GetSituationType('the_christian_church').GetPhaseType('reform_phase').GetName] 향한 진행도 [EmptyScope.ScriptValue('medium_situation_catalyst_gain')|+0=]"
  REQUEST_REALM_PRIEST_REPLACEMENT_NOTIFICATION: "내 사제 [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName] 때문에 어떻게 해야 할지 모르겠다. [actor.GetPrimaryTitle.GetNameNoTier](와)과 신앙을 위해서라도, 이 사람을 교체해야만 한다!"
@@ -226,7 +226,7 @@
  appoint_cardinal_interaction_max_cardinals_tt: "당신의 [faith|E]에 [cardinals|E]이 70명 미만이어야 함"
  pam_interaction_clerical_gender_tt: "해당 [rite|E]의 성직자 성별 [doctrine|E]와 일치해야 함"
  request_court_chaplain_cardinalate_interaction: "[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]의 추기경직 요청"
- request_court_chaplain_cardinalate_interaction_desc: "[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V](을)를 [college_of_cardinals|E]에 들이도록 당신의 [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]에게 탄원합니다\n\n#help 오직 [cardinal|E]만이 차기 $game_concept_head_of_faith$로 선출될 수 있으며, 당신 덕분에 붉은 모자를 쓰게 된 $game_concept_cardinal$은 곁에 둘 가치가 있습니다#!\n\n#weak [actor.GetCouncillor( 'councillor_court_chaplain' ).GetSheHe|U]는 자신의 $game_concept_cardinalate$을 보유하고, 당신의 [council|E]에서 [actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHis] 자리를 포기하며, 당신에게 다른 [external_clerical_puppet|E]가 없다면 그 자리를 차지하게 됩니다.#!"
+ request_court_chaplain_cardinalate_interaction_desc: "[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V](을)를 [college_of_cardinals|E]에 들이도록 당신의 [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]에게 탄원합니다. [actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]는 당신의 [court|E]을 떠나며, 당신에게 아직 없다면 당신의 [external_clerical_puppet|E]가 됩니다"
  request_court_chaplain_cardinalate_interaction_notification: "나의 사제 [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName](은)는 지혜와 지칠 줄 모르는 헌신으로 내 봉역의 영혼들을 보살펴 왔소. [actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]를 추기경단에 들여 주시오. 신앙을 위해 이보다 더 충실한 종복은 없을 것이니."
  request_court_chaplain_cardinalate_interaction_toast: "추기경직 승인됨"
  request_court_chaplain_cardinalate_interaction_decline_toast: "[recipient.GetShortUINameNoTooltip](이)가 당신의 [actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName](을)를 [college_of_cardinals|E]에 들이기를 거부함"
@@ -931,9 +931,7 @@
  demand_child_as_monk_ai_rival: "당신이 나의 [rival|E]임: $VALUE|=+0$"
  demand_child_as_monk_ai_priest_cloister: "당신이 [ecclesiastical_domicile_building|E]에 [GetDomicileBuilding('cloister_01').GetName]을 보유함: $VALUE|=+0$"
  INVITE_DEVOTED_TO_CLERICAL_LIEGE: "[recipient.GetHerHis] 성직자 [liege|E]에 서약을 맹세함: $VALUE|=+0$"
- # Hook extra-icon tooltips for interactions that show the hook icon. The base
- # game uses <key>_extra_icon: $hook_extra_icon$ for every hook-bearing send
- # option; the following keys were missing in vanilla loc.
+ # Interactions that show the hook icon need a <key>_extra_icon tooltip
  appoint_cardinal_interaction_extra_icon: "$hook_extra_icon$"
  demand_child_as_monk_interaction_extra_icon: "$hook_extra_icon$"
  ecclesiastic_grant_claim_interaction_extra_icon: "$hook_extra_icon$"

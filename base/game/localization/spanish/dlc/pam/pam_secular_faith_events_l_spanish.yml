@@ -1,6 +1,6 @@
 ﻿l_spanish:
- # Secular Faith & Rite — ambient (yearly pool) events
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Secular Faith and Rite yearly events
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "Una práctica más allá de tu propia [faith|El] se ha alojado en tus pensamientos y has ganado [agnostic_knowledge|El] del [core_tenet|El] [pam_sf_seeded_tenet.GetBaseName]"
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
  pam_sf_friend_godparent: "[CHARACTER.GetShortUIName|U] [Select_CString( CHARACTER.IsFemale, 'ama', 'apa' )][Select_CString(CHARACTER.IsLocalPlayer, 'drinaste', 'drinó')] a [Select_CString( TARGET_CHARACTER.IsLocalPlayer, 'tu personaje', TARGET_CHARACTER.GetShortUIName)] y el parentesco espiritual se convirtió en amistad."
@@ -20,7 +20,7 @@
  pam_sf_rival_bought_office_corresponding: "[TARGET_CHARACTER.GetShortUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'vendiste', 'vendió')] el santo oficio de [Select_CString( CHARACTER.IsLocalPlayer, 'tu personaje', CHARACTER.GetShortUIName)] a un extraño que podía pagarlo."
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'obligaste', 'obligó')] a [CHARACTER.GetShortUIName] a entrar en un monasterio y le [Select_CString(TARGET_CHARACTER.IsLocalPlayer, 'hiciste', 'hizo')] tomar los votos."
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'obligaste', 'obligó')] a [TARGET_CHARACTER.GetShortUIName] a entrar en un monasterio y le [Select_CString(CHARACTER.IsLocalPlayer, 'hiciste', 'hizo')] tomar los votos."
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "reverendo padre"
  pam_my_liege_reverend_mother: "reverenda madre"
  pam_my_liege_captain: "capitán"
@@ -261,13 +261,13 @@
  pam_sf_carnal_art_2: "el río ascendiente"
  pam_sf_carnal_art_3: "las enredaderas enmarañadas"
  pam_sf_carnal_art_4: "el abrazo estrecho"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "el bambú partido"
  pam_sf_carnal_art_6: "la amazona"
  pam_sf_carnal_art_7: "el loto desplegado"
  pam_sf_carnal_art_8: "la esposa de Indra"
  pam_sf_carnal_art_9: "la cobra alzada"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "el nudo de los amantes"
  pam_sf_carnal_art_11: "la rosa y la espina"
  pam_sf_carnal_art_12: "el secreto del trovador"

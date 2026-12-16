@@ -970,7 +970,7 @@
  assimilate_local_traditions_decision: "Niech państwo obejmie lokalne tradycje"
  assimilate_local_traditions_decision_desc: "Jako że wyprawy zawsze będą w naszej krwi, zdajemy sobie sprawę, że jesteśmy daleko od naszego mroźnego skandynawskiego domu. Lokalne tradycje dobrze pasują do jego mieszkańców, są panami swojej ziemi, a ich bogowie są silni – szanujemy to. Z czasem staniemy się takimi, jak oni."
  assimilate_local_traditions_decision_confirm: "Dostosujemy się"
- assimilate_local_traditions_decision_tooltip: "Nawróć siebie oraz wszystkich swoich nordyckich [Concept( 'vassals', 'wasali' )|E] na [Concept( 'culture','kulturę' )|E] oraz [Concept( 'faith','wiarę')|E] panującą w twojej [Concept('capital','stolicy')|E]"
+ assimilate_local_traditions_decision_tooltip: "Nawróć siebie oraz wszystkich swoich nordyckich [Concept('vassals', 'wasali')|E] na [Concept('culture', 'kulturę')|E] oraz [rite|El] twojej [Concept('capital', 'stolicy')|E]"
  every_norse_vassal: "Każdy [vassal|El] dzielący twoją [Concept( 'culture', 'kulturę' )|E] oraz ich [Concept( 'close_family', 'bliska rodzina' )|E]"
  non_zealous_convert: "Nawraca się na [new_faith.GetName|l] #weak (jeśli nie)#!"
  secede_from_empire_decision: "Odłącz się od [ROOT.Char.GetLiege.GetPrimaryTitle.GetAdjectiveNoTooltip]"

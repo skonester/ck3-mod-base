@@ -376,7 +376,7 @@
  innovation_glassmaking: "Szklarstwo"
  innovation_glassmaking_desc: "Poprzez ostrożne eksperymenty z wykorzystaniem piasku, ognia i popiołu nasi rzemieślnicy nauczyli się, jak wytwarzać i obrabiać czyste szkło. Znajomość tej sztuki umożliwia produkcję okien, naczyń i dekoracji, dzięki którym budowle i dwory mogą wypełnić się światłem dziennym i pięknem."
  unlocks_glassmakers_guild: "Odblokowuje linię [Concept('building', 'budowli')|E]:\n$BULLET_WITH_TAB$[GetBuildingType('guild_glassmakers_1').GetName] w następującej dzielnicy: [GetDistrictType('guild_district').GetName|l]"
- unlocks_lacquerware_guild: "Odblokowuje linię [Concept('building', 'budowli')|E]:\n$BULLET_WITH_TAB$[GetBuildingType('guild_lacquerware_1').GetName] w następującej dzielnicy: [GetDistrictType('guild_district').GetName|l]"
+ unlocks_lacquerware_guild: "Odblokowuje linię [Concept('building', 'budowli')|E]:\n$BULLET_WITH_TAB$[GetBuildingType('guild_lacquerware_1').GetName] w dzielnicy, którą jest [GetDistrictType('guild_district').GetName|l]"
  ##################
  #TGP Siege Units Unlock
  ##################
@@ -439,6 +439,7 @@
  unlock_armilary_sphere_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$Poziom III dla wszystkich [Concept('resource_districts', 'dzielnic zasobów')|E] typu [GetDistrictType('fish_district').GetName|l]\n$BULLET_WITH_TAB$[GetDistrictType('port_district').GetName] poziomu II\n$BULLET_WITH_TAB$[GetBuildingType('fishing_villages_2').GetName]"
  unlock_baliffs_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$[GetDistrictType('bailiwick_district').GetName]\n$BULLET_WITH_TAB$[GetDistrictType('governance_district').GetName] poziomu II\n$BULLET_WITH_TAB$[GetDistrictType('bureaucratic_district').GetName] poziomu II"
  unlock_royal_prerogative_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$[GetDistrictType('household_district').GetName] poziomu II\n$BULLET_WITH_TAB$[GetDistrictType('mandala_district').GetName] poziomu II"
+ unlock_divine_right_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$[GetDistrictType('governance_district').GetName] poziomu III\n$BULLET_WITH_TAB$[GetDistrictType('mandala_district').GetName] poziomu III"
  unlock_hereditary_rule_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$[GetDistrictType('tribal_wanua_district').GetName] poziomu IV"
  unlock_mangonel_buildings: "Odblokowuje linie [Concept('building', 'budowli')|E]:\n$BULLET_WITH_TAB$[GetBuildingType('siegecraft_academies_1').GetName] w dzielnicy, którą jest: [GetDistrictType('military_district').GetName|l]"
  unlock_merchant_law_buildings: "Odblokowuje [district_tiers|El]:\n$BULLET_WITH_TAB$Poziom V dla wszystkich [Concept('resource_districts', 'dzielnic zasobów')|E] typu [GetDistrictType('fish_district').GetName|l]\n$BULLET_WITH_TAB$[GetDistrictType('market_district').GetName] poziomu III\n$BULLET_WITH_TAB$[GetDistrictType('entrepot_location_district').GetName] poziomu III\n$BULLET_WITH_TAB$[GetDistrictType('port_district').GetName] poziomu III\n$BULLET_WITH_TAB$[GetDistrictType('bureaucratic_district').GetName] poziomu III"

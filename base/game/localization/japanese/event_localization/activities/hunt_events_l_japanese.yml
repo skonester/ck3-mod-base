@@ -1021,7 +1021,7 @@
  hunt.7212.desc: "私は小休止して装備を整える。突然小枝が折れる音が静寂を破り、[abduct_actor.GetTitledFirstName]が急接近してくるのが見えた。"
  hunt.7212.accomplice_2: "[accomplice_2.GetFirstName]と[accomplice.GetFirstName]が背後に迫る"
  hunt.7212.accomplice: "[accomplice.GetFirstName]が[abduct_actor.GetHerHis]後に続く。"
- hunt.7212.success: "\n\n私が[murder_actor.GetFirstNamePossessiveNoTooltip]の目に決意を見て取った時には遅かった。私は[murder_actor.GetHerHis]の体当たりをかわしそこね、[ROOT.Char.GetCurrentLocation.Custom('GetProvinceGroundDesc')]に叩きつけられた。\n\n気を取り直して振り向くと、[murder_actor.GetSheHe]が頭上に大きな石をかざして立っている！「さらばだ、[ROOT.Char.GetFirstNameNotooltip]」"
+ hunt.7212.success: "\n\n私が[murder_actor.GetFirstNamePossessiveNoTooltip]の目に決意を見て取った時には遅かった。私は[murder_actor.GetHerHis]の体当たりをかわしそこね、[ROOT.Char.GetCurrentLocation.Custom('GetProvinceGroundDesc')]に叩きつけられた。\n\n気を取り直して振り向くと、[murder_actor.GetSheHe]が頭上に大きな石をかざして立っている！「さらばだ、[ROOT.Char.GetFirstNameNoTooltip]」"
  hunt.7212.failure: "\n\n明らかに何かがおかしかった。すると、[murder_actor.GetFirstNameNoTooltip]が突然私に向かって突進してきたのだ。私は地面に転げ落ちたが、[murder_actor.GetSheHe]は[ROOT.Char.GetCurrentLocation.Custom('GetProvinceGroundDesc')]でバランスを崩した。\n\n私は[ROOT.Char.GetCurrentLocation.Custom('GetProvinceFoliageDesc')]に疾走し、助けを叫ぶ。一行はすぐ近くにいるはずだ！"
  hunt.7212.a: "「なん…だと…」"
  hunt.7212.b: "走り続けるだけでいい！"

@@ -12,7 +12,7 @@
  bp1_yearly.6002.trigger_failure: "私と[rivals_child.GetFirstNameNoTooltip]の決闘は無効になった"
  defused_feud_escalation_opinion: "確執の激化は免れた"
  bp1_yearly.6003.t: "軽はずみ"
- bp1_yearly.6003.desc: "「私はあなたの名誉を守るために必要なことをしたにすぎない！」\n\n[rivals_child.GetFirstNameNoTooltip]は、私に状況を説明しながら、恥と誇りが入り混じった奇妙な表情を浮かべる。[rivals_child.GetHerHis]は、家名を守りたいという熱意から、私の敵である[attacked_rival.GetHerHis]家の[attacked_rival.GetTitledFirstName]を[rivals_child.GetSheHe]が待ち伏せしたようだ。\n\n[rivals child.GetFirstName Tooltip]は、すぐに[attacked_rival.GetFirstNameNoTooltip]から辱めを受け、私のもとに送り返された。"
+ bp1_yearly.6003.desc: "「私はあなたの名誉を守るために必要なことをしたにすぎない！」\n\n[rivals_child.GetFirstNameNoTooltip]は、私に状況を説明しながら、恥と誇りが入り混じった奇妙な表情を浮かべる。[rivals_child.GetHerHis]は、家名を守りたいという熱意から、私の敵である[attacked_rival.GetHerHis]家の[attacked_rival.GetTitledFirstName]を[rivals_child.GetSheHe]が待ち伏せしたようだ。\n\n[rivals_child.GetFirstNameNoTooltip]は、すぐに[attacked_rival.GetFirstNameNoTooltip]から辱めを受け、私のもとに送り返された。"
  bp1_yearly.6003.a: "よくやった、[rivals_child.Custom('GetDaughterSon')]！"
  not_controlling_child_tooltip: "あなたは、[rivals_child.Custom('GetDaughterSon')]を管理できないことで威信を失う"
  bp1_yearly.6003.b: "なぜこんなことをした？[attacked_rival.GetTitledFirstNameNoTooltip]に償いをしなければ"

@@ -217,7 +217,7 @@
  playdate.5006.c: "黙っていた方が良さそうだ。"
  playdate.5006.d: "「ボールを置いていくよね。もう僕たちのものだよね。」"
  playdate.5007.t: "いじめ"
- playdate.5007.desc: "けたたましい笑い声が空気を裂いた。中庭の向こうで、[sad_kid.GetFirstName]は[bully_kid.GetFirstName]の前で震えている。[bully_kid.GetFirstName]は[bully_kid.GetHerHim]を指さし、馬鹿にして笑っている。\n\n「[sad_kid.GetSheHe|U]なんて、フットボールをまともにやることもできない！誰がそんな[sad_kid.Custom2('InsultNoun', SCOPE.sC('bully_kid'))]と友達になろうっていうんだ！」\n\n[sniveling_kid.GetFirstNameNoTooltip]はすすり泣きながら助けを求めて周囲を見渡すが、手を差し伸べる者はほとんどいないようだ。"
+ playdate.5007.desc: "けたたましい笑い声が空気を裂いた。中庭の向こうで、[sad_kid.GetFirstName]は[bully_kid.GetFirstName]の前で震えている。[bully_kid.GetFirstName]は[bully_kid.GetHerHim]を指さし、馬鹿にして笑っている。\n\n「[sad_kid.GetSheHe|U]なんて、フットボールをまともにやることもできない！誰がそんな[sad_kid.Custom2('InsultNoun', SCOPE.sC('bully_kid'))]と友達になろうっていうんだ！」\n\n[sad_kid.GetFirstNameNoTooltip]はすすり泣きながら助けを求めて周囲を見渡すが、手を差し伸べる者はほとんどいないようだ。"
  playdate.5007.a: "「[sad_kid.GetHerHim]を放っておいて！」"
  playdate.5007.a.tt: "あなたは勇気を出していじめっ子に立ち向かう…"
  playdate.5007.a.success: "あなたは威圧して、いじめっ子を退かせる"

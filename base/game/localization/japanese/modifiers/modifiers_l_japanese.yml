@@ -128,7 +128,7 @@
  MOD_ARMY_TOUGHNESS_MULT: "軍勢の[toughness|E]"
  MOD_ARMY_PURSUIT_MULT: "軍勢の[pursuit|E]"
  MOD_ARMY_SCREEN_MULT: "軍勢の[screen|E]"
- MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "[district|E]の[building|E]スロット"
+ MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "この[district|E]の[building|E]スロット"
  MOD_MERCENARY_HIRE_COST_ADD: "[mercenary|E]雇用コスト"
  MOD_MERCENARY_HIRE_COST_MULT: "$MOD_MERCENARY_HIRE_COST_ADD$"
  MOD_MERCENARY_HIRE_TIME_MULT: "[mercenary|E]の雇用期間"

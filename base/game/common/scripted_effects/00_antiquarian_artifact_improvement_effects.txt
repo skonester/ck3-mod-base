@@ -734,7 +734,7 @@ throne_improvement_effect = {
 		}
 		10 = {
 			trigger = {
-				court_artifact_modifier_trigger = yes
+				court_grandeur_artifact_modifier_trigger = yes
 			}
 			antiquarian_apply_modifier_to_artifact_effect = { MODIFIER = artifact_court_grandeur_baseline_add_1_modifier }
 		}
@@ -881,7 +881,7 @@ wall_big_improvement_effect = {
 		}
 		10 = {
 			trigger = {
-				court_artifact_modifier_trigger = yes
+				court_grandeur_artifact_modifier_trigger = yes
 			}
 			antiquarian_apply_modifier_to_artifact_effect = { MODIFIER = artifact_court_grandeur_baseline_add_1_modifier }
 		}
@@ -979,7 +979,7 @@ wall_small_improvement_effect = {
 		}
 		10 = {
 			trigger = {
-				court_artifact_modifier_trigger = yes
+				court_grandeur_artifact_modifier_trigger = yes
 			}
 			antiquarian_apply_modifier_to_artifact_effect = { MODIFIER = artifact_court_grandeur_baseline_add_1_modifier }
 		}
@@ -1046,7 +1046,7 @@ sculpture_improvement_effect = {
 		}
 		10 = {
 			trigger = {
-				court_artifact_modifier_trigger = yes
+				court_grandeur_artifact_modifier_trigger = yes
 			}
 			antiquarian_apply_modifier_to_artifact_effect = { MODIFIER = artifact_court_grandeur_baseline_add_1_modifier }
 		}
@@ -1154,7 +1154,7 @@ pedestal_improvement_effect = {
 		}
 		10 = {
 			trigger = {
-				court_artifact_modifier_trigger = yes
+				court_grandeur_artifact_modifier_trigger = yes
 			}
 			antiquarian_apply_modifier_to_artifact_effect = { MODIFIER = artifact_court_grandeur_baseline_add_1_modifier }
 		}

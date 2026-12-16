@@ -618,3 +618,4 @@
  great_plaza_contribution_desc: "[GetDistrictType('republic_great_plaza_district').GetName]贡献"
  gdp_great_plaza_no_great_district_or_cathedral_tt: "所选[barony|E]没有[great_district|E]，或拥有[grand_cathedral|E]或$building_type_mandala_capital_01$"
  gdp_great_plaza_replaces_cathedral_warning_tt: "@warning_icon!#X 所选[barony|E]中的[grand_cathedral|E]将被摧毁，并替换为[GetDistrictType('republic_great_plaza_district').GetName]#!"
+ gdp_great_plaza_replaces_mandala_warning_tt: "@warning_icon!#X 所选[barony|E]中的$building_type_mandala_capital_01$将被摧毁，并替换为[GetDistrictType('republic_great_plaza_district').GetName]#!"

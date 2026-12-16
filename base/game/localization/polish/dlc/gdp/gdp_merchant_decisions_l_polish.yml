@@ -311,7 +311,7 @@
  rescind_monopoly_decision_complete_warning_tt: "@alert_icon! #m Masz [routes|El] działające w handlu na tym [Concept('market', 'rynku')|E]#!"
  rescind_monopoly_decision_category_warning_tt: "@alert_icon! #m Masz [routes|El] działające w handlu tą [Concept('trade_category_short', 'kategorią')|E] towarów na tym [Concept('market', 'rynku')|E]#!"
  rescind_monopoly_decision_confederation_warning_tt: "@alert_icon! #m Członkowie twojej [Concept('trade_league', 'ligi handlowej')|E] korzystają z tego [Concept('monopoly', 'monopolu')|E]#!"
- rescind_monopoly_decision_republic_warning_tt: "@alert_icon! #m Wasale twojej [Concept('republic', 'republiki')|E] korzystają z tego [Concept('monopoly', 'monopolu')|E]#!"
+ rescind_monopoly_decision_republic_warning_tt: "@alert_icon! #m Wasale z twojej [Concept('republic', 'republiki')|E] korzystają z tego [Concept('monopoly', 'monopolu')|E]#!"
  rescind_monopoly_decision_toast: "Zniesiono monopol"
  MONOPOLY_MARKET_TOOLTIP: "[TradeMonopoly.GetTradeMarket.GetNameNoTooltip]"
  MONOPOLY_MARKET_TITLE_TOOLTIP: "[TradeMonopoly.GetOwningTitle.GetNameNoTooltip]"

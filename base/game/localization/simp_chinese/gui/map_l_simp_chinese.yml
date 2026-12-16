@@ -113,6 +113,7 @@
  MARKET_TT_PLAYER_HAS_MONOPOLY: "@trade_monopoly!你在该$game_concept_market$对[TradeGoodCategory.GetNameNoTooltip]拥有$game_concept_monopoly$"
  MARKET_TT_TITLE_HAS_MONOPOLY: "@trade_monopoly![Title.GetNameNoTooltip]在该$game_concept_market$对[TradeGoodCategory.GetNameNoTooltip]拥有$game_concept_monopoly$"
  MARKET_TT_CONFEDERATION_HAS_MONOPOLY: "@trade_monopoly![Confederation.GetName]在该$game_concept_market$对[TradeGoodCategory.GetNameNoTooltip]拥有$game_concept_monopoly$"
+ MARKET_TT_MONOPOLY_DORMANT: "#weak 由于该垄断的所有者并未交易垄断覆盖的任何$game_concept_goods$，垄断目前不生效。但是，如果所有者开始贸易这些商品，垄断会重新激活。#!"
  MARKET_TT_MARKET_OWNER: "$game_concept_market_owner$：[Character.GetNameNoTooltip|V]"
  MARKET_TT_MARKET_CAPITAL: "$game_concept_market_capital$：[Title.GetNameNoTooltip|V]"
  HOUSES_MAP_MODE_TOOLTIP: "#T [ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetNameNoTooltip]家族#!：\n[ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetHouse.GetBaseNameNoTooltip]"

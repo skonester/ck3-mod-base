@@ -128,7 +128,7 @@
  MOD_ARMY_TOUGHNESS_MULT: "[toughness|E] del ejército"
  MOD_ARMY_PURSUIT_MULT: "[pursuit|E] del ejército"
  MOD_ARMY_SCREEN_MULT: "[screen|E] del ejército"
- MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "Casillas de [building|El] de [district|El]"
+ MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "Casillas de [building|El] en este [district|El]"
  MOD_MERCENARY_HIRE_COST_ADD: "Coste de contratar [Concept( 'mercenary_company', 'mercenarios' )|E]"
  MOD_MERCENARY_HIRE_COST_MULT: "$MOD_MERCENARY_HIRE_COST_ADD$"
  MOD_MERCENARY_HIRE_TIME_MULT: "Duración del contrato de [Concept('mercenary', 'mercenarios')|E]"

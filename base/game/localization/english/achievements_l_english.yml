@@ -99,7 +99,7 @@
  ACHIEVEMENT_DESC_end_of_an_era_achievement:0 "Play until 1453"
  ACHIEVEMENT_DESC_turning_to_diamonds_achievement:1 "Reach the highest possible [stress_level|E]"
  ACHIEVEMENT_DESC_reconquista_achievement:0 "Starting as an Iberian Christian, convert all of Iberia to Christianity"
- ACHIEVEMENT_DESC_seven_holy_cities_achievement:1 "As a Hindu ruler, hold all seven Hindu [holy_sites|E] at the same time"
+ ACHIEVEMENT_DESC_seven_holy_cities_achievement: "As a Hindu ruler, hold Varanasi, Ayodhya, Mathura, Haridwar, Kanchipuram, Ujjayini, and Dwarka"
  ACHIEVEMENT_DESC_frankokratia_achievement:2 "As a French Catholic, hold and [completely_control|E] the [kingdom|E] of $k_thessalonika$ without holding or being vassalized to the Byzantine Empire"
  ACHIEVEMENT_DESC_celebrity_achievement:1 "Reach the highest possible [prestige_level|E]"
  ACHIEVEMENT_DESC_saint_achievement:1 "Reach the highest possible [piety_level|E]"

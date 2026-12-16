@@ -1,5 +1,5 @@
 ﻿l_french:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
  study_scripture: "Étude de la foi"
  study_scripture_action: "Étudier la foi"
  study_scripture_desc: "Je vais me consacrer à l’étude du sacré : [GetPlayer.GetFaith.ReligiousText], les doctrines de ma foi et ses mystères."
@@ -25,7 +25,7 @@
  study_scripture_outcome_scholarship: "$study_scripture_title$une compréhension des Écritures"
  study_scripture_outcome_mystery: "$study_scripture_title$un aperçu des mystères"
  study_scripture_outcome_stress: "$study_scripture_title$des études épuisantes"
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "Une lampe à mes pieds, une lumière sur mon chemin..."
  pam_ss_fragment_psalm_119_165: "Grande est la paix de ceux qui aiment ta loi..."
  pam_ss_fragment_proverbs_9_9: "Instruis le sage, et il deviendra plus sage..."

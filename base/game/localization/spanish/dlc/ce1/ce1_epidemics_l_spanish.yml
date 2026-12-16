@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "Resistencia a la peste"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "La $game_concept_epidemic_resistance$ reduce el [infection_rate|El] de una [barony|El] o [county|El], lo que mitiga los efectos de una [epidemic|El].\n\nSe puede aumentar la $game_concept_epidemic_resistance$ mediante [buildings|El] como $building_type_hospices_01$ o $building_type_burial_site_01$ #weak (en un [duchy_district|El])#!, [court_position_tasks|El] realizadas por el $court_physician_court_position$, [decisions|El] o eventos."
+ game_concept_epidemic_resistance_desc: "La $game_concept_epidemic_resistance$ reduce el [infection_rate|El] de una [holding|El], lo que mitiga los efectos de una [epidemic|El].\n\nSegún aumenta el [settlement_size|El], se reduce la resistencia a la peste.\n\nLa $game_concept_epidemic_resistance$ se puede aumentar con:\n$BULLET_WITH_TAB$[districts|E] como el [GetDistrictType('endowment_district').GetName|l]\n$BULLET_WITH_TAB$[court_position_tasks|El] realizadas por el $court_physician_court_position$"
  game_concept_epidemic_res: "Res. a la peste"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "Probabilidad de infección"

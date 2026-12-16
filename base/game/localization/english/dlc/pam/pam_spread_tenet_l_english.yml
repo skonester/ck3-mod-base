@@ -1,6 +1,6 @@
 ﻿l_english:
 
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
 
  # Intent
  spread_personal_tenet_intent: "Evangelize Tenet"

@@ -81,7 +81,6 @@
  cathedral_county_poi_bonus: "[grand_cathedral|E]の[point_of_interest|E]が任意の追加効果を獲得する"
  grand_cathedral_bonus_modifier: "豪奢な大聖堂"
  grand_cathedral_bonus_modifier_desc: "この地の大聖堂は並外れた規模と洗練された造りを誇り、静謐なポルチコと堂々たる通路が、巡礼者たちを絶え間なく迎え入れている。"
- #TODO_PAM an icon would make the below look more legit
  cathedral_domicile_desc: "@grand_cathedral_gp! $cathedral_domicile_gain_tt$"
  cathedral_master_mason_title_tt: "大聖堂建設計画が文化の発展を後押しする"
  cathedral_fascination_progress_tt: "あなたの[culture|E]が現在の[cultural_fascination|E]への進捗を#high 5%#!獲得する"
@@ -101,14 +100,12 @@
  pam_great_projects_events.0002.piety: "[grand_cathedral|E]が完成すると、その[point_of_interest|E]から@piety_icon! [piety|E]を獲得できるようになる"
  pam_great_projects_events.0002.learning_xp: "[grand_cathedral|E]が完成すると、信徒はその[point_of_interest|E]から@skill_learning_icon! [learning|E][lifestyle_experience|E]と[spiritual_fulfillment|E]を獲得できるようになる"
  pam_great_projects_events.0002.stress_loss: "[grand_cathedral|E]が完成すると、その[point_of_interest|E]から@stress_loss_icon! [stress_loss|E]を獲得できるようになる"
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral is funded and started
  pam_great_projects_events.0005.t: "$game_concept_grand_cathedral$：礎石を据えて"
  pam_great_projects_events.0005.desc.intro: "最初の礎石が据えられた！団栗が樫の木に育つように、[owner.GetTitledFirstName]の座は人々を導く記念碑へと成長していくだろう。それぞれの石と材木が[owner.GetPrimaryTitle.GetNameNoTier]のすべての[ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]、そしてキリスト教世界全体に向けて、[ROOT.Char.GetFaith.HighGodName]の栄光を放つのだ。\n\n建設資金を惜しみなく提供した[CharMyFirstNames(founder)|U]の寛大さは鐘の音とともに響き渡り、すべての礼拝者の口に上るだろう。"
  pam_great_projects_events.0005.desc.contributor: "\n\nとりわけ、[optional_contributor.GetTitledFirstNamePossessive]の寄付による[contribution.GetName]は、この[cathedral_building.GetName]をますます不朽のものとするだろう。"
  pam_great_projects_events.0005.desc.outro: "さあ、大事業を始めよう！"
  pam_great_projects_events.0005.a: "「我々の子供たちが、その完成を見るだろう」"
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral Progress Events
  pam_great_projects_events.0006.t: "$game_concept_grand_cathedral$：神の秩序に従った配置"
  pam_great_projects_events.0006.desc: "#D  TODO_PAM_LK TIT-68493 #!"
@@ -150,7 +147,6 @@
  pam_great_projects_events.0010.b.flavor: "#D TODO_PAM_LK TIT-68493 #!"
  pam_great_projects_events.0010.c: "青銅を溶かせ。もっと鋭いものを鍛えよ。"
  pam_great_projects_events.0010.c.flavor: "#D TODO_PAM_LK TIT-68493 #!"
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral is completed
  pam_great_projects_events.0020.t: "$game_concept_grand_cathedral$：尖塔に冠を"
  pam_great_projects_events.0020.desc: "ついに尖塔に十字架が据えられた。そのどれもが、遥か昔、あの[Glossary('ゴルゴダ','GOLGOTHA_GLOSS')]の丘でキリストが背負わされた十字架のように見える。それらは我らの救いのために主が受けた苦難を思い起こさせ、安息日のたびに主の血が流れ出て、我らの罪を洗い清めてくれるという約束のしるしでもある。\n\n建設が始まって以来、息子たちは父となり、父は老いて土へと還った。しかし、彼らの気高い辛苦、その汗と血は、この石造りの建築に不滅のものとして刻まれている。\n\n帝国は滅びるかもしれない。しかし[province.GetName]の[cathedral_building.GetName]は、神の愛と同様、永遠に立ち続けるだろう。"
@@ -189,8 +185,6 @@
  great_project_type_pam_cathedral_02_desc: "尖頭アーチを高く築き、ステンドグラスを輝かせよ！\n\nラザロのように、この高貴な聖堂は新たに生まれ変わり、我々を新たな時代に導く存在となる。"
  great_project_type_pam_cathedral_03: "$building_type_great_project_cathedral_03$を建設する"
  great_project_type_pam_cathedral_03_desc: "狭間飾りと渦巻く石彫が聖なる炎の冠となり、この長きにわたり栄光を誇る建造物の新たな時代を告げんことを！\n\n長期間にわたる増築によって、既存の[GetBuildingType('great_project_cathedral_02').GetName|V]が[GetBuildingType('great_project_cathedral_03').GetName|V]へと発展し、その尖塔は終末の日まで信徒を導くことになる。"
- # cathedral_tier_2_founder_on_start_gain_tt: "#D TIT-73062 On funding and starting the [great_project|E]: \n\t$EFFECT_LIST_BULLET$An [GetBuildingType('great_project_cathedral_under_construction').GetName|V] [great_project|E] [building|E] is constructed in the selected [barony|E]\n\t$EFFECT_LIST_BULLET$[founder.GetShortUIName] gain [GetModifier('pam_grand_cathedral_02_started_modifier').GetNameWithTooltip] for #V 10 years#! #!"
- # cathedral_tier_3_founder_on_start_gain_tt: "#D TIT-73062 On funding and starting the [great_project|E]: \n\t$EFFECT_LIST_BULLET$An [GetBuildingType('great_project_cathedral_under_construction').GetName|V] [great_project|E] [building|E] is constructed in the selected [barony|E]\n\t$EFFECT_LIST_BULLET$[founder.GetShortUIName] gain [GetModifier('pam_grand_cathedral_02_started_modifier').GetNameWithTooltip] for #V 10 years#! #!"
  great_project_type_pam_cathedral_01_contribution_stained_glass: "ステンドグラス"
  great_project_type_pam_cathedral_02_contribution_stone: "$great_project_type_pam_cathedral_01_contribution_stone$"
  great_project_type_pam_cathedral_02_contribution_master_mason: "$great_project_type_pam_cathedral_01_contribution_master_mason$"

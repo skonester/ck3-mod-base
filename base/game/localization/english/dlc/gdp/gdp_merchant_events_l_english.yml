@@ -342,6 +342,10 @@
  gdp_merchant.9201.several_wounded.t: "Courtiers Wounded in Siege"
  gdp_merchant.9201.one_wounded_associate.t: "Associate Wounded in Siege"
  gdp_merchant.9201.several_wounded_associate.t: "Associates Wounded in Siege"
+ gdp_merchant.9201.gold_looted.t: "Company Gold Looted in Siege"
+ gdp_merchant.9201.gold_seized.t: "Merchant Gold Seized in Siege"
+ gdp_merchant.9202.gold_looted.t: "Company Gold Looted in Raid"
+ gdp_merchant.9202.gold_seized.t: "Merchant Gold Seized in Raid"
 
  broke_deal_opinion: "Broke Deal"
  gdp_repudiated_my_loan_opinion: "Repudiated My Loan"

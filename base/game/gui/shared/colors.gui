@@ -143,6 +143,16 @@ template Color_County_OutsideRealm
     using = Color_Red
 }
 
+template Color_Rural_Green
+{
+    color = { 0.22 0.26 0.16 1 }
+}
+
+template Color_Urban_Red
+{
+    color = { 0.3 0.19 0.24 1 }
+}
+
 # Colors for Courtier UI
 
 template Color_Courtier_Blue

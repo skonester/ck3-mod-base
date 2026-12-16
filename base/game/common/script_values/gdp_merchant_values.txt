@@ -216,6 +216,7 @@ merchant_competitive_pressure_spend_cost_value = 2
 merchant_competitive_pressure_organize_venture_cost_value = 1
 merchant_competitive_pressure_put_on_notice_cost_value = 1
 merchant_competitive_pressure_merge_company_cost_value = 2
+merchant_competitive_pressure_break_monopoly_cost_value = 2
 merchant_competitive_pressure_undercut_competition_gain_value = 2
 merchant_dominant_position_prestige_per_pressure_value = 150
 merchant_competitive_pressure_value = {
@@ -782,6 +783,8 @@ merchant_monopoly_trade_expertise_acceptance_value = {
 	else = { add = merchant_monopoly_trade_expertise_bonus_negative_value }
 }
 
+merchant_monopoly_outside_home_market_penalty_value = -15
+
 merchant_monopoly_held_complete_penalty_value = -10
 merchant_monopoly_held_partial_penalty_value = -5
 
@@ -850,6 +853,112 @@ merchant_monopoly_high_gold_cost_value = {
 		# Discount barons.
 		add = -1
 	}
+}
+
+break_monopoly_type_cost_multiplier_value = {
+	value = 1
+	if = {
+		limit = { is_complete_monopoly = yes }
+		add = 0.5
+	}
+	if = {
+		limit = { monopoly_type = exploitative }
+		add = 0.5
+	}
+}
+
+# Cost of breaking a Monopoly is scaled by the highest tier of the title holder or Trade League leader (depending on monopoly type)
+break_monopoly_owner_tier_cost_multiplier_value = {
+	value = 1
+	if = {
+		limit = { exists = title_owner }
+		add = {
+			value = title_owner.tier
+			subtract = 1
+			multiply = 0.25
+		}
+	}
+	else_if = {
+		limit = { exists = confederation_owner.leading_title.holder }
+		add = {
+			value = confederation_owner.leading_title.holder.highest_held_title_tier
+			subtract = 1
+			min = 0
+			multiply = 0.25
+		}
+	}
+}
+
+break_monopoly_prestige_cost_value = {
+	value = medium_prestige_value
+	multiply = {
+		value = scope:recipient.highest_held_title_tier
+		# Discount barons.
+		add = -1
+		min = 1
+	}
+	if = {
+		limit = { exists = scope:target }
+		multiply = scope:target.break_monopoly_type_cost_multiplier_value
+		multiply = scope:target.break_monopoly_owner_tier_cost_multiplier_value
+	}
+}
+
+break_monopoly_gold_value = {
+	value = scope:recipient.medium_gold_value
+	multiply = {
+		value = scope:recipient.highest_held_title_tier
+		# Discount barons.
+		add = -1
+		min = 1
+	}
+	if = {
+		limit = { exists = scope:target }
+		multiply = scope:target.break_monopoly_type_cost_multiplier_value
+		multiply = scope:target.break_monopoly_owner_tier_cost_multiplier_value
+	}
+}
+
+# Trade monopoly scope
+break_monopoly_competitive_pressure_cost_value = {
+	value = merchant_competitive_pressure_break_monopoly_cost_value
+	multiply = break_monopoly_type_cost_multiplier_value
+	multiply = break_monopoly_owner_tier_cost_multiplier_value
+	round = yes
+}
+
+# Trade monopoly scope
+break_monopoly_holder_trade_competitiveness_value = {
+	value = 0
+	if = {
+		limit = { exists = character_owner }
+		character_owner = { add = trade_competitiveness }
+	}
+	else_if = {
+		limit = { exists = title_owner }
+		title_owner.holder ?= { add = trade_competitiveness }
+	}
+	else = {
+		confederation_owner.leading_title.holder ?= { add = trade_competitiveness }
+	}
+}
+
+# Trade monopoly scope
+break_monopoly_holder_company_size_value = {
+	value = 0
+	character_owner ?= { add = company_size_value }
+}
+
+# Trade monopoly scope: -40 to 40, how much more competitive scope:actor is than the holder
+break_monopoly_relative_trade_competitiveness_value = {
+	value = scope:actor.trade_competitiveness
+	subtract = break_monopoly_holder_trade_competitiveness_value
+	divide = {
+		value = scope:actor.trade_competitiveness
+		add = break_monopoly_holder_trade_competitiveness_value
+		min = 1
+	}
+	multiply = 40
 }
 
 gdp_merchant_ai_trade_monopoly_chance_per_mille_value = {
@@ -2150,4 +2259,15 @@ gdp_trader_pin_scheme_count_value = {
 		limit = { gdp_trader_is_activity_scheme_trigger = yes }
 		add = 1
 	}
+}
+
+# Character scope (merchant company owner) when their company's holding falls to a siege or raid
+merchant_company_looted_chance_value = 25
+merchant_company_looted_gold_value = {
+	value = gold
+	multiply = 0.25
+}
+merchant_company_destroyed_gold_value = {
+	value = gold
+	multiply = 0.5
 }

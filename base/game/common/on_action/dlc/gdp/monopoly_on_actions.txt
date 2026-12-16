@@ -54,6 +54,14 @@ on_trade_monopoly_invalidated = {
 	}
 }
 
+# Fired when a trade monopoly gets reactivated due to it being actively used
+# root scope: the reactivated trade monopoly
+on_trade_monopoly_reactivated = {
+	effect = {
+		notify_trade_monopoly_reactivated_competitors_effect = yes
+	}
+}
+
 gdp_merchant_ai_trade_monopoly_pulse = {
 	trigger = {
 		is_ai = yes

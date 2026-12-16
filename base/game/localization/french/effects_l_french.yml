@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "Désigne [TARGET_CHARACTER.Custom('FR_le_Char_U_P')][TARGET_CHARACTER.GetUIName] comme [trader|El] de la [TRADE_ROUTE.GetName] via $TASK$"
  ASSIGN_TRADER_EFFECT_FIRST: "Vous devenez le [trader|El] de la [TRADE_ROUTE.GetName] via $TASK$"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName] devient le [trader|El] de la [TRADE_ROUTE.GetName] via $TASK$"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName|U] recevra [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] sur le [TRADE_MARKET.GetName|l] jusqu’au #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName|U] recevra [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] sur le [TRADE_MARKET.GetName|l] pendant #V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "Vous recevrez [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] sur le [TRADE_MARKET.GetName|l]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "Révoque l’exception de [tolls|El] [TARGET_CHARACTER.Custom('FR_du_Char_U_P')][TARGET_CHARACTER.GetUIName] sur le [TRADE_MARKET.GetName|l]"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "N’aura plus d’[fallback_heir|El] ou de [fallback_heir_title|El]"
  clear_fallback_succession_first: "Vous n’aurez plus d’[fallback_heir|El] ou de [fallback_heir_title|El]"
  clear_fallback_succession_third: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] n’aura plus d’[fallback_heir|El] ou de [fallback_heir_title|El]"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "Rejoint le [clergy|El]"
  join_organization_global_past: "A rejoint le [clergy|El]"
  join_organization_first: "Vous rejoignez le [clergy|El]"

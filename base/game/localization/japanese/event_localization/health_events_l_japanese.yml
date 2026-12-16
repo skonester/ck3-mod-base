@@ -267,7 +267,7 @@
  health.3101.e: "医者を呼んできてくれ！ 今すぐに！"
  health.3101.e.already_looking: "もうすぐだ！助けが来る！"
  health.3101.e_sick_physician: "私には新たな侍医が必要だ！"
- health.3101.e.tt: "使用人たちが、[court_physicians|E]となり得る人物を探してくれる"
+ health.3101.e.tt: "使用人たちが、[court_physician|E]となり得る人物を探してくれる"
  health.3101.tutorial.tt: "この選択肢を選択すると、あなたの病を治療できるかもしれない[GetCourtPositionType('court_physician_court_position').GetName()]を任命する方法が表示される。"
  health.3101.f: "おお、[ROOT.Char.GetFaith.HighGodName]よ、私はこのまま死ぬのでしょうか…！？"
  health_3101_already_looking_tt: "あなたはすでに[GetCourtPositionType('court_physician_court_position').GetName()]を捜し求めている"

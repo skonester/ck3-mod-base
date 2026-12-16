@@ -1,9 +1,5 @@
 ﻿l_spanish:
  ##### Great Plaza District Buildings #####
- republic_great_plaza_district: "Distrito de la gran plaza"
- republic_great_plaza_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[republic_government|E] @government_type_republic!\n$BULLET_WITH_TAB$[settlement_size|E] [settlement_size_i]\n$BULLET_WITH_TAB$[popular_opinion|E] [popular_opinion_i]\n$BULLET_WITH_TAB$[prosperity|E] [prosperity_i]\n$BULLET_WITH_TAB$[civic_tax_short|E] [civic_tax_i] e [urban_tax|El] [urban_tax_i]"
- republic_great_plaza_district_desc_flavor: "Un lugar para que la república organice su gobierno y gestione la ciudad."
- republic_great_plaza_district_rome_name: "Forum romanum"
  building_type_pb_republic_city_hall_01: "$republic_great_plaza_district$"
  building_type_pb_republic_city_hall_01_desc: "El ayuntamiento es el centro del gobierno de la ciudad. Es donde el alcalde y otros funcionarios se reúnen para discutir los asuntos de la urbe."
  pb_republic_city_hall_01: "Ayuntamiento"

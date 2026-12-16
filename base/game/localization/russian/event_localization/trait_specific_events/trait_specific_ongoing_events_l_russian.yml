@@ -170,7 +170,7 @@
  trait_specific_ongoing.2025.e.failure: "[ROOT.Char.Custom('GetCourtierPlural')|U] разгадали вашу уловку"
  trait_specific_ongoing.2025.every_courtier: "Все [actor.Custom('GetCourtier')]"
  trait_specific_ongoing.3001.t: "Беда не приходит одна"
- trait_specific_ongoing.3001.desc: "[Select_CString(sympathetic_character.IsFemale, 'Моя', 'Мой' )] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sympathetic_character') )] [sympathetic_character.GetTitledFirstName] подходит ко мне под конец речи перед [ROOT.Char.Custom('GetCourt_RU_3')], пока народ еще не разошелся.\n\n«[ROOT.Char.Custom('FormOfAddressForLiege')|U], говорят, у вас время от времени случается... меланхолия. Не хотелось бы вам обменяться опытом?»"
+ trait_specific_ongoing.3001.desc: "[Select_CString(sympathetic_character.IsFemale, 'Моя', 'Мой' )] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sympathetic_character') )] [sympathetic_character.GetTitledFirstName] подходит ко мне под конец речи перед [ROOT.Char.Custom('GetCourt_RU_Inst')], пока народ еще не разошелся.\n\n«[ROOT.Char.Custom('FormOfAddressForLiege')|U], говорят, у вас время от времени случается... меланхолия. Не хотелось бы вам обменяться опытом?»"
  trait_specific_ongoing.3001.a: "Конечно, нам будет о чем поговорить."
  trait_specific_ongoing.3001.b: "Нет у меня ничего подобного! О чем это вы?!"
  trait_specific_ongoing.3001.b.tt: "Ха-ха... Ха."

@@ -1,8 +1,4 @@
 ﻿l_polish:
- ##### Trade Post District #####
- trade_post_location_district: "Dzielnica faktorii"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods_i] [trade_goods|E]\n$BULLET_WITH_TAB$@trade_market_icon! [trade_market|E]\n$BULLET_WITH_TAB$[gold_i] [gold|E]\n$BULLET_WITH_TAB$[alliance_i] [alliance|E]\n\n#low Odblokowuje#!\n$BULLET_WITH_TAB$@trade_route_icon! [trade_routes|E] mogą rozpoczynać się na tym @trade_market_icon! [Concept('trade_market', 'rynku handlowym')|E]"
- trade_post_location_district_desc_flavor: "Rozległy kompleks handlowy, służący republikom i zamożnym patrycjuszom jako miejsce wymiany towarów i usług."
  # Trade Office #
  building_type_pb_trade_office_01: "Biuro handlowe"
  building_type_pb_trade_office_01_desc: "Urzędnicy tego biura handlowego rejestrują każdy ładunek, zatwierdzają każdą umowę i wysyłają raporty do kraju wraz z każdym statkiem."

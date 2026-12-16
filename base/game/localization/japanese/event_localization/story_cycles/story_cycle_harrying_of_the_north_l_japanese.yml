@@ -47,7 +47,7 @@
  ep3_story_cycle_harrying.0002.desc: "アングロ・サクソン人が再び[england.GetName]の王座についたことで、北部の蹂躙は真に終わりを迎えた。\n\n"
  ep3_story_cycle_harrying.0002.desc.hereward: "我々の大義は正しく、試練は過酷で、報復は苛烈であった。だがアングロ・サクソンの精神は勝利し、我々は今、本来の地位を取り戻し、この地を治めることができるようになった。\n\n剣を下ろすべき時が来たが、おそらく剣を鋤に変えるには早すぎるだろう。敵は依然として数多く存在する。だがザ・ウェイクの伝説は、記憶から徐々に消えていかなければならない。"
  ep3_story_cycle_harrying.0002.desc.ruler: "ノルマン人の侵略者たちは、我々の目の前から次々と消えていった。ある者は権力にしがみつき、ある者は祖国に帰ったが、それよりも多くの者がイングランドの美しい草の上に跪いている。\n\n誰も私の支配に異論を唱える者はいない。"
- ep3_story_cycle_harrying.0002.desc.therest: "ノルマン人の侵略は成功したかに思えたが、それはすぐ悪夢へと変わった。[uler_england.GetTitledFirstName]が権力の座に就いたことで、王位を狙う異国の者たちの野望はついに砕かれたのだった。少なくとも、今のところは。"
+ ep3_story_cycle_harrying.0002.desc.therest: "ノルマン人の侵略は成功したかに思えたが、それはすぐ悪夢へと変わった。[ruler_england.GetTitledFirstName]が権力の座に就いたことで、王位を狙う異国の者たちの野望はついに砕かれたのだった。少なくとも、今のところは。"
  ep3_story_cycle_harrying.0002.a: "喜んで早々に消し去ろう。"
  ep3_story_cycle_harrying.0002.b: "これでもう我が国が分断されることはない。"
  ep3_story_cycle_harrying.0002.c: "興味深い。"

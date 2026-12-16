@@ -5,7 +5,7 @@
  yearly_persian.1002.b: "めでたい日だ。誰かを訪問して過ごすのが一番だろう！"
  yearly_persian.1002.c: "家族と共に、伝統的なハフトスィーンの儀式に専念しよう。"
  yearly_persian.1002.d: "休むのは無理だ。仕事が多すぎる！"
- yearly_persian.1002.every_iranian_character: "すべての[iranian.GetName][culture_group|E]の封臣と廷臣"
+ yearly_persian.1002.every_iranian_character: "すべての[iranian.GetName][heritage|E]の封臣と廷臣"
  yearly_persian.1002.every_friend_and_neighboring_ruler: "すべての[friend|E]と近隣の[ruler|E]"
  yearly_persian.1002.every_spouse_and_close_family_member: "すべての[spouse|E]と[close_family_member|E]"
  yearly_persian.1101.t: "シュウービーヤ運動"

@@ -927,9 +927,8 @@ types TradeNeedsTypes
 				}
 				text_single = {
 					text = "[TradeMarket.GetNameNoTooltip|U]"
-					default_format = "#low"
+					default_format = "#clickable"
 					max_width = 180
-					using = Font_Size_Medium
 					align = nobaseline
 				}
 

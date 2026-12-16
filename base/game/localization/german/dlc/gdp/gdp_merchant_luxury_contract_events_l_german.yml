@@ -133,7 +133,7 @@
  gdp_merchant_luxury_contract.0053.success: "[hunter.GetFirstName|U] blickt schuldbewusst auf die gefesselte Bestie ([rich_local.Custom('GetAnimalType')]), allerdings nicht schuldig genug, um [hunter.Custom('DE_PRO_POS_S_3P')]en Stolz zu verhehlen."
  gdp_merchant_luxury_contract.0053.failure: "[hunter.GetFirstName|U] blickt niedergeschlagen zu Boden, während das restliche Dorf finster dreinschaut.\n\nAls [hunter.Custom('DE_PRO_PER_S_3P_N')] zurück zu [hunter.Custom('DE_PRO_POS_S_3P')]er Behausung geht, ist dort eine angebundene Bestie ([hunter.Custom('GetAnimalType')]) zu sehen."
  gdp_merchant_luxury_contract.0053.a: "„Was für eine wunderbare Kreatur …“"
- gdp_merchant_luxury_contract.0053.b: "„… Ich werde [rich_loyal.Custom('DE_ART_DEF_S_D')] [rich_local.GetTitleAsNameNoTooltip] sagen, wer sich das Tier genommen hat!“"
+ gdp_merchant_luxury_contract.0053.b: "„… Ich werde [rich_local.Custom('DE_ART_DEF_S_D')] [rich_local.GetTitleAsNameNoTooltip] sagen, wer sich das Tier genommen hat!“"
  gdp_merchant_luxury_contract.0053.b.flavor: "[hunter.GetFirstNameNoTooltip|U] ist von Eurer Kühnheit beeindruckt"
  gdp_merchant_luxury_contract.0053.c: "„Das war ein grässlicher Einfall …“"
  gdp_merchant_luxury_contract.0053.d: "„… doch trotzdem könnte ich [Select_CString(hunter.IsFemale, 'eine Frau', 'einen Mann')] wie Euch gebrauchen, [hunter.GetFirstNameNoTooltip].“"

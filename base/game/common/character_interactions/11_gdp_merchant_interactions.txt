@@ -5211,12 +5211,6 @@ request_trade_monopoly_for_character_interaction = {
 				scope:recipient = { is_hanseatic_league_member_trigger = yes }
 			}
 		}
-		scope:actor = {
-			OR = {
-				gold >= merchant_monopoly_base_gold_cost_value
-				has_strong_usable_hook = scope:recipient
-			}
-		}
 		scope:recipient = {
 			is_imprisoned = no
 			NOR = {
@@ -5275,6 +5269,14 @@ request_trade_monopoly_for_character_interaction = {
 		gdp_merchant_market_overlap_trigger = {
 			MERCHANT = scope:actor
 			TARGET = scope:recipient
+		}
+	}
+	can_send = {
+		scope:actor = {
+			OR = {
+				gold >= merchant_monopoly_base_gold_cost_value
+				has_strong_usable_hook = scope:recipient
+			}
 		}
 	}
 
@@ -5408,32 +5410,37 @@ request_trade_monopoly_for_character_interaction = {
 							}
 							if = {
 								limit = {
-									scope:is_complete_monopoly = yes
-									scope:is_exploitative_monopoly = yes
+									exists = scope:trade_market
+									OR = {
+										scope:is_complete_monopoly = yes
+										exists = scope:trade_good_category_type
+									}
 								}
-								custom_tooltip = request_monopoly.tt.complete_exploitative
-							}
-							else_if = {
-								limit = { scope:is_complete_monopoly = yes }
-								custom_tooltip = request_monopoly.tt.complete_normal
-							}
-							else_if = {
-								limit = {
-									exists = scope:trade_good_category_type
-									scope:is_exploitative_monopoly = yes
+								if = {
+									limit = {
+										scope:is_complete_monopoly = yes
+										scope:is_exploitative_monopoly = yes
+									}
+									custom_tooltip = request_monopoly.tt.complete_exploitative
 								}
-								custom_tooltip = request_monopoly.tt.specific_exploitative
-							}
-							else = {
-								#limit = { exists = scope:trade_good_type }
-								custom_tooltip = request_monopoly.tt.specific_normal
-							}
-							hidden_effect = {
-								request_monopoly_effect = {
-									OWNER_PARAM = owning_character
-									OWNER = scope:actor
+								else_if = {
+									limit = { scope:is_complete_monopoly = yes }
+									custom_tooltip = request_monopoly.tt.complete_normal
 								}
-								notify_trade_monopoly_competitors_effect = yes
+								else_if = {
+									limit = { scope:is_exploitative_monopoly = yes }
+									custom_tooltip = request_monopoly.tt.specific_exploitative
+								}
+								else = {
+									custom_tooltip = request_monopoly.tt.specific_normal
+								}
+								hidden_effect = {
+									request_monopoly_effect = {
+										OWNER_PARAM = owning_character
+										OWNER = scope:actor
+									}
+									notify_trade_monopoly_competitors_effect = yes
+								}
 							}
 						}
 						scope:recipient = {
@@ -5625,6 +5632,14 @@ request_trade_monopoly_for_character_interaction = {
 			add = -50
 			scope:is_complete_monopoly = yes
 			desc = MONOPOLY_COMPLETE_REASON
+		}
+
+		# Only patricians can monopolize outside their domicile market
+		modifier = {
+			add = merchant_monopoly_outside_home_market_penalty_value
+			exists = scope:trade_market
+			NOT = { scope:actor.domicile.domicile_location.barony.trade_market ?= scope:trade_market }
+			desc = request_monopoly_outside_home_market_acceptance
 		}
 
 		# Amount of monopolies

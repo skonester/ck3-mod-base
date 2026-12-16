@@ -152,7 +152,7 @@
  on_declared_war_in_admin: "@warning_icon! #X Ponieważ wypowiadasz w [Concept('administrative_government', 'rządzie administracyjnym')|E] [Concept('war', 'wojnę')|E]:#!"
  admin_vassal_modify_vassal_contract_interaction: "$admin_liege_modify_vassal_contract_interaction$" #just like Vassal Contract, we want the interaction to have the same name both ways (unless we change that too, but this is more consistent with non-admin realms)
  admin_vassal_modify_vassal_contract_interaction_send: "Zażądaj zmiany"
- admin_vassal_modify_vassal_contract_interaction_desc: "Poproś seniora osoby znanej jako [puppet_or_actor.GetShortUINameNotMeNoTooltipltip] o zmianę [Concept('province_administration_short', 'administracji')|E], którą ma [actor.Custom( 'GetProvinceConcept' )|l] wspomnianej osoby"
+ admin_vassal_modify_vassal_contract_interaction_desc: "Poproś seniora osoby znanej jako [puppet_or_actor.GetShortUINameNotMeNoTooltip] o zmianę [Concept('province_administration_short', 'administracji')|E], którą ma [actor.Custom( 'GetProvinceConcept' )|l] wspomnianej osoby"
  admin_vassal_modify_vassal_contract_interaction_extra_icon: "$hook_extra_icon$"
  admin_liege_modify_vassal_contract_interaction: "Zmodyfikuj administrację, którą ma [GetPlayer.Custom( 'GetProvinceConceptNoTooltip' )|l]"
  admin_liege_modify_vassal_contract_interaction_desc: "Zmień administrację, którą ma [puppet_or_actor.Custom( 'GetProvinceConcept' )|l] osoby znanej jako [recipient.GetShortUINameNotMeNoTooltip]"
@@ -160,7 +160,7 @@
  OPTION_DOMINANT_FAMILY: "Wykorzystaj pozycję [Concept('dominant_family', 'dominującej rodziny')|E]"
  OPTION_CLEAR_DEBT: "Spłać [treasury_i] [treasury_debt|El]"
  AI_POWERFUL_FAMILY: "[puppet_or_actor.GetShortUINameNotMe] należy do [Concept('powerful_family', 'wpływowej rodziny')|E]: $VALUE|=+0$"
- AI_GOVERNOR_EFFICIENCY: "[governor_efficiency|E], którym jest [puppet_or_actor.GetShortUINotMeNameNoTooltip|U]: $VALUE|=+0$"
+ AI_GOVERNOR_EFFICIENCY: "[governor_efficiency|E], którym jest [puppet_or_actor.GetShortUINameNotMeNoTooltip|U]: $VALUE|=+0$"
  AI_SAME_HOUSE: "[puppet_or_actor.GetShortUINameNotMe] to członek [Concept('house', 'rodu')|E] osoby znanej jako [recipient.GetShortUINameNotMe]: $VALUE|=+0$"
  transfer_county_interaction: "Przekaż hrabstwo"
  transfer_county_interaction_desc: "Przekaż [county|El] gubernatorowi"

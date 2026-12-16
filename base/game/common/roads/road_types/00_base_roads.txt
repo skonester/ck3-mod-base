@@ -4871,7 +4871,7 @@ capua_to_roma_road = {
 		2591 #SEGNI
 		2589 #PALESTRINA
 		2575 #ROMA
-		2577 #VATICANO
+		2576 #OSTIA
 	}
 }
 
@@ -19488,6 +19488,8 @@ rohana_to_phiti_road = {
 roma_to_firenze_road = {
 	tier = 1
 	provinces = {
+		2576 #OSTIA
+		2575 #ROMA
 		2577 #VATICANO
 		2573 #SUTRI
 		2571 #CIVITAVECCHIA
@@ -19502,6 +19504,8 @@ roma_to_firenze_road = {
 roma_to_spoleto_road = {
 	tier = 1
 	provinces = {
+		2576 #OSTIA
+		2575 #ROMA
 		2577 #VATICANO
 		2579 #FARFA
 		2586 #TERNI

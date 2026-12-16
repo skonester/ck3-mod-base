@@ -34,7 +34,7 @@
  pb_entrepot_03: "$pb_entrepot$ III"
  pb_entrepot_04: "$pb_entrepot$ IV"
  ### Fortification
- # Border Forts
+ # Forts
  building_type_pb_border_forts_01: "$border_forts_district$"
  building_type_pb_border_forts_01_desc: "$border_forts_district_desc_flavor$"
  pb_border_forts: "Festen"
@@ -238,7 +238,7 @@
  landing_sites_3: "$building_type_landing_sites$ III"
  landing_sites_4: "$building_type_landing_sites$ IV"
  landing_sites_5: "$building_type_landing_sites$ V"
- ##### Border Forts Buildings #####
+ ##### Forts Buildings #####
  building_type_local_patrols: "Örtliche Patrouillen"
  local_patrols_1: "$building_type_local_patrols$"
  local_patrols_2: "$building_type_local_patrols$ II"

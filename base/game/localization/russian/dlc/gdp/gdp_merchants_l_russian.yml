@@ -3,7 +3,7 @@
  # MERCHANT GOVERNMENT
  merchant_government: "Торговец"
  merchant_government_with_icon: "@government_type_merchant! $merchant_government$"
- merchant_government_adjective: "Торговец"
+ merchant_government_adjective: "Торгов"
  merchant_government_tt: "Вы [merchant|El]"
  merchant_government_realm: "Торговая компания"
  merchant_government_desc: "\n$game_concept_merchant_desc$\n\n#F Что у торговца, чьи шелка украшают императоров, что у небольшой семейной лавки, продающей немудрёные товары, одна цель: золото.\n\nТорговцы вписывают свои имена в историю не по праву рождения, а благодаря с трудом заработанной репутации, сохранённой для потомков в каждой сделке, каждой бирке на камне или палке.#!"

@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "土地は、その場所によって狩猟の適性が異なります。自然が広がっていたり、人里から離れていたり、最近[hunt_sightings_no_prefix|E]があったり、特別な[buildings|E]がある土地では、[hunt_success_chance_no_prefix|E]が高くなります。"
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt: "[culture|E]は狩りを行えない"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E]が殺生を認めていない"
  #Province Descs
  activity_hunt_province_desc: "あなたは[ROOT.Province.GetName]で狩りを行う\n様々な要素が[hunt_success_chance|E]に影響する\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')|U]の発見#!\n"

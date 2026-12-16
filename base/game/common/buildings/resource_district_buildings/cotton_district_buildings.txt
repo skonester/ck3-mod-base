@@ -39,7 +39,7 @@
 	}
 
 	next_building = minor_cotton_fields_2
-	type_icon = "resource_buildings/cotton_buildings.dds"
+	type_icon = "regular_buildings/minor_cotton_fields.dds"
 	
 	ai_value = {
 		base = 10

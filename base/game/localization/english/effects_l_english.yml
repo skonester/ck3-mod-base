@@ -1548,7 +1548,7 @@
  ASSIGN_TRADER_EFFECT_FIRST: "You become the [trader|E] of [TRADE_ROUTE.GetName] using $TASK$"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.GetUIName] becomes the [trader|E] of [TRADE_ROUTE.GetName] using $TASK$"
 
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U] will be granted [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E] in [TRADE_MARKET.GetName] until #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U] will be granted [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E] in [TRADE_MARKET.GetName] for #V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "You will be granted [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! [tolls|E] in [TRADE_MARKET.GetName]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
 
@@ -4027,7 +4027,7 @@ REMOVE_JOINED_FACTION_DISCONTENT_EFFECT_FIRST: "[CHARACTER.GetShortUINamePossess
  clear_fallback_succession_first: "You will no longer have a [fallback_heir|E] or [fallback_heir_title|E]"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U] will no longer have a [fallback_heir|E] or [fallback_heir_title|E]"
 
- # Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ # Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "Joins the [clergy|E]"
  join_organization_global_past: "Joined the [clergy|E]"
  join_organization_first: "You join the [clergy|E]"

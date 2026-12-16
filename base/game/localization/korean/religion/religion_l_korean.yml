@@ -713,7 +713,7 @@
  doctrine_parameter_comforts_in_demand: "[GetTradeGoodCategory('trade_category_comforts').GetName] 판매 가격 1% 증가"
  special_doctrine_nothing_of_the_slain_name: "살생의 산물 거부"
  special_doctrine_nothing_of_the_slain_descriptive_name: "$special_doctrine_nothing_of_the_slain_name$"
- special_doctrine_nothing_of_the_slain_desc: "우리는 어떤 동물의 고기도 먹어서는 안 되며 그 가죽이나 모피도 사용해서는 안 됩니다. 눈에 보이지 않을 만큼 작은 생명체조차 해치는 것을 용납할 수 없기에 물을 마시기 전에는 반드시 걸러서 끓입니다."
+ special_doctrine_nothing_of_the_slain_desc: "우리는 어떤 동물의 고기도 먹어서는 안 되며, 그 가죽이나 털을 써서도 안 됩니다. 마시는 물조차 걸러서 끓인 뒤에야 마실 수 있습니다. 눈에 보이지 않을 만큼 작은 것조차 해치는 일은 생각만 해도 견딜 수 없기 때문입니다."
  doctrine_parameter_leather_forbidden: "이 [faith|E]의 [buildings|E]에서 [GetTradeGoodType('trade_good_leather').GetName] 및 [GetTradeGoodType('trade_good_furs').GetName] 대신 [GetTradeGoodType('trade_good_textiles').GetName], [GetTradeGoodCategory('trade_category_fabrics').GetName], [GetTradeGoodType('trade_good_hemp').GetName] 수요 발생"
  doctrine_parameter_leather_buildings_forbidden: "[GetBuildingType('cattle_tannery_1').GetName], [GetBuildingType('wool_tannery_1').GetName], [GetBuildingType('furs_tannery_1').GetName], [GetBuildingType('cordwainers_1').GetName], [GetBuildingType('saddlers_1').GetName], [GetBuildingType('guild_tannery_1').GetName], [GetBuildingType('guild_parchment_workshop_1').GetName] 계열 [building|E] 건설 불가"
  doctrine_parameter_textiles_in_demand: "[GetTradeGoodType('trade_good_textiles').GetName] 판매 가격 1% 증가"

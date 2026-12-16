@@ -1,5 +1,5 @@
 ﻿l_japanese:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "信条を伝道する"
  spread_personal_tenet_intent_desc: "耳を傾ける客人たちに[personal_tenet|E]を説き、自身の信条として受け入れさせることで[tenet_popularity|E]を高めるべきだ。"

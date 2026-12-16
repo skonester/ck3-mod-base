@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular:0 "Some ground is more suitable for hunting than others; the [hunt_success_chance_no_prefix|E] will be higher in provinces which are wild, remote, have recent [hunt_sightings_no_prefix|E], or have special [buildings|E]."
  hunt_success_bar:0 "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt:0 "[culture|E] is unable to Hunt"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E] does not allow Slaying"
  # Province Descs
  activity_hunt_province_desc:1 "You hold a Hunt in [ROOT.Province.GetName]\nVarious factors influence [hunt_success_chance|E]\n"
  activity_hunt_province_desc_standard_sighting:0 "#P +++ [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')|U] Sighting#!\n"

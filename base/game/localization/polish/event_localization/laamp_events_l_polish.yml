@@ -9,7 +9,7 @@
  ep3_laamps.0001.b: "[alt_1.GetFirstNameNoTooltipRegnal] przejmuje wszystko."
  target_character_government: "[government|E]: [TARGET_CHARACTER.GetGovernment.GetName|l]"
  target_character_independent: "[independent_ruler|E]"
- target_character_liege: "[Select_CString(TARGET_CHARACTER.IsIndependentRuler, 'Independent', 'Vassal of')][Select_CString(TARGET_CHARACTER.IsIndependentRuler, \"\", TARGET_CHARACTER.GetLiege.GetName)]"
+ target_character_liege: "[Select_CString(TARGET_CHARACTER.IsIndependentRuler, 'Independent', 'Vassal of')][Select_CString(TARGET_CHARACTER.IsIndependentRuler, "", TARGET_CHARACTER.GetLiege.GetName)]"
  ep3_laamps.0001.c: "[alt_2.GetFirstNameNoTooltipRegnal] musi zadbać o przyszłość naszego rodu."
  ep3_laamps.0001.d: "Teraz rządzi nami [alt_3.GetFirstNameNoTooltipRegnal]."
  ep3_laamps.0001.e: "Czas minął…"

@@ -151,7 +151,7 @@
  ADMIN_WINDOW_MERIT_ITEM_DESC: "[Character.GetShortUINameNotMeNoTooltip] – [Character.GetMerit|V0]"
  VASSAL_DIRECTIVE_ICON_TOOLTIP: "#T [vassal_directive|E]: [Character.Custom('vassal_directive_text_and_icon')|V]#!\n[Character.Custom('vassal_directive_text')]"
  ADMIN_WINDOW_MERIT_POOLS: "#high Pule zasług:#!"
- ADMIN_WINDOW_MERIT_POOLS_REQUIRED_MERIT: "[characters|E], których [merit_level|El] to minimum $MERIT_LEVEL$ i które #bold nie#! są [Concept('governor', 'gubernatorem')|E] tytułu wyższego [Concept('title_tier', 'poziomu')|E] zyskują [provinces|El] ([AdminMeritPool.GetTitleTierNamel]) z następującymi administracjami:"
+ ADMIN_WINDOW_MERIT_POOLS_REQUIRED_MERIT: "[characters|E], których [merit_level|El] to minimum $MERIT_LEVEL$ i które #bold nie#! są [Concept('governor', 'gubernatorem')|E] tytułu wyższego [Concept('title_tier', 'poziomu')|E] zyskują [provinces|El] ([AdminMeritPool.GetTitleTierName|l]) z następującymi administracjami:"
  ADMIN_WINDOW_MERIT_POOLS_TYPE_CIVILIAN: "Cywilna"
  ADMIN_WINDOW_MERIT_POOLS_TYPE_MILITARY: "Wojskowa"
  ADMIN_WINDOW_MERIT_POOLS_CIVILIAN: "$ADMIN_WINDOW_MERIT_POOLS_TYPE_CIVILIAN$ [merit_pool|El] z tytułem następującego [Concept('title_tier', 'poziomu')|E]: [AdminMeritPool.GetTitleTierName]"

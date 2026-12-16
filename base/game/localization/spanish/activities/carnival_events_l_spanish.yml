@@ -241,7 +241,7 @@
  carnival.1017.c.tt.toast: "[intent_target.Custom('ES_ElLa')|U] [intent_target.GetTitledFirstName|l] y tú congeniáis al hablar de un libro interesante"
  ## Event - Flowers & song
  carnival.1018.t: "Amor y juegos"
- carnival.1018.desc: "Una muchedumbre se ha reunido en la plaza para ver una competición de fuerza y habilidad. Se juega a la soga, la lucha y las carreras a pie mientras el público anima. La atmósfera es jovial y amistosa.\n\n[intent_target.Custom('ES_ElLa')|U] [intent_target.GetTitledFirstName|l] parece impresionad[intent_target.Custom('ES_OA')] por la maña mostrada y no hace más que desviar la mirada hacia [contender.Custom('ES_ElLa')] [contender.GetTitledFirstName|l]. Si quiero ganarme su favor, tendré que superar de algún modo a [contender.GetFirstNameNoTootip]."
+ carnival.1018.desc: "Una muchedumbre se ha reunido en la plaza para ver una competición de fuerza y habilidad. Se juega a la soga, la lucha y las carreras a pie mientras el público anima. La atmósfera es jovial y amistosa.\n\n[intent_target.Custom('ES_ElLa')|U] [intent_target.GetTitledFirstName|l] parece impresionad[intent_target.Custom('ES_OA')] por la maña mostrada y no hace más que desviar la mirada hacia [contender.Custom('ES_ElLa')] [contender.GetTitledFirstName|l]. Si quiero ganarme su favor, tendré que superar de algún modo a [contender.GetFirstNameNoTooltip]."
  carnival.1018.a: "¡[contender.GetHerHim|U] aplastaré en el recinto de lucha!"
  carnival.1018.b: "Igual puedo convencer[contender.GetHerHim] para que caiga, ¿no?"
  carnival.1018.c: "Ridiculizar[contender.GetHerHim] delante [intent_target.Custom('ES_DelDela')] [intent_target.GetTitledFirstNameNoTooltip|l]"

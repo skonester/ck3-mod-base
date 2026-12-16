@@ -1,5 +1,5 @@
 ﻿l_german:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "Grundsatz predigen"
  spread_personal_tenet_intent_desc: "Ihr wollt empfänglichen Gästen Euren [Concept('personal_tenet', 'persönlichen Grundsatz')|E] predigen, damit sie ihn selbst annehmen und seine [tenet_popularity|E] steigt."

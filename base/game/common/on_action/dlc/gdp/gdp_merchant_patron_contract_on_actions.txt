@@ -10,7 +10,7 @@ merchant_base_patron_contract_scheme_on_going_events = {
 		100 = merchant_patron_hobnob_patron_contract_scheme_ongoing_events
 		##################################################
 		# Generic Agent events
-		100 = agent_events_on_action							#	General agent events.
+		4 = agent_events_on_action							#	General agent events.
 	}
 }
 

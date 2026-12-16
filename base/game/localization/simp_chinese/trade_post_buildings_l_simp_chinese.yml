@@ -1,8 +1,4 @@
 ﻿l_simp_chinese:
- ##### Trade Post District #####
- trade_post_location_district: "贸易站区"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods_i][trade_goods|E]\n$BULLET_WITH_TAB$@trade_market_icon![trade_market|E]\n$BULLET_WITH_TAB$[gold_i][gold|E]\n$BULLET_WITH_TAB$[alliance_i][alliance|E]\n\n#low 解锁#!\n$BULLET_WITH_TAB$允许在该@trade_market_icon![trade_market|E]开启@trade_route_icon![trade_routes|E]"
- trade_post_location_district_desc_flavor: "一个大型贸易场所，供各个共和国和富有的贵人进行商品和服务的交易。"
  # Trade Office #
  building_type_pb_trade_office_01: "贸易处"
  building_type_pb_trade_office_01_desc: "该贸易处的文书登记每一批货物，为每一份合同盖章，并随每艘船将报告送回本土。"

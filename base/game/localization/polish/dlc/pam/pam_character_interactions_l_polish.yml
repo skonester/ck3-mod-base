@@ -111,7 +111,7 @@
  recipient_secondary_request_realm_priest_replacement_interaction: "Kandydat"
  request_realm_priest_replacement_ai_different_rite: "Mój [Concept( 'realm_priest', actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName )|El] praktykuje inny [rite|El]: $VALUE|=+0$"
  new_realm_priest_toast_title: "Wyznaczono nową osobę na stanowisko: [actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName|l]"
- # Toast for replacing the seat yourself instead of petitioning the Church (councillor_court_chaplain's on_fired_from_position)
+ # Toast when you replace your realm priest yourself instead of petitioning the Church
  pam_replaced_own_realm_priest_toast: "Wymiana księdza bez zgody Kościoła"
  pam_replaced_own_realm_priest_catalyst_tt: "Wywołuje w [Concept('the_christian_church', 'Kościele chrześcijańskim')|E] [situation_catalyst|E] „#italic $catalyst_the_christian_church_requested_realm_priest_replacement_desc$#!”:\n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('major_plus_situation_catalyst_gain')|+0=] w kierunku fazy „[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]”\n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('medium_situation_catalyst_gain')|+0=] w kierunku fazy „[GetSituationType('the_christian_church').GetPhaseType('reform_phase').GetName]”"
  REQUEST_REALM_PRIEST_REPLACEMENT_NOTIFICATION: "Mój kapelan, [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName], wyprowadza mnie z równowagi. Dla dobra miejsca o nazwie [actor.GetPrimaryTitle.GetNameNoTier], a także wiary, trzeba zastąpić tego człowieka!"
@@ -226,7 +226,7 @@
  appoint_cardinal_interaction_max_cardinals_tt: "Twoja [Concept('faith', 'wiara')|El] musi mieć mniej niż 70 [Concept('cardinals', 'kardynałów')|E]"
  pam_interaction_clerical_gender_tt: "Musi być zgodność z [Concept('doctrine', 'doktryną')|E] płci duchowieństwa w tym [Concept('rite', 'obrządku')|E]"
  request_court_chaplain_cardinalate_interaction: "Zażądaj diecezji kardynalskiej dla osoby, którą jest [actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName|l]"
- request_court_chaplain_cardinalate_interaction_desc: "Złóż petycję, której adresatem będzie [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')|l]. Poproś, aby osoba znana jako [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V] została wyniesiona do [Concept('college_of_cardinals', 'Kolegium Kardynalskiego')|E].\n\n#help Tylko [cardinal|El] może objąć stanowisko kolejnej głowy wiary, a kardynała zawdzięczającego ci czerwony kapelusz warto przy sobie zatrzymać.#!\n\n#weak [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName] obejmie własną diecezję kardynalską, zrezygnuje ze swojego miejsca w twojej [Concept('council', 'radzie')|E] i stanie się twoim [Concept('external_clerical_puppet', 'marionetkowym władcą duchownym')|E], o ile nie masz innych#!"
+ request_court_chaplain_cardinalate_interaction_desc: "Wystąp z prośbą, by twoja [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')|l] wprowadziła osobę znaną jako [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName] do [Concept('college_of_cardinals', 'Kolegium Kardynalskiego')|E], w rezultacie czego opuści twój [court|El] i stanie się twoim [Concept('external_clerical_puppet', 'marionetkowym władcą duchownym')|E], jeśli jeszcze go nie masz"
  request_court_chaplain_cardinalate_interaction_notification: "Mój kapelan, [actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName], troszczy się o dusze w moim państwie z mądrością i niestrudzonym oddaniem. Wynieś tę osobę do Kolegium Kardynalskiego – nasza wiara nie znajdzie wierniejszego sługi."
  request_court_chaplain_cardinalate_interaction_toast: "Przyznano diecezję kardynalską"
  request_court_chaplain_cardinalate_interaction_decline_toast: "[recipient.GetShortUINameNotMeNoTooltip] odmawia wyniesienia do [Concept('college_of_cardinals', 'Kolegium Kardynalskiego')|E] osoby pełniącej u ciebie funkcję, którą jest [actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName|l]"
@@ -345,7 +345,7 @@
  sp_ful_loss_due_to_immoral: "#weak #EMP [spiritual_fulfillment|E] utracone wskutek niemoralnych [Concept('traits', 'cech')|E] osoby znanej jako [actor.GetShortUINameNotMe] lub jej niskiego [Concept('piety_level', 'poziomu religijności')|E]#!#!"
  pam_interactions_events.0001.opening: "Wasza Czcigodność!"
  pam_interactions_events.0001.hook_intro: "Oczywiście! Muszę zapewnić Ci wsparcie."
- pam_interactions_events.0001.intro: "Godne to i sprawiedliwe zabiegać o przychylność osoby, którą jest [recipient.GetTitleAsNameNotMe]."
+ pam_interactions_events.0001.intro: "Godne to i sprawiedliwe zabiegać o przychylność osoby, którą jest [recipient.GetTitleAsName]."
  pam_interactions_events.0001: "Wszak wszystkie tytuły tego świata, które zna wiara [recipient.GetFaith.GetReligion.GetAdjective|l], są objęte świętą wolą [recipient.GetFaith.HighGodNamePossessive]."
  pam_interactions_events.0001.mid: "[recipient.GetFaith.HouseOfWorshipPlural] w Twoim państwie będą rozbrzmiewać kazaniami wywyższającymi Twój mandat i składać dzięki, że z woli [recipient.GetFaith.HighGodNamePossessive] [ROOT.Char.GetTitleAsNameNoTooltip] Twojego pokroju sprawuje władzę nad miejscem o nazwie [actor.GetPrimaryTitle.GetNameNoTier]."
  pam_interactions_events.0001.tithe: "\n\nW związku z wypłatą dziesięciny"
@@ -931,9 +931,7 @@
  demand_child_as_monk_ai_rival: "Jesteś moim [Concept('rival', 'rywalem')|E]: $VALUE|=+0$"
  demand_child_as_monk_ai_priest_cloister: "Twoja [ecclesiastical_domicile_building|El] obejmuje [GetDomicileBuilding('cloister_01').GetName|l]: $VALUE|=+0$"
  INVITE_DEVOTED_TO_CLERICAL_LIEGE: "Złożenie ślubów swojemu duchowemu [Concept('liege', 'seniorowi')|E]: $VALUE|=+0$"
- # Hook extra-icon tooltips for interactions that show the hook icon. The base
- # game uses <key>_extra_icon: $hook_extra_icon$ for every hook-bearing send
- # option; the following keys were missing in vanilla loc.
+ # Interactions that show the hook icon need a <key>_extra_icon tooltip
  appoint_cardinal_interaction_extra_icon: "$hook_extra_icon$"
  demand_child_as_monk_interaction_extra_icon: "$hook_extra_icon$"
  ecclesiastic_grant_claim_interaction_extra_icon: "$hook_extra_icon$"
@@ -1063,7 +1061,7 @@
  pam_interactions_events.0050.aa.tt: "Daj temu pozbawionemu miłości chamidłu nauczkę. Niech to będzie dla [puppet_or_actor.Custom('PL_niego_niej')] lekcja, że ma się wyrzec wszelkich potrzeb i pragnień względem ciała…"
  pam_interactions_events.0050.a: "[recipient.GetFaith.PositiveAfterLife] – jak tam trafić? Poprzez miłość i oddanie."
  pam_interactions_events.0050.a.tt: "Dzięki twoim wskazówkom ta para na skraju rozstania być może znalazła w sobie nadzieję."
- pam_interactions_events.0050.b: "Dotrzymaj przysięgi złożonej przed obliczem [recipient.GetFaith.GoodGodNamesPossessive]"
+ pam_interactions_events.0050.b: "Dotrzymaj przysięgi złożonej przed obliczem [recipient.GetFaith.GoodGodNames]"
  pam_interactions_events.0050.c: "Ta pogarda dla świętego związku małżeństwa to bluźnierstwo!"
  pam_interactions_events.0050.d: "Módlcie się wspólnie, proście [recipient.GetFaith.HighGodNamePossessive] o pomoc."
  ASK_FOR_DIVORCE_NOTIFICATION_INCESTUOUS: "\n\nTo kazirodczy związek, nienaturalny układ, który należy skończyć!"
@@ -1571,7 +1569,7 @@
  ecclesiastic_de_jure_refusal_toast_tt_puppeteer: "[recipient.GetTitledFirstNameNoTooltip] odmawia osobie znanej jako [puppet_or_actor.GetShortUINameNotMe] przysługujących jej praw #EMP de iure#!"
  pam_interactions_events.0094.opening: "Niech [ROOT.Char.GetTitleAsName] w swej prawości przyjmie moje pozdrowienia!"
  pam_interactions_events.0094.desc_conversion: "Szerz słowo płynące z mądrości [cleric.GetFaith.HighGodNamePossessive] na ziemiach znanych jako [target.GetNameNoTier]! Nie szczędź rózgi tamtejszemu krnąbrnemu ludowi ani potęgi hufców, które tworzą twoi [ROOT.Char.Custom('GetFighterTermPlural')], w obronie cnót tej ziemi.\n\n[target.GetTierAsNameNoTooltip] to Twoje ziemie, więc powinny podlegać Twoim rządom. Są poddane opatrzności każdej osoby sprawującej władzę jako [ROOT.Char.GetTitleAsName] [ROOT.Char.GetPrimaryTitle.GetAdjective], #EMP de iure#! aż po wsze czasy."
- pam_interactions_events.0094.desc: "[cleric.GetFaith.GetAdherentNamePlural|U] z obszaru znanego jako [target.GetNameNoTooltip] mogą się radować! O, jakże pragnęli zjednoczyć się ze swoimi braćmi i siostrami zamieszkującymi miejsce o nazwie [ROOT.Char.GetPrimaryTitle.GetNameNoTier]!\n\nTo, co żyło w sercach mieszkańców [target.GetAdjectiveNoTooltip], [cleric.GetTitleAsName] wdraża jako prawo, spełniając wolę [cleric.GetFaith.HighGodNamePossessive] – od teraz w mniemaniu władców wielu krain [target.GetTierAsNameNoTooltip] to ziemie #EMP de iure#! należące do miejsca znanego jako [ROOT.Char.GetPrimaryTitle.GetAdjectiveNoTierNoTooltip]."
+ pam_interactions_events.0094.desc: "[cleric.GetFaith.GetAdherentNamePlural|U] z obszaru znanego jako [target.GetNameNoTooltip] mogą się radować! O, jakże pragnęli zjednoczyć się ze swoimi braćmi i siostrami zamieszkującymi miejsce o nazwie [ROOT.Char.GetPrimaryTitle.GetNameNoTier]!\n\nTo, co żyło w sercach mieszkańców [target.GetAdjectiveNoTooltip], [cleric.GetTitleAsName] wdraża jako prawo, spełniając wolę [cleric.GetFaith.HighGodNamePossessive] – od teraz w mniemaniu władców wielu krain [target.GetTierAsNameNoTooltip] to ziemie #EMP de iure#! należące do miejsca znanego jako [ROOT.Char.GetPrimaryTitle.GetNameNoTierNoTooltip]."
  pam_interactions_events.0094.a: "[target.GetNameNoTierNoTooltip] i [ROOT.Char.GetPrimaryTitle.GetNameNoTierNoTooltip] zostają złączone wieczną więzią."
  pam_interactions_events.0095.opening: "Niech [ROOT.Char.GetTitleAsName] ziem znanych jako [target_county.GetNameNoTier] oraz i licznych innych terenów przyjmie moje pozdrowienia!"
  pam_interactions_events.0095.desc: "Spłynęło na Ciebie błogosławieństwo [cleric.GetFaith.HighGodNamePossessive]! W ramach aktu mądrości [cleric.GetFaith.HighGodNamePossessive] całe terytorium znane jako [target.GetName] trafiło pod wieczną ochronę osoby, którą jest [de_jure_master.GetTitleAsName] miejsca o nazwie [de_jure_master.GetPrimaryTitle.GetName].\n\nJa, [cleric.GetTitleAsName], ogłaszam ten dekret w imieniu tych, którymi są [cleric.GetFaith.GetAdherentNamePlural] z ziem [target.GetAdjectiveNoTooltip], a także w imieniu osoby, którą jest [de_jure_master.GetTitleAsNameNoTooltip], oraz wszystkich tych, którzy dostrzegają mądrość w tym podziale #EMP de iure#! śmiertelnych państw poddanych woli [cleric.GetFaith.HighGodNamePossessive]."

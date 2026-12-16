@@ -398,23 +398,32 @@ window = {
 							blockoverride "scrollbox_content"
 							{
 								# Distribution Routes Header
-								text_label_left = {
-									visible = "[Not( CanPlayerUseProfitMode )]"
-									datacontext = "[TradeWindow.GetCharacterMaxTradeRoutesTooltip]"
+								hbox = {
 									layoutpolicy_horizontal = expanding
-									autoresize = no
-									text = "YOUR_DISTRIBUTION_ROUTES_TITLE"
+									text_label_left = {
+										visible = "[Not( CanPlayerUseProfitMode )]"
+										datacontext = "[TradeWindow.GetCharacterMaxTradeRoutesTooltip]"
+										layoutpolicy_horizontal = expanding
+										autoresize = no
+										text = "YOUR_DISTRIBUTION_ROUTES_TITLE"
 
-									tooltipwidget = {
-										widget_value_breakdown_tooltip = {
-											blockoverride "header_text"
-											{
-												text = "game_concept_distribution_routes"
+										tooltipwidget = {
+											widget_value_breakdown_tooltip = {
+												blockoverride "header_text"
+												{
+													text = "game_concept_distribution_routes"
+												}
 											}
 										}
+
+										using = tooltip_se
 									}
 
-									using = tooltip_se
+									# Distribution Route Automation
+									button_toggle_distribution_route_automation = {
+										visible = "[Or( Not( CanPlayerUseProfitMode ), GetPlayer.HasCompanionAIModule('distribution_routes') )]"
+										name = "automate_distribution_routes"
+									}
 								}
 
 								spacer = { size = { 0 10 } }
@@ -429,7 +438,7 @@ window = {
 											layoutpolicy_horizontal = expanding
 											layoutpolicy_vertical = expanding
 
-											widget_distribution_trade_route_item = {
+											vbox_distribution_trade_route_item = {
 												datacontext = "[TradeRouteItem.GetDisplayCategory]"
 											}
 										}
@@ -557,6 +566,7 @@ window = {
 								spacer = { size = { 0 15 } }
 
 								hbox = {
+									visible = "[CanPlayerPlanTradeRoutes]"
 									layoutpolicy_horizontal = expanding
 									spacing = 5
 
@@ -899,21 +909,45 @@ window = {
 
 types TradeTypes
 {
+	type button_toggle_distribution_route_automation = button_toggle_automation {
+		enabled = "[IsValidCommand( GetToggleCompanionAIModuleCommand('distribution_routes') )]"
+		onclick = "[PostCommand( GetToggleCompanionAIModuleCommand('distribution_routes') )]"
+		down = "[GetPlayer.HasCompanionAIModule('distribution_routes')]"
+
+		tooltip = "TRADE_WINDOW_AUTOMATE_DISTRIBUTION_ROUTES_TT"
+		tooltip_when_disabled = "[GetCommandDesc( GetToggleCompanionAIModuleCommand('distribution_routes') )]"
+		using = tooltip_se
+
+		blockoverride "automation_off_visible" {
+			visible = "[Not(GetPlayer.HasCompanionAIModule('distribution_routes'))]"
+		}
+
+		blockoverride "automation_on_visible" {
+			visible = "[GetPlayer.HasCompanionAIModule('distribution_routes')]"
+		}
+	}
+
 	type trade_route_goods_list = hbox {
 		layoutpolicy_horizontal = expanding
 
 		hbox = {
 			visible = "[Not( IsDataModelEmpty( TradeRoute.GetTradeGoods))]"
 			datamodel = "[TradeRoute.GetTradeGoods]"
-			spacing = 10
+			block "goods_spacing" {
+				spacing = 10
+			}
 
 			item = {
 				icon = {
-					visible = "[TradeRoute.HasAnyTransactionForGood( TradeGoodType.Self )]"
-					block "good_icon_size" {
-						size = { 40	40 }
+					block "good_visible" {
+						visible = "[TradeRoute.HasAnyTransactionForGood( TradeGoodType.Self )]"
 					}
-					tooltipwidget = trade_good_type_tooltip
+					block "good_icon_size" {
+						size = { 40 40 }
+					}
+					block "good_tooltip" {
+						tooltipwidget = trade_good_type_tooltip
+					}
 					texture = "[TradeGoodType.GetIcon]"
 
 					text_single = {
@@ -937,6 +971,49 @@ types TradeTypes
 		}
 
 		expand = {}
+	}
+
+	type text_trade_route_used_capacity = text_single {
+		datacontext = "[TradeRouteItem.GetTradeCapacityTooltip]"
+		# Used is what the route bought at its last monthly update, max is its capacity now, so used can exceed max until the next update
+		text = "[SelectLocalization( GreaterThan_CFixedPoint( TradeRouteItem.GetTotalPurchased, ValueBreakdown.GetFixedPointValue ), 'TRADE_ROUTE_ENTRY_USED_CAPACITY_OVER', 'TRADE_ROUTE_ENTRY_USED_CAPACITY' )]"
+		default_format = "#underline"
+		align = nobaseline
+		using = tooltip_se
+
+		tooltipwidget = {
+			widget_value_breakdown_tooltip = {
+				blockoverride "header"
+				{
+					text_label_left = {
+						layoutpolicy_horizontal = expanding
+						text = "[capacity|E]"
+						default_format = "#T"
+					}
+				}
+
+				blockoverride "footer"
+				{
+					vbox = {
+						visible = "[GreaterThan_CFixedPoint( TradeRouteItem.GetTotalPurchased, ValueBreakdown.GetFixedPointValue )]"
+						layoutpolicy_horizontal = expanding
+						margin_bottom = 10
+						spacing = 10
+
+						divider_light = {
+							layoutpolicy_horizontal = expanding
+						}
+
+						text_multi = {
+							autoresize = yes
+							max_width = 275
+							alwaystransparent = no
+							text = "TRADE_ROUTE_ENTRY_USED_CAPACITY_OVER_TT"
+						}
+					}
+				}
+			}
+		}
 	}
 
 	type widget_trade_header = widget_header_with_picture {
@@ -1020,8 +1097,8 @@ types TradeTypes
 		background = {
 			texture = "gfx/interface/colors/black.dds"
 			alpha = 0.45
-			margin_right = -3
-			margin_left = -4
+			margin_right = -5
+			margin_left = -5
 		}
 
 		plotline = {
@@ -1145,7 +1222,7 @@ types TradeTypes
 
 		icon = {
 			parentanchor = center
-			size = { 99% 100% }
+			size = { 98% 106% }
 			texture = "gfx/interface/component_masks/mask_frame_solid.dds"
 			spriteType = Corneredstretched
 			spriteborder = { 5 5 }
@@ -1406,7 +1483,7 @@ types TradeTypes
 													}
 
 													icon = {
-														size = { 15 15 }
+														size = { 16 16 }
 														parentanchor = bottom|right
 														position = { 3 3 }
 														alwaystransparent = yes
@@ -1415,12 +1492,31 @@ types TradeTypes
 													}
 
 													icon = {
-														size = { 15 15 }
+														size = { 16 16 }
 														parentanchor = top|right
 														position = { 3 -3 }
 														alwaystransparent = yes
 														texture = "gfx/interface/icons/symbols/icon_alert.dds"
 														visible = "[Not( IsDataModelEmpty( TradeMarketItem.GetBlockingMonopolies ) )]"
+													}
+
+													icon_overlay_mask = {
+														visible = "[And( IsDataModelEmpty( TradeMarketItem.GetBlockingMonopolies ), Not( IsDataModelEmpty( TradeMarketItem.GetDormantMonopolies ) ) )]"
+														size = { 16 16 }
+														parentanchor = top|right
+														position = { 3 -3 }
+														alwaystransparent = yes
+														texture = "gfx/interface/icons/flat_icons/dormant_masked.dds"
+
+														blockoverride "master_color_frame" {
+															frame = 2
+														}
+
+														modify_texture = {
+															color = { 1 1 1 1 }
+															blend_mode = overlay
+															alpha = 0.4
+														}
 													}
 												}
 											}
@@ -1535,47 +1631,7 @@ types TradeTypes
 									text = "TRADE_CAPACITY_LABEL"
 									align = nobaseline
 								}
-								text_single = {
-									# Used is what the route bought at its last monthly update, max is its capacity now, so used can exceed max until the next update
-									text = "[SelectLocalization( GreaterThan_CFixedPoint( TradeRouteItem.GetTotalPurchased, ValueBreakdown.GetFixedPointValue ), 'TRADE_ROUTE_ENTRY_USED_CAPACITY_OVER', 'TRADE_ROUTE_ENTRY_USED_CAPACITY' )]"
-									default_format = "#underline"
-									align = nobaseline
-									using = tooltip_se
-
-									tooltipwidget = {
-										widget_value_breakdown_tooltip = {
-											blockoverride "header"
-											{
-												text_label_left = {
-													layoutpolicy_horizontal = expanding
-													text = "[capacity|E]"
-													default_format = "#T"
-												}
-											}
-
-											blockoverride "footer"
-											{
-												vbox = {
-													visible = "[GreaterThan_CFixedPoint( TradeRouteItem.GetTotalPurchased, ValueBreakdown.GetFixedPointValue )]"
-													layoutpolicy_horizontal = expanding
-													margin_bottom = 10
-													spacing = 10
-
-													divider_light = {
-														layoutpolicy_horizontal = expanding
-													}
-
-													text_multi = {
-														autoresize = yes
-														max_width = 275
-														alwaystransparent = no
-														text = "TRADE_ROUTE_ENTRY_USED_CAPACITY_OVER_TT"
-													}
-												}
-											}
-										}
-									}
-								}
+								text_trade_route_used_capacity = {}
 							}
 							spacer = {
 								size = { 5 0 }
@@ -1713,15 +1769,15 @@ types TradeTypes
 		}
 	}
 
-	type widget_distribution_trade_route_item = widget {
+	type vbox_distribution_trade_route_item = vbox {
 		datacontext = "[TradeRouteItem.GetTradeRoute]"
 		datacontext = "[TradeRouteItem.GetDisplayCategory]"
 		layoutpolicy_horizontal = expanding
-		size = { 0 135 }
 
 		vbox = {
 			layoutpolicy_horizontal = expanding
 			layoutpolicy_vertical = expanding
+			ignoreinvisible = yes
 
 			using = Background_Trade_Route_Item_Frame
 
@@ -1776,7 +1832,11 @@ types TradeTypes
 					layoutpolicy_vertical = expanding
 					margin = { 10 10 }
 
-					trade_route_goods_list = {}
+					trade_route_goods_list = {
+						blockoverride "good_tooltip" {
+							tooltipwidget = trade_good_type_tooltip_with_transactions
+						}
+					}
 				}
 
 				# Modifiers
@@ -1790,6 +1850,7 @@ types TradeTypes
 			}
 
 			hbox = {
+				visible = "[CanPlayerPlanTradeRoutes]"
 				layoutpolicy_horizontal = expanding
 				spacing = 10
 				margin = { 10 0 }
@@ -1901,38 +1962,33 @@ types TradeTypes
 							layoutpolicy_vertical = expanding
 							spacing = 5
 
-							hbox = {
-								layoutpolicy_horizontal = expanding
+							trade_route_goods_list = {
 								margin = { 5 0 }
-								spacing = 5
 
-								hbox = {
-									visible = "[Not( IsDataModelEmpty( TradeRoute.GetTradeGoods))]"
-									datamodel = "[TradeRoute.GetTradeGoods]"
+								blockoverride "goods_spacing" {
 									spacing = 5
-									item = {
-										icon = {
-											size = { 40 40 }
-											tooltipwidget = trade_good_type_tooltip
-											texture = "[TradeGoodType.GetIcon]"
-										}
-									}
 								}
-
-								text_single = {
-									visible = "[TradeRoute.HasPrimaryGood]"
-									datacontext = "[TradeRoute.GetPrimaryGood]"
-									text = "COMMISSION_ROUTE_TRADE_GOOD_FLAVOR_TEXT"
-									align = left|nobaseline
+								blockoverride "good_visible" {}
+								blockoverride "good_tooltip" {
+									tooltipwidget = trade_good_type_tooltip_with_transactions
 								}
-
-								expand = {}
 							}
 
 							hbox = {
 								layoutpolicy_horizontal = expanding
 								margin = { 10 0 }
+								spacing = 10
 								flowcontainer_trade_route_modifiers = {}
+
+								hbox = {
+									spacing = 9
+
+									text_single = {
+										text = "TRADE_CAPACITY_LABEL"
+										align = nobaseline
+									}
+									text_trade_route_used_capacity = {}
+								}
 
 								expand = {}
 							}
@@ -1989,6 +2045,7 @@ types TradeTypes
 				}
 
 				text_single = {
+					visible = "[TradeRoute.IsCommissionWithinPenaltyPeriod]"
 					text = "TRADE_ROUTE_COMMISSION_ENDS_IN"
 					align = nobaseline
 					margin = { 5 0 }
@@ -2416,7 +2473,7 @@ types TradeTypes
 	}
 
 	type hbox_trade_route_transaction = hbox {
-		visible = "[And( Not( TradeRoute.IsCommissionRoute ), Or( TradeRoute.HasPurchaseTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ), TradeRoute.HasSellTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) ) )]"
+		visible = "[Or( TradeRoute.HasPurchaseTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ), TradeRoute.HasSellTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) )]"
 		layoutpolicy_horizontal = expanding
 		spacing = 5
 
@@ -2432,17 +2489,29 @@ types TradeTypes
 
 		# Purchase/Sell amounts
 		transaction_value = {
-			visible = "[TradeRoute.HasPurchaseTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self )]"
+			visible = "[And( TradeRoute.IsProfitRoute, TradeRoute.HasPurchaseTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) )]"
 			datacontext = "[TradeRouteItem.GetBuyTransactionBreakdownTooltip( TradeGoodType.Self, TradeMarket.Self )]"
 		}
 
 		transaction_value = {
-			visible = "[TradeRoute.HasSellTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self )]"
+			visible = "[And( TradeRoute.IsProfitRoute, TradeRoute.HasSellTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) )]"
 			datacontext = "[TradeRouteItem.GetSellTransactionBreakdownTooltip( TradeGoodType.Self, TradeMarket.Self )]"
 			blockoverride "formatting"
 			{
 				default_format = "#underline;H"
 			}
+		}
+
+		text_single = {
+			visible = "[And( Not( TradeRoute.IsProfitRoute ), TradeRoute.HasPurchaseTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) )]"
+			text = "TRADE_ROUTE_TRANSACTION_BUY_AMOUNT"
+			align = nobaseline
+		}
+
+		text_single = {
+			visible = "[And( Not( TradeRoute.IsProfitRoute ), TradeRoute.HasSellTransactionForTradeGoodInMarket( TradeGoodType.Self, TradeMarket.Self ) )]"
+			text = "TRADE_ROUTE_TRANSACTION_SELL_AMOUNT"
+			align = nobaseline
 		}
 	}
 
@@ -3201,14 +3270,12 @@ types TradeTypes
 			visible = "[TradeMonopoly.IsComplete]"
 			size = { 100% 100% }
 			texture = "gfx/interface/icons/trade/icon_trade_market.dds"
-
 		}
 
 		icon = {
 			visible = "[Not(TradeMonopoly.IsComplete)]"
 			size = { 100% 100% }
 			texture = "[TradeMonopoly.GetTradeGoodCategoryType.GetIcon]"
-
 		}
 
 	}
@@ -3753,6 +3820,17 @@ types TradeTypes
 			}
 
 			expand = {}
+		}
+	}
+
+	type icon_trade_market_dormant_monopolies = icon_overlay_mask {
+		visible = "[And( IsDataModelEmpty( TradeMarketItem.GetBlockingMonopolies ), Not( IsDataModelEmpty( TradeMarketItem.GetDormantMonopolies ) ) )]"
+		size = { 16 16 }
+		alwaystransparent = yes
+		texture = "gfx/interface/icons/flat_icons/dormant_masked.dds"
+
+		blockoverride "master_color_frame" {
+			frame = 2
 		}
 	}
 }

@@ -10,7 +10,7 @@
  tour_travel.3120.b: "「もっと教えてくれ！」"
  tour_travel.3120.c: "「なんと素晴らしい贈り物か！」"
  tour_travel.3130.t: "下層への結果"
- tour_travel.3130.desc.intro: "「そこのお方！」遠くで叫び声が聞こえたので振り向くと、鋤を持った農民がいた。[complain_peasant.GetHerHis|U]は荒い息をして、しばらく立ち止まる。\n\n「申し訳ありません、[ROOT.Char.Custom('FormOfAddressForLiege')]。ですが、お話する機会が滅多とないもので。領国を発展させねばならないことは理解しています。ですが、"
+ tour_travel.3130.desc.intro: "「そこのお方！」遠くで叫び声が聞こえたので振り向くと、鋤を持った農民がいた。[complaining_peasant.GetHerHis|U]は荒い息をして、しばらく立ち止まる。\n\n「申し訳ありません、[ROOT.Char.Custom('FormOfAddressForLiege')]。ですが、お話する機会が滅多とないもので。領国を発展させねばならないことは理解しています。ですが、"
  tour_travel.3130.desc.no_farms: "あなたがここに建てた王室の建物のせいで、私たちは職を失ってしまったのです」"
  tour_travel.3130.desc.no_jobs: "あなたがここに建てた設備が、私達の土地の一部を奪ったのです」"
  tour_travel.3130.desc.outro: "\n\n[complaining_peasant.GetSheHe|U]が鋤を握りしめる。"

@@ -26,6 +26,7 @@
  VISIT_HOLDING_DECISION_EXHAUSTED_WORSHIP: "\n$EFFECT_LIST_BULLET$[ROOT.Char.GetCurrentLocation.GetCounty.GetFaith.HouseOfWorship|U] – [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_worship_area_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED: "Sprawdzono wszystkie okazje w miejscu, którym jest [ROOT.Char.Custom('LocalHoldingTypeConcept')|l]. Nowe opcje będą dostępne po [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED_BLOCKER: "[CHARACTER.Custom('GetVisitHoldingDecisionAllOptionsExhaustedTooltip')]"
+ #Enter Holding Main Hub
  gdp_visit_holding_decision_event.1000.t: "Wizyta w miejscu znanym jako [ROOT.Char.Custom('LocalHoldingTypeCapitalized')|l] w baronii o nazwie [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1000.desc: "Gdy w miejscu o nazwie [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] wstaje słońce, budzą się też jego mieszkańcy. Poranny spokój szybko przerywa pełen życia gwar ludzi rozpoczynających swoje codzienne obowiązki. Bystry obserwator jest w stanie dostrzec możliwości na każdym rogu tych zatłoczonych ulic.\n\nDokąd się dziś udać, aby wyjść szczęściu na spotkanie?"
  gdp_visit_holding_decision_event.1000.entrepot_stewardship.toast: "Wiedza ze składu przeładunkowego"
@@ -56,6 +57,7 @@
  gdp_visit_holding_decision_event.1000.d.exhausted: "Wygląda na to, że nie ma tu już nic do zrobienia…"
  gdp_visit_holding_decision_event.1000.d.exhausted.tt: "Wróć do domu. Nowe okazje będą dostępne po [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]"
  gdp_visit_holding_decision_event.1000.not_in_patron_realm.tt: "Twoja [domicile|El] obecnie nie znajduje się w państwie twoich [Concept('merchant_patrons', 'patronów')|E]"
+ #Visit Craftsmen Guild
  gdp_visit_holding_decision_event.1110.t: "Wizyta w gildiach w miejscu znanym jako [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1110.desc: "Dźwięk młota uderzającego o metal niesie się echem po uliczkach należących do gildii. Gdzieś w okolicy młoda osoba terminująca niesie narzędzia swojego mistrza do warsztatu garncarskiego. Czeladnicy od pokoleń kształcą się w siedzibach gildii, aby zostać wykwalifikowanymi mistrzami swojego fachu.\n\nGildie oferują kupcom szeroki wachlarz usług. Którą mam dziś wybrać?"
  gdp_visit_holding_decision_event.1110.a: "Jeden z moich artefaktów mógłby zostać wypolerowany."
@@ -71,6 +73,7 @@
  gdp_visit_holding_decision_event.1110.c.cooldown.tt: "Niedawno już przyszło ci spotkać się z mistrzem gildii – spróbuj ponownie po [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1110_visited_guild_master_recently') )]"
  gdp_visit_holding_decision_event.1110.d: "Może udam się gdzieś indziej?"
  gdp_visit_holding_decision_event.1110.d.tt: "Na razie opuść gildie"
+ #Visit Curator: Improve Artifacts
  gdp_visit_holding_decision_event.1111.t: "$gdp_visit_holding_decision_event.1110.t$: kustosz"
  gdp_visit_holding_decision_event.1111.desc: "Wchodząc do pracowni kustosza, wszędzie zauważam fascynujące przedmioty. Przy stole roboczym w głębi pomieszczenia dostrzegam pochylającą się osobę, która graweruje sztylet, osadzając w jego rękojeści najdrobniejsze klejnoty. Gdy przyglądam się jednej z ozdób na wystawie, [curator.GetWomanMan] wytrąca się ze stanu skupienia.\n\n– Och, potencjalny klient! Niech [ROOT.Char.GetTitledFirstNameNoTooltip] powie, jak mogę pomóc?"
  gdp_visit_holding_decision_event.1111.a: "Mam artefakt do wypolerowania. To [artifact_target_1.GetNameNoTooltip|l]."
@@ -81,6 +84,7 @@
  gdp_visit_holding_decision_event.1111.c.tt: "Artefakt znany jako [artifact_target_3.GetName|l] zyska ulepszenie"
  gdp_visit_holding_decision_event.1111.d: "Chyba muszę przyjść później…"
  gdp_visit_holding_decision_event.1111.d.tt: "Wróć do gildii i zobacz, co jeszcze miejsce o nazwie [THIS.Char.GetCurrentLocation.GetName] ma do zaoferowania"
+ #Visit Blacksmith : Arms and Armor
  gdp_visit_holding_decision_event.1112.t: "$gdp_visit_holding_decision_event.1110.t$: kowal"
  gdp_visit_holding_decision_event.1112.desc: "Gdy wchodzę do warsztatu kowala, czuję żar bijący z kuźni, który jest niemal nie do zniesienia. Swoją obecnością przerywam pracę rzemieślnika wykuwającego długi miecz. Wytarłszy z czoła mieszaninę potu i sadzy, kowal skupił swoją uwagę na mnie.\n\n– No proszę, co ja widzę? [ROOT.Char.GetTitleAsNameNoTooltip] chce dziś nabyć jakąś broń i zbroję? W miejscu znanym jako [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] nie znajdziesz nic lepszego."
  gdp_visit_holding_decision_event.1112.a: "[arms_armor_artifact_1.GetNameNoTooltip|l] to będzie świetne uzupełnienie mojej kolekcji."
@@ -88,8 +92,12 @@
  gdp_visit_holding_decision_event.1112.c: "Przydałoby mi się coś takiego, jak [arms_armor_artifact_3.GetNameNoTooltip|l]."
  gdp_visit_holding_decision_event.1112.d: "Po namyśle, może nie dzisiaj."
  gdp_visit_holding_decision_event.1112.d.tt: "Udaj się z powrotem do gildii i zobacz, co jeszcze miejsce o nazwie [THIS.Char.GetCurrentLocation.GetName] ma do zaoferowania"
+ #Visit Guild Master
  gdp_visit_holding_decision_event.1113.t: "$gdp_visit_holding_decision_event.1110.t$: wskazówki mistrza gildii"
  gdp_visit_holding_decision_event.1113.desc: "Spotkanie z mistrzem gildii, którym jest [guild_master.GetName], okazało się owocne dla kompanii rodu [ROOT.Char.GetHouse.GetName]. W zakurzonym gabinecie, wśród stert dokumentów i książek, godziny mijały jedna za drugą.\n\n[guild_master.GetNameNoTooltip] posiada wyjątkową wiedzę na temat [guild_master.Custom('highest_skill_noun')]. Sposób, w jaki się wypowiada, sprawia, że ja i [visiting_associate.GetName], a dla mnie [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))], nie możemy przestać [guild_master.Custom('PL_go_jej')] słuchać i chcemy dowiedzieć się więcej."
+ gdp_visit_holding_decision_event.1113.desc.revisit.01: "Ja i [visiting_associate.GetName], a dla mnie [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))], wracamy do znajomych komnat. Mistrz gildii – [guild_master.GetName] – właśnie kończy ocenę pracy czeladnika.\n\n– Za chwilę do was przyjdę – stwierdza, po czym znika za rogiem.\n\nPrzygotowuję w głowie pytania, a [visiting_associate.GetNameNoTooltip] wyciąga [ROOT.Char.Custom('WritingInstrument')|l], gdy [guild_master.GetNameNoTooltip] ponownie wchodzi do pokoju w gotowości, by przekazać nam wiedzę."
+ gdp_visit_holding_decision_event.1113.desc.revisit.02: "– Ciągnęło was tu, co? – [guild_master.GetName] uśmiecha się szeroko, gdy wchodzimy do [guild_master.Custom('PL_jego_jej')] znajomej pracowni.\n\n– Jak zawsze jesteś prawdziwą skarbnicą wiedzy – odpowiadam, pozwalając, by radosne uczucie na dłużej pozostało w mojej piersi.\n\n[guild_master.GetName] chichocze, a za sobą czuję, jak [visiting_associate.GetName], a dla mnie [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))], niecierpliwie przebiera nogami, chcąc wziąć się do roboty."
+ gdp_visit_holding_decision_event.1113.desc.revisit.03: "Gdy wracamy do [guild_master.Custom('PL_jego_jej')] pracowni, [ROOT.Char.Custom('GetWritingMaterial')] zapełnia się notatkami, które robi mistrz gildii [guild_master.GetName].\n\nPo chwili [guild_master.GetName] spogląda na nas i podnosi brew.\n\n– Dręczy was pragnienie, by się więcej nauczyć, co?\n\nPrzytakuję i spoglądam w bok, gdzie stoi [visiting_associate.GetName], a dla mnie [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))], podczas gdy mistrz gildii przygotowuje się do kontynuowania nauk."
  gdp_visit_holding_decision_event.1113.a.success: "Ty i [visiting_associate.GetName] chłoniecie nową wiedzę bez trudu"
  gdp_visit_holding_decision_event.1113.a_learning.failure: "Odczytywanie starożytnych rękopisów nie jest łatwym zadaniem."
  gdp_visit_holding_decision_event.1113.a_stewardship.failure: "Równania są dla ciebie i osoby znanej jako [visiting_associate.GetName] zbyt trudne, by je zrozumieć"
@@ -98,11 +106,17 @@
  gdp_visit_holding_decision_event.1113.a: "– Może [visiting_associate.GetNameNoTooltip] i ja zostaniemy chwilę dłużej?"
  gdp_visit_holding_decision_event.1113.a.child: "Ta lekcja będzie miała korzystny wpływ na edukację osoby znanej jako [visiting_associate.GetName]"
  gdp_visit_holding_decision_event.1113.b: "– [visiting_associate.GetFirstNameNoTooltip] niech lepiej wysłucha jeszcze jednego wykładu na ten temat."
- gdp_visit_holding_decision_event.1113.b.tt: "[guild_master.GetName] będzie nauczać osobę znaną jako [visiting_associate.GetNameNoTooltip] następującego zagadnienia:"
+ gdp_visit_holding_decision_event.1113.b.tt_global: "[CHARACTER.GetName] będzie nauczać osobę znaną jako [TARGET_CHARACTER.GetNameNoTooltip] następującego zagadnienia:"
+ gdp_visit_holding_decision_event.1113.b.tt_first: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
+ gdp_visit_holding_decision_event.1113.b.tt_third: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
  gdp_visit_holding_decision_event.1113.c: "– Ciekawe, muszę to od razu zapisać!"
- gdp_visit_holding_decision_event.1113.c.tt: "Wiedza osoby znanej jako [guild_master.GetName] będzie przydatna dla kompanii rodu [THIS.Char.GetHouse.GetName]"
+ gdp_visit_holding_decision_event.1113.c.revisit: "– Twoje nauki bardzo się przydadzą kompanii rodu [ROOT.Char.GetHouse.GetNameNoTooltip]."
+ gdp_visit_holding_decision_event.1113.c.tt_global: "Wiedza osoby znanej jako [TARGET_CHARACTER.GetName] będzie wykorzystana przez kompanię rodu [CHARACTER.GetHouse.GetName]:"
+ gdp_visit_holding_decision_event.1113.c.tt_first: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
+ gdp_visit_holding_decision_event.1113.c.tt_third: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
  gdp_visit_holding_decision_event.1113.d: "Na dziś temat [guild_master.Custom('highest_skill_noun')] uważam za zamknięty."
  gdp_visit_holding_decision_event.1113.d.tt: "Udaj się z powrotem do gildii i zobacz, co jeszcze miejsce o nazwie [THIS.Char.GetCurrentLocation.GetName] ma do zaoferowania"
+ #Visit Market
  gdp_visit_holding_decision_event.1300.t: "Wizyta na targowisku miejsca znanego jako [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1300.asia: "Podobnie jak na wszystkich rynkach wzdłuż Wielkiego Jedwabnego Szlaku, tutaj również nie brakuje towarów luksusowych, takich jak jadeit, jedwab czy herbata.\n\nPośrodku zatłoczonej ulicy mężczyzna ostrożnie rozładowuje wóz pełen delikatnych porcelanowych wazonów. Obok niego zagraniczny handlarz w barwnej odzieży przechadza się między straganami, wypatrując okazji do zakupu."
  gdp_visit_holding_decision_event.1300.mena_india: "Kolorowe tkaniny i wzorzysta ceramika rozjaśniają ponurą uliczkę. Powietrze wypełnia przyjemny zapach kadzideł i przypraw.\n\nW ciemnym zaułku handlarz rozpaczliwie próbuje przekonać sceptycznego przechodnia, by kupił jego wysokiej jakości miedziane talerze. To doskonały moment na zawarcie transakcji."
@@ -147,6 +161,7 @@
  gdp_visit_holding_decision_event.1300.j.tt: "Rozładuj nieco [stress_loss_i] [Concept('stress', 'stresu')|E]"
  gdp_visit_holding_decision_event.1300.j.associate.tt: "[visiting_associate.GetShortUINameNotMe] pozbywa się [Concept('stress', 'stresu')|E]"
  gdp_visit_holding_decision_event.1300.j.cooldown.tt: "Niedawno już przyszło ci się relaksować – spróbuj ponownie po [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1320_has_relaxed_recently') )]"
+ #Visit Foreign Traders
  gdp_visit_holding_decision_event.1310.t: "$gdp_visit_holding_decision_event.1300.t$: wypatrywanie możliwości"
  gdp_visit_holding_decision_event.1310.desc: "Ostatnio doszły mnie słuchy o nieznanych bestiach i bogactwach. Dziś postaram się znaleźć na targowisku kogoś, kto może wiedzieć coś więcej o tych plotkach.\n\nDostrzegam wśród handlarzy osobę, która z dziwnym zagranicznym akcentem wygłasza niezbyt zainteresowanemu miejscowemu handlarzowi przechwałki o swoich wyprawach do odległych ziem. Może to bujdy… a może jest w tych historiach ziarnko prawdy? Trochę złota powinno być wystarczającą zachętą do rozmowy…"
  spawn_merchant_contract_interaction_duplicate_tt: "Posiadasz już zaakceptowany lub dostępny [task_contract|El] tego rodzaju"
@@ -159,6 +174,7 @@
  gdp_visit_holding_decision_event.1310.c: "Zamiast tego trzeba było zainwestować w kompanię rodu [ROOT.Char.GetHouse.GetNameNoTooltip]"
  gdp_visit_holding_decision_event.1310.c.tt: "Utwórz na mapie [company_purpose|El][trade_opportunity_i] [Concept('trade_opportunity', 'okazji handlowej')|E]"
  gdp_visit_holding_decision_event.1310.d: "Dzisiaj wolę zajrzeć gdzie indziej…"
+ #Recruit Interesting People
  gdp_visit_holding_decision_event.1320.t_market: "$gdp_visit_holding_decision_event.1300.t$: poszukiwania rekrutów"
  gdp_visit_holding_decision_event.1320.t_docks: "$gdp_visit_holding_decision_event.1400.t$: poszukiwania rekrutów"
  gdp_visit_holding_decision_event.1320.desc: "Gdy rozglądam się po tłumie, moją uwagę przyciągają trzej potencjalni kandydaci."
@@ -189,6 +205,7 @@
  gdp_visit_holding_decision_event.1320.e: "Nikt nie przyciągnął mojej uwagi…"
  gdp_visit_holding_decision_event.1320.e.tt: "Wróć do doków i zobacz, co jeszcze miejsce o nazwie [THIS.Char.GetCurrentLocation.GetNameNoTooltip] ma do zaoferowania"
  gdp_visit_holding_decision_event.1320.tt: "Wróć i sprawdź, czy są jacyś inni interesujący rekruci"
+ #The Charlatan
  gdp_visit_holding_decision_event.1321.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1321.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1321.t: "Szarlatan"
@@ -199,6 +216,7 @@
  gdp_visit_holding_decision_event.1321.b: "Zręczne kłamstwo. Chyba muszę cię zatrudnić."
  gdp_visit_holding_decision_event.1321.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [charlatan_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [charlatan_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1321.c: "Nie mam czasu na sztuczki…"
+ #The Hired Muscle
  gdp_visit_holding_decision_event.1322.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1322.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1322.t: "Gburowaty łotr"
@@ -209,6 +227,7 @@
  gdp_visit_holding_decision_event.1322.b: "Walcz po mojej stronie."
  gdp_visit_holding_decision_event.1322.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [hired_muscle_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [hired_muscle_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1322.c: "Chyba muszę już iść…"
+ #The Numerate
  gdp_visit_holding_decision_event.1323.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1323.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1323.t: "Uczony biegły w rachunkach"
@@ -219,6 +238,7 @@
  gdp_visit_holding_decision_event.1323.b: "Może zechcesz to robić dla #EMP mojej#! kompanii?"
  gdp_visit_holding_decision_event.1323.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [numerate_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [numerate_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1323.c: "Z drugiej strony…"
+ #The Traveler
  gdp_visit_holding_decision_event.1324.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1324.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1324.t: "Wytrawny podróżnik"
@@ -229,6 +249,7 @@
  gdp_visit_holding_decision_event.1324.b: "Przydałby mi się ktoś obdarzony taką wiedzą."
  gdp_visit_holding_decision_event.1324.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [traveler_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [traveler_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1324.c: "Nie mam na to ochoty…"
+ #The Urchin
  gdp_visit_holding_decision_event.1325.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1325.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1325.t: "Urwis"
@@ -239,16 +260,18 @@
  gdp_visit_holding_decision_event.1325.b: "Mojej kompanii przydałaby się para zręcznych rąk."
  gdp_visit_holding_decision_event.1325.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [urchin_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [urchin_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1325.c: "Dosyć tego!"
+ #The Herbalist
  gdp_visit_holding_decision_event.1326.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1326.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1326.t: "Zielarz"
  gdp_visit_holding_decision_event.1326.desc: "[herbalist_recruit.GetFirstName] nie reaguje na to, że podchodzę. Całkowicie pochłonęły [herbalist_recruit.Custom('PL_go_ja')] ruchy tłuczka, którym rozdrabnia składnik, tworząc niejednoznaczną miksturę.\n\n– [ROOT.Char.Custom('Abortifacient')|U], [ROOT.Char.GetCurrentLocation.Custom('get_region_flower_type')] i [ROOT.Char.Custom('RegionalDrink')], aby całość ugotować. Tak… To powinno wystarczyć, co o tym myślisz?\n\nNiemal nie zwracając na mnie uwagi, [herbalist_recruit.GetFirstName] odwraca się do mnie i przykłada moździerz do mojego nosa; uderza mnie ostry zapach."
- gdp_visit_holding_decision_event.1326.a: " #EMP Hmm#!, a może jeszcze [ROOT.Char.Custom('Abortifacient')]?"
+ gdp_visit_holding_decision_event.1326.a: " #EMP Hmm#!, a może jeszcze odrobina [ROOT.Char.Custom('Abortifacient')]?"
  gdp_visit_holding_decision_event.1326.a.success: "Twój wkład jest pomocy"
  gdp_visit_holding_decision_event.1326.a.failure: "Twój wkład nie jest pomocy"
  gdp_visit_holding_decision_event.1326.b: "Przydałby mi się ktoś obdarzony takimi umiejętnościami."
  gdp_visit_holding_decision_event.1326.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ @gold_icon! [herbalist_recruit_cost|V0] szt. [Concept('gold', 'złota')|E], więc [herbalist_recruit.GetFirstNameNoTooltip] nie da się zrekrutować "
  gdp_visit_holding_decision_event.1326.c: "To chyba nie jest dla mnie."
+ # The Monk
  gdp_visit_holding_decision_event.1330.t: "Mnich"
  gdp_visit_holding_decision_event.1330.desc: "W cichym kącie miejscowej herbaciarni znajduję uduchowioną osobę, która odczytuje znaczenie z rozłożonych na stole łodyg krwawnika, oświetlonych wątłym blaskiem świec. [monk.GetWomanMan|U] spogląda na mnie, wyczuwając moje zainteresowanie.\n\n– Jesteś uczniem wyroczni? Jeśli umysł masz otwarty i szczery, Droga ma ci wiele do pokazania."
  gdp_visit_holding_decision_event.1330.desc_returned_01: "Herbaciarnia niemal opustoszała, a [monk.GetFirstName] wciąż siedzi, wpatrując się w rozłożone przed [monk.Custom('PL_nim_nia')] łodygi krwawnika. Świeca powoli się dopala.\n\n[monk.GetWomanMan|U] nie podnosi wzroku."
@@ -264,6 +287,7 @@
  gdp_visit_holding_decision_event.1330.c.failure: "[monk.GetFirstName] odchodzi obojętnie"
  gdp_visit_holding_decision_event.1330.d: "Może innym razem."
  gdp_visit_holding_decision_event.1333.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
+ # The Seasoned Caravaneer
  gdp_visit_holding_decision_event.1333.t: "Wytrawny koordynator karawany"
  gdp_visit_holding_decision_event.1333.desc: "Dromadery tłoczą się jeden przy drugim, szukając w zagrodach choć odrobiny osłony. Ze stada dobiega od czasu do czasu pomruk, tupnięcie kopyta i… #EMP chrapanie#!?\n\nPrzyjrzawszy się bliżej, dostrzegam koordynatora karawany, leżącego wygodnie na jukach. Budzi się na odgłos moich kroków i szybko zrywa na nogi, ocierając ślinę z ust.\n\n– Zapewniam, że właściciel stajni wie, że tu jestem. Nigdy nie zostawiam swoich zwierząt; to dla ich bezpieczeństwa i mojego własnego spokoju – wyjaśnia."
  gdp_visit_holding_decision_event.1333.desc_returned_01: "Dromadery wciąż tłoczą się w zagrodzie. Tym razem [caravaneer.GetFirstName] nie śpi i przesuwa dłoń po popręgu.\n\n[caravaneer.GetWomanMan|U] zerka przez ramię. – To znowu ty."
@@ -279,6 +303,7 @@
  gdp_visit_holding_decision_event.1333.c.success: "[caravaneer.GetFirstNameNoTooltip] jest pod wrażeniem"
  gdp_visit_holding_decision_event.1333.c.failure: "[caravaneer.GetFirstName] zabiera zwierzęta i odchodzi"
  gdp_visit_holding_decision_event.1333.d: "Może innym razem."
+ # The Sea Captain
  gdp_visit_holding_decision_event.1334.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1334.t: "Wilk morski"
  gdp_visit_holding_decision_event.1334.desc: "Grupa kobiet i mężczyzn tłoczy się przy nabrzeżu wokół ogorzałego żeglarza w nadziei, że wpuści ich na statek.\n\nŁapię urywki szeptów dwójki przechodniów:\n\n– Za późno! [sea_captain.GetTitledFirstName] nie będzie już mieć dla nas miejsca.\n\nZamiast zwrócić się do innego żeglarza, zebrani wolą zaczekać na kolejną wizytę właśnie tego.\n\nCo to właściwie za osobistość i czy to nie #EMP złoto#! pobrzękuje w jej drewnianej nodze?"
@@ -295,6 +320,7 @@
  gdp_visit_holding_decision_event.1334.c.success: "[sea_captain.GetFirstNameNoTooltip] daje się przekonać"
  gdp_visit_holding_decision_event.1334.c.failure: "[sea_captain.GetFirstName] odbija od brzegu"
  gdp_visit_holding_decision_event.1334.d: "Może innym razem."
+ # The Carnival Jester
  gdp_visit_holding_decision_event.1335.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1335.t: "Karnawałowy błazen"
  gdp_visit_holding_decision_event.1335.desc: "[carnival_jester.GetWomanMan|U] w stroju błazna występuje na ulicy, a wokół [carnival_jester.Custom('PL_niego_niej')] gromadzi się zaciekawiona publiczność, odciągając kupujących od pobliskich straganów i wstrzymując interesy na targowisku.\n\n[carnival_jester.GetWomanMan|U] rozkłada ręce i mówi:\n\n– Patrzcie no wy wszyscy, którzyście mi wmawiali, że miejscem dla mojej sztuki są karnawałowe budy. Ja, w przeciwieństwie do was, nie muszę kryć się za maską."
@@ -311,6 +337,7 @@
  gdp_visit_holding_decision_event.1335.c.success: "[carnival_jester.GetFirstNameNoTooltip] daje się przekonać"
  gdp_visit_holding_decision_event.1335.c.failure: "[carnival_jester.GetFirstName] pakuje się i odchodzi"
  gdp_visit_holding_decision_event.1335.d: "Może innym razem."
+ # The Cook
  gdp_visit_holding_decision_event.1336.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1336.t: "Piekarz"
  gdp_visit_holding_decision_event.1336.desc_intro: "Z pobliskiego straganu dolatuje jakiś słodki zapach świeżych wyrobów… to chyba [ROOT.Char.Custom('FavoriteTreat')]. Kosze wypieków piętrzą się na każdej wolnej przestrzeni.\n\nOsoba, do której należy kram, stoi z boku, chowając głowę w dłoniach. Gdy mnie dostrzega, mówi:"
@@ -344,6 +371,7 @@
  gdp_visit_holding_rare_recruit_court_position.fixer: "[ROOT.Char.GetFirstNameNoTooltip] ma następujące [aptitude|El] jako [GetCourtPositionType('fixer_court_position').GetName()|l] na twoich usługach: [ROOT.Char.GetCourtPositionAptitude( GetCourtPositionType('fixer_court_position') )]"
  gdp_visit_holding_rare_recruit_court_line.empty: ""
  market_recruitment_success.t: "Udana rekrutacja"
+ #Visit Docks
  gdp_visit_holding_decision_event.1400.t: "Wizyta w dokach miejsca znanego jako [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1400.intro: "Przy tętniącym życiem porcie w miejscu o nazwie [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitly] dokerzy pilnie rozładowują ładunki we wszystkich kształtach i rozmiarach."
  gdp_visit_holding_decision_event.1400.asia: "Zesztywniałe dłonie ostrożnie przenoszą skrzynie z jedwabiem i worki z liśćmi herbaty. Wkrótce zaopatrzą resztę znanego świata w swoje cuda, przewożone bezpiecznie na pokładach dżonek przez wzburzone morza."
@@ -359,6 +387,7 @@
  DECISION_ALREADY_VISITING_HOLDING: "[CHARACTER.Custom('IsAlreadyVisitingHolding')]"
  DECISION_ALREADY_VISITING_HOLDING_TIME: "Działanie będzie dostępne ponownie, ale musisz poczekać do [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'gdp_visit_holding_is_visiting') )]"
  DECISION_ALREADY_VISITING_HOLDING_NO_TIME: "Odwiedzasz już posiadłość"
+ # Relax
  gdp_visit_holding_decision_event.1340.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] i chwila przerwy"
  gdp_visit_holding_decision_event.1340.desc: "Świat handlu potrafi być męczący, a ileż można przeglądać kolejne umowy i uśmiechać się fałszywie do ludzi, zanim człowiek będzie potrzebować porządnej przerwy.\n\n"
  gdp_visit_holding_decision_event.1340.tea: "Tu, w herbaciarni, mogę na chwilę zapomnieć o problemach kompanii.\n\nPrawdziwą ulgą jest sączyć parującą herbatę i gawędzić z miejscowymi o błahostkach, plotkach i nowinach."
@@ -367,3 +396,5 @@
  gdp_visit_holding_decision_event.1340.food: "Tu, w sali biesiadnej, mogę na chwilę zapomnieć o problemach kompanii.\n\n[ROOT.Char.Custom('FavoriteTreat')|U] na talerzu to wszystko, czego mi trzeba, by odetchnąć i pogawędzić z miejscowymi o błahostkach, plotkach i nowinach."
  gdp_visit_holding_decision_event.1340.bath: "Tu, w łaźni, mogę na chwilę zapomnieć o problemach kompanii.\n\nPrawdziwą ulgą jest zanurzyć się w ożywczych wodach i gawędzić z miejscowymi o błahostkach, plotkach i nowinach."
  gdp_visit_holding_decision_event.1340.a: "Warto robić to częściej."
+ guild_master_teachings_modifier: "Nauki mistrza gildii"
+ guild_master_teachings_modifier_desc: "Ta postać niedawno skorzystała z nauk uznanego mistrza gildii i pragnie dalszych studiów."

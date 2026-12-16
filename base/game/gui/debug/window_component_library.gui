@@ -48,6 +48,16 @@ window = {
 
             button_tertiary = {
                 parentanchor = vcenter
+                position = { 200 0 }
+                size = { 200 40 }
+                raw_text = "District Icons"
+                raw_tooltip = "Every district type and the buildings it can hold (window_district_building_icons.gui)"
+
+                onclick = "[ExecuteConsoleCommand('gui.CreateWidget gui/debug/window_district_building_icons.gui district_building_icons_window')]"
+            }
+
+            button_tertiary = {
+                parentanchor = vcenter
                 position = { 830 0 }
                 size = { 200 40 }
                 layoutpolicy_horizontal = expanding

@@ -5092,7 +5092,7 @@ c_nf_shen_6c88_11 = {
 
 c_nf_shen_6c88_4 = {
 	1066.1.1 = {
-		holder = han_6509
+		holder = han_7840
 		government = celestial_government
 		succession_laws = { noble_family_succession_law }
 		liege = h_china
@@ -6262,7 +6262,7 @@ c_nf_wei_97cb_13 = {
 
 c_nf_wei_97cb_7 = {
 	867.1.1 = {
-		holder = han_jingzhao_wei_1
+		holder = han_3055
 		government = celestial_government
 		succession_laws = { noble_family_succession_law }
 		liege = h_china

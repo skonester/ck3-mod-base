@@ -113,6 +113,7 @@
  MARKET_TT_PLAYER_HAS_MONOPOLY: "@trade_monopoly!당신이 이 $game_concept_market$에서 [TradeGoodCategory.GetNameNoTooltip]에 대한 $game_concept_monopoly$을 보유함"
  MARKET_TT_TITLE_HAS_MONOPOLY: "@trade_monopoly![Title.GetNameNoTooltip](이)가 이 $game_concept_market$에서 [TradeGoodCategory.GetNameNoTooltip]에 대한 $game_concept_monopoly$을 보유함"
  MARKET_TT_CONFEDERATION_HAS_MONOPOLY: "@trade_monopoly![Confederation.GetName](이)가 이 $game_concept_market$에서 [TradeGoodCategory.GetNameNoTooltip]에 대한 $game_concept_monopoly$을 보유함"
+ MARKET_TT_MONOPOLY_DORMANT: "#weak 이 독점의 소유자가 독점 대상인 $game_concept_goods$을 전혀 거래하지 않고 있어, 현재 이 독점은 아무 효과도 없습니다. 하지만 소유자가 해당 상품을 다시 거래하기 시작하면 독점이 재활성화됩니다.#!"
  MARKET_TT_MARKET_OWNER: "$game_concept_market_owner$: [Character.GetNameNoTooltip|V]"
  MARKET_TT_MARKET_CAPITAL: "$game_concept_market_capital$: [Title.GetNameNoTooltip|V]"
  HOUSES_MAP_MODE_TOOLTIP: "#T [ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetNameNoTooltip] 집안#!:\n[ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetHouse.GetBaseNameNoTooltip]"

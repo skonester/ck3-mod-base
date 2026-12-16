@@ -107,9 +107,6 @@
  REPLACE_MAA_ORIGIN_TITLE:0 "Replace [stationed_regiment|E]"
  REPLACE_MAA_ORIGIN_BODY:0 "Replace the [stationed|E] [Province.GetMaaOriginHere.GetName] in [Province.GetBaronyNameExplicitly] with [Regiment.GetName]"
  REPLACE_MAA_ORIGIN_ACCEPT:0 "Replace"
- VIEW_MAA_ORIGIN_TT:0 "#T View [stationed_regiment|E]#!"
- SHOW_MAA_ORIGIN_TT: "#T [stationed_regiment|E]#!\n[Province.GetTitle.GetHolder.GetShortUIName|U] [Province.GetTitle.GetHolder.LocalPlayerString( 'have', 'has' )] [stationed|E] a [regiment|E] of [Province.GetMaaOriginHere.GetName] #weak ([Province.GetMaaOriginHere.GetMAAType.GetBaseTypeName])#! in this [holding|E].[SelectLocalization(GreaterThan_CFixedPoint(Province.GetMaaOriginHere.GetMAAType.GetStat(Province.GetTitle.GetHolder, Province.Self, Province.GetTitle, 'control_value'), '(CFixedPoint)0'), 'SHOW_MAA_ORIGIN_TT_CONTROL_ADD', '')]"
- SHOW_MAA_ORIGIN_TT_CONTROL_ADD: "\nIt is adding [Province.GetMaaOriginHere.GetMAAType.GetStat( Province.GetTitle.GetHolder, Province.Self, Province.GetTitle, 'control_value' )|1=+^] @control_icon![control_baseline|E]"
  MAA_UNSTATIONED:0 "Unstationed"
 
  REGIMENT_SIEGE_MAX_FORT_LEVEL:1 "Effective up to [fort_level|E] #high [MenAtArmsType.GetMaxFortLevel]#!"

@@ -50,6 +50,7 @@ hostile_takeover = {
 	agent_join_chance = {
 		base = 0
 		ai_agent_join_chance_basic_suite_modifier = yes
+		ai_agent_join_chance_hostile_general_suite_modifier = yes
 		# House
 		modifier = {
 			add = -50
@@ -238,7 +239,13 @@ hostile_takeover = {
 			purge_ai_scheme_slots_effect = yes
 		}
 	}
-	on_monthly = { fire_generic_contract_scheme_on_going_events_effect = yes }
+	on_monthly = {
+		hostile_scheme_monthly_discovery_chance_effect = yes
+		if = {
+			limit = { NOT = { exists = scope:discovery_event_happening } }
+			fire_generic_contract_scheme_on_going_events_effect = yes
+		}
+	}
 
 	## Invalidation
 	on_invalidated = {
@@ -334,6 +341,7 @@ steal_market_insights = {
 	agent_join_chance = {
 		base = 0
 		ai_agent_join_chance_basic_suite_modifier = yes
+		ai_agent_join_chance_hostile_general_suite_modifier = yes
 		# House
 		modifier = {
 			add = -50
@@ -522,7 +530,13 @@ steal_market_insights = {
 			purge_ai_scheme_slots_effect = yes
 		}
 	}
-	on_monthly = { fire_generic_contract_scheme_on_going_events_effect = yes }
+	on_monthly = {
+		hostile_scheme_monthly_discovery_chance_effect = yes
+		if = {
+			limit = { NOT = { exists = scope:discovery_event_happening } }
+			fire_generic_contract_scheme_on_going_events_effect = yes
+		}
+	}
 
 	## Invalidation
 	on_invalidated = {

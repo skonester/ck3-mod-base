@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "야심 있는 [ec_conservatives|E] (#V [feature_conservatives_size_halved]#!)"
  ecumenical_council_events.0110.innovators_custom: "야심 있는 [ec_innovators|E] (#V [feature_innovators_size]#!)"
  ecumenical_council_events.0110.innovators_custom_halved: "야심 있는 [ec_innovators|E] (#V [feature_innovators_size_halved]#!)"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "불평하는 노인들"
  ecumenical_council_events.0111.desc: "머리가 하얗게 센 장로들이 서성이며 말다툼을 벌이고 있었다.\n\n\"지금까지 공의회 몇 번을 참석했는데, 우린 그때마다 실수를 저질렀습니다. 그 왜곡을 바로잡지는 못할망정, 오히려 더 많은 왜곡을 저지르길 바라는 것 같군요!\" [lead_conservative.GetTitledFirstName](이)가 투덜거렸다.\n\n\"늙은 [lead_conservative.Custom('RegionalFarmAnimal')] 같으니! 지난번에도 똑같은 소릴 하지 않았습니까? 그 얘긴 무덤에 들어갈 때까지 계속하시려나 봅니다!\" [lead_innovator.GetTitledFirstName](이)가 맞받아쳤다."
  ecumenical_council_events.0111.support: "이 변화로 옛 실수를 바로잡을 것이다!"

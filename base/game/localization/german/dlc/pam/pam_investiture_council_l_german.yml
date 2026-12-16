@@ -5,13 +5,13 @@
  activity_investiture_council_province_desc: "Lasst das Konzil hier stattfinden."
  activity_investiture_council_host_desc: "Das Investiturkonzil tritt zusammen, um die Ernennung des Klerus zu regeln."
  activity_investiture_council_guest_desc: "Nehmt am Investiturkonzil teil und gebt Eure Stimme für die Ernennung des Klerus."
- # Travel plan name (engine looks up TRAVEL_NAME_FOR_<activity key>); without it the raw key showed on travellers.
+ # Travel plan name, looked up as TRAVEL_NAME_FOR_<activity key>
  TRAVEL_NAME_FOR_activity_investiture_council: "Die Reise von [Character.GetFirstNameNoTooltip] zum Investiturkonzil"
  # Reason shown on the guest invite-acceptance for the clergy summoned to the council.
  pam_investiture_council_summons_clergy_value: "Zum Investiturkonzil gerufen"
  pam_investiture_council_start_log_title: "Das Investiturkonzil tritt zusammen"
  pam_investiture_council_start_log: "[CHARACTER.GetTitledFirstName|U] eröffnete das Konzil, um die Frage nach der Ernennung des Klerus zu klären."
- # Conclusion-page log entries; their nested effect renders as the activity's "Effects from ..." section
+ # Conclusion page log entries, their effects show in the "Effects from ..." section
  pam_investiture_council_concluded_spiritual_log_title: "Die Kirche obsiegt"
  pam_investiture_council_concluded_spiritual_log: "[CHARACTER.GetTitledFirstName|U] verkündete das Urteil des Konzils: Der Klerus wird von der Kirche allein eingesetzt und keine Krone kann ihn absetzen."
  pam_investiture_council_concluded_temporal_log_title: "Die Krone obsiegt"
@@ -24,7 +24,7 @@
  activity_window_character_secular_guest_arrived: "[activity_guest_short|E]\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_church_rep: "Wahrer\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_crown_rep: "Innovator\n[Character.GetShortUINameNoTooltip|U]"
- # The ruling as a single line under the conclusion page's "Effects from ..." readout
+ # The ruling as one line under "Effects from ..." on the conclusion page
  pam_investiture_resolution_spiritual_tt: "Ersetzte die [GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName|l]e kirchliche Ernennungs-[doctrine|E] durch: [GetDoctrineType('doctrine_clerical_succession_spiritual_fixed_appointment').GetBaseName]"
  pam_investiture_resolution_temporal_tt: "Ersetzte die [GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName|l]e kirchliche Ernennungs-[doctrine|E] durch: [GetDoctrineType('doctrine_clerical_succession_spiritual_appointment').GetBaseName]"
  # Activity phase names + descriptions
@@ -58,15 +58,15 @@
  pam_investiture_council_events.0033.c: "Ich werde versuchen, durch Bestechung für die weltliche Seite zu stimmen."
  pam_investiture_council_events.0033.d: "Ich werde versuchen, durch Überzeugung für die weltliche Seite zu stimmen."
  pam_investiture_council_events.0033.e: "Halten wir uns da heraus."
- # Persuasion feedback toast: simple header, outcome in the tooltip (numbers coloured)
+ # Persuasion feedback toast, with the outcome in its tooltip
  pam_investiture_persuade_toast_title: "Der Versammlung antwortet"
  pam_investiture_persuade_toast_swayed_tt: "Ihr überzeugtet #P [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#! Wähler."
  pam_investiture_persuade_toast_backfired_tt: "Euer Fehltritt trieb #N [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#! Wähler in die andere Richtung."
- # Secular sway per-side availability (grays the option when there is no one left to win to that side)
+ # Greys out a sway option when nobody is left to win over to that side
  pam_investiture_persuade_target_spiritual_tt: "Es gibt Wähler, die noch nicht aufseiten der Kirche sind, aber gewonnen werden können"
  pam_investiture_persuade_target_temporal_tt: "Es gibt Wähler, die noch nicht aufseiten der Krone sind, aber gewonnen werden können"
- # Persuasion duel outcome tooltips (shared by 0032 clergy / 0033 secular). Side-specific (the key names the
- # destination camp) so both perspectives read naturally; only numbers coloured; counts must match the duel tiers.
+ # Persuasion duel outcome tooltips, shared by the clergy and secular events
+ # Vote counts must match the duel tiers
  pam_investiture_persuade_tt_great_innovator: "Stimmt bis zu #P 10#! Wähler im Sinne der Kirche um."
  pam_investiture_persuade_tt_great_conservative: "Stimmt bis zu #P 10#! Wähler im Sinne der Krone um."
  pam_investiture_persuade_tt_good_innovator: "Stimmt bis zu #P 5#! Wähler im Sinne der Kirche um."
@@ -106,6 +106,6 @@
  pam_investiture_council_events.0050.desc.named: "Der [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] geht zu Ende, und ein Konzil wird über die Ernennung des Klerus entscheiden.\n\n[investiture_nominee_host.GetTitledFirstName|U] wird es ausrichten. Als Glaubensoberhaupt wird erwartet, dass Ihr teilnehmt und Eure Meinung zu der Entscheidung kundtut, obschon Ihr natürlich auch über das Ergebnis in Kenntnis gesetzt werdet, solltet Ihr nicht teilnehmen."
  pam_investiture_council_events.0050.desc: "Der [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] geht zu Ende, und ein Konzil muss über die Frage der Ernennung des Klerus entscheiden. Da Ihr es nicht selbst ausrichtet, wird ein erfahrener Erzbischof des Glaubens diese Aufgabe an Eurer Statt übernehmen. Dennoch mögt Ihr natürlich teilnehmen und Eure Meinung kundtun."
  pam_investiture_council_events.0050.a: "Wohlan denn."
- # Deterministic backstop: the crisis lapses in the Church's favour if no council convenes
+ # If no council convenes, the crisis ends in the Church's favour
  pam_investiture_crisis_lapsed_toast: "Der [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetNameNoTooltip] endet"
  pam_investiture_crisis_lapsed_tt: "Da kein Konzil zusammentrat, endete der [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] im Sinne der Kirche: Von nun an wird der Klerus durch die Kirche ernannt und hält sein Amt auf Lebenszeit."

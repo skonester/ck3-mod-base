@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "有些地方比其他地方更适合打猎，荒凉、偏远、拥有近期[hunt_sightings_no_prefix|E]或拥有特殊[buildings|E]的省份[hunt_success_chance_no_prefix|E]会更高。"
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]：[Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt: "[culture|E]不能狩猎"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E]禁止杀生"
  #Province Descs
  activity_hunt_province_desc: "你在[ROOT.Province.GetName]举办了一场狩猎活动\n各种因素影响[hunt_success_chance|E]\n"
  activity_hunt_province_desc_standard_sighting: "#P +++[ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')|U]目击#!\n"

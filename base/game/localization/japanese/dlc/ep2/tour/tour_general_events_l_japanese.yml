@@ -155,7 +155,7 @@
  tour_general.4004.b: "#EMP あなた#!を待っていた…！"
  #Come across a drunk vassal servant, gain scheme buff/s
  tour_general.4006.t: "[ROOT.Char.GetCurrentLocation.GetNameNoTooltip]：大酒飲みの策謀"
- tour_general.4006.desc: "[stop_host_scope.GetTitledFirstName]に[ROOT.Char.GetCurrentLocation.GetNameNoTooltip]を嗅ぎまわられ続けた長い一日が終わると、私は[stop_host_scope.GetSheHe]のいない夜があってしかるべきだと考えた。私の側近たちも地元の居酒屋でくつろいでいる。\n\n酔っぱらいの大群に視線を投げると、紅潮した顔がひときわ目立っていた。それは[stop_host_scope.GetTimedFirstNamePossessiveNoTooltip]の使用人の一人だ。\n\n私はその大酒飲みのおしゃべりをじっくりと聞いてみる。「[stop_host_scope.GetTitleTierName]について、いくつか言いたいことがあるんだ！いや、いくつどころじゃない…」"
+ tour_general.4006.desc: "[stop_host_scope.GetTitledFirstName]に[ROOT.Char.GetCurrentLocation.GetNameNoTooltip]を嗅ぎまわられ続けた長い一日が終わると、私は[stop_host_scope.GetSheHe]のいない夜があってしかるべきだと考えた。私の側近たちも地元の居酒屋でくつろいでいる。\n\n酔っぱらいの大群に視線を投げると、紅潮した顔がひときわ目立っていた。それは[stop_host_scope.GetTitledFirstNamePossessiveNoTooltip]の使用人の一人だ。\n\n私はその大酒飲みのおしゃべりをじっくりと聞いてみる。「[stop_host_scope.GetTitleTierName]について、いくつか言いたいことがあるんだ！いや、いくつどころじゃない…」"
  tour_general.4006.a: "続けろ…"
  tour_general.4006.a_success.t: "工作の成功率が上昇"
  tour_general.4006.a_success.desc: "[servant_character.GetShortUIName]は、[4006_scheme_target.GetShortUIName]に関する興味深い情報を教えてくれた"

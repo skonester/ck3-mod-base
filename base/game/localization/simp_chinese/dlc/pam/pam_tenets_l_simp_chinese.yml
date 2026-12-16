@@ -1101,7 +1101,7 @@
  LUKE_5_16_GREEK_GLOSS: "Autòs dè ēn hypōkhōrõn en taĩs erēmois kaì proseukhómenos.\n#weak ——ΚΑΤΑ ΛΟΥΚΑΝ 5:16，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_luke_5_16_english$\n#weak ——《圣福音依路喀所传者（路加福音）》5:16，思高圣经#!"
  # Mortification of the Flesh Tenet
  1_CORINTHIANS_9_27_GREEK_GLOSS: "All hypōpiázō mou tò sõma kaì doulagōgõ, me pōs állois kērúxas autòs adókimos génōmai.\n#weak ——ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ Α΄ 9:27，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_1_corinthians_9_27_english$\n#weak ——《致科林托人书一（格林多前书）》9:27，思高圣经#!"
- GALATIANS_5_24_GREEK_GLOSS: "Hoi dè toũ Khristoũ [Iēsoũ] tèn sárka estaúrōsan sùn toĩs pathemasin kaì taĩs epithymíais.\n#weak ——ΠΡΟΣ ΓΑΛΑΤΑΣ 5:24，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_galatians_5_24_english$\n#weak ——《致噶拉塔人书（迦拉达书）》5:24，思高圣经#!"
+ GALATIANS_5_24_GREEK_GLOSS: "Hoi dè toũ Khristoũ Iēsoũ tèn sárka estaúrōsan sùn toĩs pathemasin kaì taĩs epithymíais.\n#weak ——ΠΡΟΣ ΓΑΛΑΤΑΣ 5:24，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_galatians_5_24_english$\n#weak ——《致噶拉塔人书（迦拉达书）》5:24，思高圣经#!"
  ROMANS_8_13_GREEK_GLOSS: "Ei gàr katà sárka zẽte, méllēte apothneͅskein; ei dè pneúmati tàs práxeis toũ somatos thanatoũte, zesesthe.\n#weak ——ΠΡΟΣ ΡΩΜΑΙΟΥΣ 8:13，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_romans_8_13_english$\n#weak ——《致罗马人书（罗马书）》8:13，思高圣经#!"
  # Holy Myron Tenet
  JOHN_3_5_GREEK_GLOSS: "Apekríthē Iēsoũs; amen amen légō soi, eàn me tis gennēthe ex hýdatos kaì pneúmatos, ou dýnatai eiseltheĩn eis tèn basileían toũ theoũ.\n#weak ——ΚΑΤΑ ΙΩΑΝΝΗΝ 3:5，奈瑟勒‑亚兰希腊文新约（第28版）#!\n\n$pam_john_3_5_english$\n#weak ——《圣福音依约安所传者（若望福音）》3:5，思高圣经#!"
@@ -1254,9 +1254,9 @@
  doctrine_parameter_tenet_simony_venal_head_of_faith: "[head_of_faith|E]总是接受为解除[excommunication|E]而提供的@gold_icon![gold|E]"
  doctrine_parameter_simony_gold: "[GetBuildingType('church_treasury_1').GetName][building|E]线获得对[GetTradeGoodType('trade_good_gold').GetNameWithIcon]的[building_need|E]，满足时给予@religious_tax_icon![religious_tax|E]"
  doctrine_parameter_tenet_simony_personal_gifts: "送礼降低[stress|E]，给予少量@spiritual_fulfillment_icon![spiritual_fulfillment|E]，产生的[opinion|E]#P +25%#!"
- doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D 每年每持有[ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')][gold_i][gold|e]，就有几率获得X点满足度。持有的[gold|E]越多，几率越高#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 负债时失去灵性满足#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 出售宝物换钱[interaction|E]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D 每年每持有[ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')][gold_i][gold|e]，就有几率获得X点满足度。持有的[gold|E]越多，几率越高#!"
+ doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 负债时失去灵性满足#!"
+ doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 出售宝物换钱[interaction|E]#!"
  pam_simony_tenet_msg_title: "$tenet_simony_default_name$"
  pam_personal_syncretism_county_modifier: "欢迎综摄主义"
  pam_personal_syncretism_county_modifier_desc: "当地居民尊重统治者的个人综摄传统，在其统治下繁荣昌盛。"
@@ -1339,7 +1339,7 @@
  tenet_be_fruitful_and_multiply_fruitful_upbringing_devoted_desc: "$tenet_be_fruitful_and_multiply_fruitful_upbringing_desc$"
  tenet_be_fruitful_and_multiply_fruitful_upbringing_desc: "充满爱的结合诞下的孩子，在父母双方的温暖中茁壮成长。"
  doctrine_parameter_tenet_be_fruitful_and_multiply_health_boost_after_child: "出生及成年时：\n$BULLET_WITH_TAB$#V 子女#!获得[GetModifier('tenet_be_fruitful_and_multiply_child_modifier').GetNameWithTooltip]，持续2年。\n$BULLET_WITH_TAB$#V 父母#!获得[GetModifier('tenet_be_fruitful_and_multiply_parent_modifier').GetNameWithTooltip]，持续2年。"
- doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]的[GetBuildingType('pb_temple_01').GetName]提供额外[settlement_size_baseline|E]和[settlement_size_growth|E]"
+ doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]的[GetBuildingType('pb_temple_01').GetName]提升[settlement_size|E]"
  tenet_be_fruitful_and_multiply_child_modifier: "备受宠爱"
  tenet_be_fruitful_and_multiply_child_modifier_desc: "众信友因对生育之恩的热诚敬重，而愈加关怀并照顾青年及其父母。"
  tenet_be_fruitful_and_multiply_parent_modifier: "赞美多产"
@@ -1433,7 +1433,7 @@
  doctrine_parameter_tenet_miles_christi_white_peace_defender_bonus: "作为防御方，与同[faith|E]角色以[white_peace|E]结束[war|E]，可获得#P 100#!@piety_icon![piety|E]和@legitimacy_icon![legitimacy|E]（受双方[title|E]级别修正）以及#P 5#!@spiritual_fulfillment_icon![spiritual_fulfillment|E]"
  doctrine_parameter_tenet_miles_christi_combat_fulfillment: "指挥赢得[battle|E]或[siege|E]给予#P 3#!@spiritual_fulfillment_icon![spiritual_fulfillment|E]"
  doctrine_parameter_tenet_miles_christi_holy_weapon_blessing: "携带[holy_relic|E]武器赢得针对其他[religion|E]的[battles|E]，会通过四级祝福使该武器得到强化，最多#P 50#!次胜利"
- # Philanthrōpia (Charity) tenet — default on Eastern Orthodox; reuses piety_from_gifts_active parameter
+ # Philanthrōpia (Charity) tenet, the default for Eastern Orthodox
  tenet_philanthropia_latin_name: "爱德" # DO NOT TRANSLATE
  tenet_philanthropia_greek_name: "博爱" # DO NOT TRANSLATE
  tenet_philanthropia_default_name: "仁爱"
@@ -1660,10 +1660,10 @@
  doctrine_parameter_tenet_miaphysitism_deceitful_penalty: "[GetTrait('deceitful').GetName( GetNullCharacter )][characters|E]：#N ‑10%#!@piety_icon![piety|E]获得，#N ‑10#![clergy|E][opinion|E]"
  doctrine_parameter_tenet_miaphysitism_open_confession: "[liege|E]与你[faith|E]不同时每年获得[piety_i]#P [EmptyScope.ScriptValue('minor_piety_gain')|0]#![piety|E]"
  pam_miaphysitism_open_confession_toast_title: "$tenet_miaphysitism_default_name$"
- doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )][trait|E]更加常见" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [GetTrait('loyal').GetName( GetNullCharacter )][trait|E]的角色获得额外增益#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 大公会议辩论提供额外加成#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 大公会议辩论可提供额外的个人加成#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )][trait|E]更加常见"
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [GetTrait('loyal').GetName( GetNullCharacter )][trait|E]的角色获得额外增益#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 大公会议辩论提供额外加成#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 大公会议辩论可提供额外的个人加成#!"
  # Hesychasm tenet
  tenet_hesychasm_latin_name: "静修" # DO NOT TRANSLATE
  tenet_hesychasm_greek_name: "静修" # DO NOT TRANSLATE
@@ -1698,7 +1698,7 @@
  tenet_anachoresis_default_historical_glossary: "[Glossary('隐修','tenet_anachoresis_historical_desc')]"
  tenet_anachoresis_historical_desc: "#weak 隐修#!，意为“退隐”或“遁世”，是指基督徒隐修者退出社会、进入荒野，以追求祈祷、斋戒及与魔鬼势力进行属灵战斗之生活的实践。此运动于三世纪在埃及兴起，底比斯的圣保禄传统上被视为第一位基督徒隐修者。约于公元250年，他为躲避德西乌斯皇帝的迫害，退隐至底比斯旷野。\n\n这种独修生活方式在整个中世纪也十分盛行，许多隐士居住在附属于修道院的隔间中，透过墙上一扇内墙小窗领受圣体。十三世纪英格兰的《隐修女规箴》等文献，为隐修女与隐修士提供了灵修指引与规范。"
  doctrine_parameter_tenet_anachoresis_mystic_trait: "获得[GetTrait('lifestyle_mystic').GetName( GetNullCharacter )][trait|E]"
- doctrine_parameter_tenet_anachoresis_seclusion: "#D 解锁让至亲寻求半永久隐居以进行冥想祈祷的决议#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_anachoresis_seclusion: "#D 解锁让至亲寻求半永久隐居以进行冥想祈祷的决议#!"
  doctrine_parameter_tenet_anachoresis_meditation_bonus: "采用[GetDecisionWithKey('meditate_in_seclusion_decision').GetName][decision|E]离开[capital|E]获得#P 更多#!@piety_icon![piety|E]和@spiritual_fulfillment_icon![spiritual_fulfillment|E]"
  religious_decision.0211_anachoresis_tt: "#EMP 因为你的[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )][personal_tenet|E]：#!"
  doctrine_parameter_tenet_anachoresis_always_cave_hermit: "解锁[GetCourtPositionType('cave_hermit_court_position').GetName()][court_position|E]"
@@ -1706,7 +1706,7 @@
  pam_anachoresis_meditation_toast: "你的[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]给予：避世冥想的增益"
  doctrine_parameter_tenet_anachoresis_solitude_stress_reduction: "#D 角色独自旅行时减轻压力并获得灵性满足#!"
  pam_anachoresis_tenet_title: "$tenet_anachoresis_default_name$[core_tenet|E]"
- # Mortification of the Flesh tenet #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL#TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ # Mortification of the Flesh tenet
  tenet_mortification_of_the_flesh_latin_name: "克修" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_greek_name: "肉体之死" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_default_name: "克修"
@@ -1862,7 +1862,7 @@
  pam_cthonic_redoubts_hike_toast: "山地远足带来虔诚和灵性满足"
  pam_mystical_birthright_spiritual_leader_toast: "[child.GetShortUIName]生而兴旺"
  pam_mystical_birthright_spiritual_leader_toast_tt: "[child.GetShortUIName]获得[GetModifier('pam_mystical_birthright_spiritual_leader_modifier').GetNameWithTooltip]"
- # Output keys of the pam_tenet_popularity_status custom loc: tier badge as shown in the faith view
+ # Tenet popularity badges in the faith view, from the pam_tenet_popularity_status custom loc
  pam_tenet_popularity_status_very_popular: "$tenet_popularity_tier_very_popular$$tenet_popularity_icon_very_popular$"
  pam_tenet_popularity_status_popular: "$tenet_popularity_tier_popular$$tenet_popularity_icon_popular$"
  pam_tenet_popularity_status_neutral: "$tenet_popularity_tier_neutral$$tenet_popularity_icon_neutral$"

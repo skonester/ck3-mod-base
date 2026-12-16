@@ -442,8 +442,19 @@
 
 	### GUI and notifications
 
-	# Should this group show in the Great Projects list? Default is yes
-	show_in_list = yes
+	### Brief: is_shown_in_list ( trigger )
+	# Is the scoped character able to see this project in the Great Projects list? Empty means always shown.
+	#
+	# Supported scopes:
+	# 	root = the character viewing the list
+	#	scope:province = the province where the project is in
+	#	scope:great_project = the project
+	#	scope:owner = the character who currently owns the project
+	#	scope:founder = the character who funded the project
+	#
+	is_shown_in_list = {
+		<triggers>
+	}
 
 	# Are projects in this category important enough to warrant special notifications? Default is no
 	is_important = no

@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "Przeciwdziałanie zarazie"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$ obniża [infection_rate|El] [Concept('barony', 'baronii')|E] lub [Concept('county', 'hrabstwa')|E] i łagodzi skutki [Concept('epidemic', 'zarazy')|E].\n\n$game_concept_epidemic_resistance$ można zintensyfikować dzięki [Concept('buildings', 'budowlom')|E] takim jak hospicja lub miejsca pochówku #weak (w [Concept('duchy_district', 'dzielnicy księstwa')|E])#!, a także poprzez [court_position_tasks|El] wykonywane przez osobistego medyka, [decisions|El] bądź wydarzenia."
+ game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$ obniża [infection_rate|El] w [Concept('holding', 'posiadłości')|E] i łagodzi efekty [Concept('epidemic', 'zarazy')|E].\n\n$game_concept_epidemic_resistance$ staje się mniej efektywne wraz ze wzrostem [Concept('settlement_size', 'wielkości osady')|E].\n\nJego efektywność można zwiększyć za pomocą:\n$BULLET_WITH_TAB$[Concept('districts', 'Dzielnic')|E] takich jak [GetDistrictType('endowment_district').GetName|l]\n$BULLET_WITH_TAB$[Concept('court_position_tasks', 'Zadań urzędników dworskich')|E] realizowanych przez osobistego medyka"
  game_concept_epidemic_res: "Odpor. na zarazę"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "Ryzyko zakażenia"

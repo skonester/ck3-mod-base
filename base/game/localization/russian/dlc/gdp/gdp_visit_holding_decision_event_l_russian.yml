@@ -26,6 +26,7 @@
  VISIT_HOLDING_DECISION_EXHAUSTED_WORSHIP: "\n$EFFECT_LIST_BULLET$[ROOT.Char.GetCurrentLocation.GetCounty.GetFaith.HouseOfWorship] — [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_worship_area_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED: "Это [ROOT.Char.Custom('LocalHoldingTypeConcept')|l] не может предложить вам ничего нового. Новые возможности станут доступны после [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED_BLOCKER: "[CHARACTER.Custom('GetVisitHoldingDecisionAllOptionsExhaustedTooltip')]"
+ #Enter Holding Main Hub
  gdp_visit_holding_decision_event.1000.t: "[ROOT.Char.Custom('LocalHoldingTypeCapitalized')] [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1000.desc: "Солнце встаёт, а с ним и [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]. Утренняя тишина уступает место оживлённой болтовне людей, живущих своей повседневной жизнью. Внимательный наблюдатель сможет найти возможности на каждом углу оживлённых улиц.\n\nКуда бы мне отправиться сегодня?"
  gdp_visit_holding_decision_event.1000.entrepot_stewardship.toast: "Уроки перевалочного пункта"
@@ -56,6 +57,7 @@
  gdp_visit_holding_decision_event.1000.d.exhausted: "Похоже, тут ещё есть чем заняться…"
  gdp_visit_holding_decision_event.1000.d.exhausted.tt: "Вернуться домой. Новые возможности станут доступны после [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]"
  gdp_visit_holding_decision_event.1000.not_in_patron_realm.tt: "Ваше [Concept('domicile', 'имение')|E] сейчас находится не в державе вашего [Concept('merchant_patrons','покровителя')|E]"
+ #Visit Craftsmen Guild
  gdp_visit_holding_decision_event.1110.t: "Посетить гильдии владения [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1110.desc: "Удары молота по металлу гулко разносятся по улице гильдий. Дальше по улице молодой подмастерье несёт инструменты своего мастера в гончарную мастерскую. Многие поколения гильдии превращали подмастерий в опытных ремесленников.\n\nГильдии могут предложить множество услуг любому торговцу. Куда мне направиться сегодня?"
  gdp_visit_holding_decision_event.1110.a: "Нужно отполировать один из моих артефактов."
@@ -71,6 +73,7 @@
  gdp_visit_holding_decision_event.1110.c.cooldown.tt: "Вы недавно встречались с главой гильдии — повторить можно после [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1110_visited_guild_master_recently') )]"
  gdp_visit_holding_decision_event.1110.d: "Может стоит пойти в другое место?"
  gdp_visit_holding_decision_event.1110.d.tt: "Покинуть пока гильдии"
+ #Visit Curator: Improve Artifacts
  gdp_visit_holding_decision_event.1111.t: "$gdp_visit_holding_decision_event.1110.t$: куратор"
  gdp_visit_holding_decision_event.1111.desc: "Уже при входе в мастерскую куратора меня встречает многообразие предметов со всех краёв света. У мастерской в противоположном конце помещения стоит [Select_CString(curator.IsFemale, 'склонившаяся над кинжалом женщина, гравирующая', 'склонившийся над кинжалом мужчина, гравирующий')] его рукоять великолепными самоцветами. Пока я рассматриваю одно из выставленных украшений, [Select_CString(curator.IsFemale, 'она', 'он')] отвлекается от своего занятия.\n\n«Ах, потенциальный покупатель! Чем я могу помочь вам, [ROOT.Char.GetTitledFirstNameNoTooltip]?»"
  gdp_visit_holding_decision_event.1111.a: "Возможно, [artifact_target_1.GetNameNoTooltip] выиграет от полировки?"
@@ -81,6 +84,7 @@
  gdp_visit_holding_decision_event.1111.c.tt: "[artifact_target_3.GetName] получит улучшение"
  gdp_visit_holding_decision_event.1111.d: "Пожалуй, зайду попозже…"
  gdp_visit_holding_decision_event.1111.d.tt: "Вернуться в гильдии и посмотреть, что ещё может предложить [THIS.Char.GetCurrentLocation.GetName]"
+ #Visit Blacksmith : Arms and Armor
  gdp_visit_holding_decision_event.1112.t: "$gdp_visit_holding_decision_event.1110.t$: кузнец"
  gdp_visit_holding_decision_event.1112.desc: "На входе в кузнечную мастерскую меня встречает почти невыносимый жар кузни. Кузнец, [Select_CString(blacksmith.IsFemale, 'ковавшая', 'ковавший')] меч, оборачивается, услышав моё приближение. Утирая со лба смесь пота и сажи, [Select_CString(blacksmith.IsFemale, 'она', 'он')] переключает своё внимание на меня.\n\n«Ну и кто ко мне пожаловал? Не желаете ли приобрести хорошие оружие и доспехи, [ROOT.Char.GetTitleAsNameNoTooltip|l]? У меня лучшее качество в этих краях»."
  gdp_visit_holding_decision_event.1112.a: "[arms_armor_artifact_1.GetNameNoTooltip] станет отличным приобретением."
@@ -88,8 +92,12 @@
  gdp_visit_holding_decision_event.1112.c: "[arms_armor_artifact_3.GetNameNoTooltip] мне не помешает."
  gdp_visit_holding_decision_event.1112.d: "Хотя, если подумать, в другой раз."
  gdp_visit_holding_decision_event.1112.d.tt: "Вернуться в гильдии и посмотреть, что ещё может предложить [THIS.Char.GetCurrentLocation.GetName]"
+ #Visit Guild Master
  gdp_visit_holding_decision_event.1113.t: "$gdp_visit_holding_decision_event.1110.t$: наставления главы гильдии"
  gdp_visit_holding_decision_event.1113.desc: "Встреча с главой гильдии по имени [guild_master.GetName] пошла на пользу компании [ROOT.Char.GetHouse.GetName]. Время пролетело незаметно в пыльном кабинете, полном бумаг и книг.\n\n[guild_master.GetNameNoTooltip] отлично разбирается в таком вопросе, как [guild_master.Custom('highest_skill_noun')]. И я, и [Select_CString(visiting_associate.IsFemale, 'моя', 'мой' )] [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName] с восторгом слушали [Select_CString(guild_master.IsFemale, 'её', 'его' )], надеясь узнать как можно больше."
+ gdp_visit_holding_decision_event.1113.desc.revisit.01: "Я и [Select_CString(visiting_associate.IsFemale, 'моя', 'мой' )] [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName] снова подошли к жилищу [Select_CString(guild_master.IsFemale, 'знакомой', 'знакомого' )] главы гильдии. [guild_master.GetName] [Select_CString(guild_master.IsFemale, 'занята', 'занят' )] изучением работы своего подмастерья.\n\n«Иду-иду, ещё минуточку!» — бросает [guild_master.GetSheHe] и скрывается за углом.\n\nЯ мысленно повторяю про себя вопросы. [visiting_associate.GetNameNoTooltip] держится рядом, в руках у [Select_CString(visiting_associate.IsFemale, 'неё', 'него' )] [ROOT.Char.Custom('WritingInstrument')|l]. Наконец [guild_master.GetNameNoTooltip] возвращается в комнату, [Select_CString(guild_master.IsFemale, 'готовая', 'готовый' )] вновь поделиться своими знаниями."
+ gdp_visit_holding_decision_event.1113.desc.revisit.02: "«А вам всё неймётся, как я посмотрю!» — глава гильдии [guild_master.GetName] ухмыляется, завидев, что мы снова пришли к [Select_CString(guild_master.IsFemale, 'ней', 'нему' )] в контору.\n\n«[Select_CString(guild_master.IsFemale, 'Моя дорогая', 'Мой дорогой' )] [guild_master.GetFirstNameNoTooltip], как мы можем устоять? Вы же сосуд чистейших познаний!» — с теплотой отвечаю я.\n\n[guild_master.GetNameNoTooltip] польщённо хмыкает. [Select_CString(visiting_associate.IsFemale, 'Моя', 'Мой' )] [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName] топчется за моей спиной, [Select_CString(visiting_associate.IsFemale, 'ей', 'ему' )] уже не терпится возобновить занятия."
+ gdp_visit_holding_decision_event.1113.desc.revisit.03: "Когда мы возвращаемся, глава гильдии [guild_master.GetName] сидит в своём кабинете, на столе перед ним лежит [ROOT.Char.Custom('GetWritingMaterial')|l].\n\n[guild_master.GetSheHe|U] поднимает голову и насмешливо выгибает бровь: «Похоже, жажда знаний кое-кому совсем не даёт покоя!»\n\nЯ согласно киваю, покосившись на [Select_CString(visiting_associate.IsFemale, 'свою спутницу', 'своего спутника' )]. [visiting_associate.GetName] тоже отвечает кивком, и [guild_master.GetNameNoTooltip] продолжает свои наставления."
  gdp_visit_holding_decision_event.1113.a.success: "Вы и [visiting_associate.GetName] легко осваиваете новые знания"
  gdp_visit_holding_decision_event.1113.a_learning.failure: "Расшифровка древних манускриптов оказалась непростой задачей"
  gdp_visit_holding_decision_event.1113.a_stewardship.failure: "Уравнения оказываются слишком сложными, вы и [visiting_associate.GetName] путаетесь в них"
@@ -98,11 +106,17 @@
  gdp_visit_holding_decision_event.1113.a: "«Возможно, я и [visiting_associate.GetNameNoTooltip] могли бы задержаться подольше?»"
  gdp_visit_holding_decision_event.1113.a.child: "Благодаря этому уроку [visiting_associate.GetName] сможет получить лучшее образование"
  gdp_visit_holding_decision_event.1113.b: "«[visiting_associate.GetFirstNameNoTooltip] нуждается в ещё одном уроке»."
- gdp_visit_holding_decision_event.1113.b.tt: "[guild_master.GetName] даст [Select_CString(visiting_associate.IsFemale, 'ей', 'ему' )] дополнительный урок на тему:"
+ gdp_visit_holding_decision_event.1113.b.tt_global: "[CHARACTER.GetName|U] даст [Select_CString(TARGET_CHARACTER.IsFemale, 'ей', 'ему' )] дополнительный урок на тему:"
+ gdp_visit_holding_decision_event.1113.b.tt_first: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
+ gdp_visit_holding_decision_event.1113.b.tt_third: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
  gdp_visit_holding_decision_event.1113.c: "«Интересно, нужно немедленно это записать!»"
- gdp_visit_holding_decision_event.1113.c.tt: "Знания, которыми обладает [guild_master.GetName], пригодятся компании [THIS.Char.GetHouse.GetName]"
+ gdp_visit_holding_decision_event.1113.c.revisit: "«Ваша наука здорово пригодилась компании [ROOT.Char.GetHouse.GetNameNoTooltip]!»"
+ gdp_visit_holding_decision_event.1113.c.tt_global: "Знания, которыми обладает [TARGET_CHARACTER.GetName], пригодятся компании [CHARACTER.GetHouse.GetName]:"
+ gdp_visit_holding_decision_event.1113.c.tt_first: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
+ gdp_visit_holding_decision_event.1113.c.tt_third: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
  gdp_visit_holding_decision_event.1113.d: "На сегодня хватит."
  gdp_visit_holding_decision_event.1113.d.tt: "Вернуться в гильдии и посмотреть, что ещё может предложить [THIS.Char.GetCurrentLocation.GetName]"
+ #Visit Market
  gdp_visit_holding_decision_event.1300.t: "Посетить рынок владения [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1300.asia: "Здесь, как и на всех рынках на великом шёлковом пути, хватает дорогих товаров, вроде нефрита, шёлка и чая.\n\nПосреди оживлённой улицы какой-то мужчина аккуратно разгружает хрупкие фарфоровые вазы. Подле него стоит иноземный купец в ярких одеждах, намеревающийся купить одну из них."
  gdp_visit_holding_decision_event.1300.mena_india: "Яркие ткани и узорная керамика красят пыльные улочки. В воздухе разносится приятный запах благовоний и пряностей.\n\nВ тёмном углу стоит лоточник и безуспешно пытается втюхать свои качественные медные тарелки скептически настроенному прохожему. Самое время поторговаться."
@@ -147,6 +161,7 @@
  gdp_visit_holding_decision_event.1300.j.tt: "Сбросить накопившийся [stress_loss_i][Concept('stress', 'стресс')|E]"
  gdp_visit_holding_decision_event.1300.j.associate.tt: "[visiting_associate.GetShortUIName] теряет [Concept('stress', 'стресс')|E]"
  gdp_visit_holding_decision_event.1300.j.cooldown.tt: "Недавно вы уже отдыхали — повторить можно после [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1320_has_relaxed_recently') )]"
+ #Visit Foreign Traders
  gdp_visit_holding_decision_event.1310.t: "$gdp_visit_holding_decision_event.1300.t$: поиск возможностей"
  gdp_visit_holding_decision_event.1310.desc: "В последнее время до меня доходит много историй об иноземных зверях и богатствах. Сегодня я прочешу рынок в поисках кого-нибудь, кто мог бы побольше рассказать мне об этих слухах.\n\nСреди торговцев мне встречается [Select_CString(foreigner.IsFemale, 'женщина', 'мужчина')] со странным иноземным акцентом, гордо [Select_CString(foreigner.IsFemale, 'рассказывающая', 'рассказывающий')] скучающему местному торговцу о своих подвигах в далёких землях. Возможно, это бахвальство, а быть может в [Select_CString(foreigner.IsFemale, 'её', 'его')] историях есть доля правды? Возможно, немного золота хватит, чтобы разговорить [Select_CString(foreigner.IsFemale, 'её', 'его')]…"
  spawn_merchant_contract_interaction_duplicate_tt: "У вас уже есть принятый или доступный [Concept('task_contract', 'контракт')|E] этого типа"
@@ -159,6 +174,7 @@
  gdp_visit_holding_decision_event.1310.c: "Лучше вложиться в компанию [ROOT.Char.GetHouse.GetNameNoTooltip]"
  gdp_visit_holding_decision_event.1310.c.tt: "На карте появится [trade_opportunity_i][Concept('trade_opportunity', 'торговая возможность')|E] в зависимости от [Concept('company_purpose', 'специфики компании')|E]"
  gdp_visit_holding_decision_event.1310.d: "Лучше я сегодня займусь чем-нибудь другим…"
+ #Recruit Interesting People
  gdp_visit_holding_decision_event.1320.t_market: "$gdp_visit_holding_decision_event.1300.t$: поиск рекрутов"
  gdp_visit_holding_decision_event.1320.t_docks: "$gdp_visit_holding_decision_event.1400.t$: поиск рекрутов"
  gdp_visit_holding_decision_event.1320.desc: "Окинув взглядом толпу, я замечаю троих возможных кандидатов!"
@@ -189,6 +205,7 @@
  gdp_visit_holding_decision_event.1320.e: "Меня никто не заинтересовал…"
  gdp_visit_holding_decision_event.1320.e.tt: "Вернуться в доки и посмотреть, что ещё может предложить [THIS.Char.GetCurrentLocation.GetNameNoTooltip]."
  gdp_visit_holding_decision_event.1320.tt: "Вернуться и посмотреть, есть ли другие интересные рекруты"
+ #The Charlatan
  gdp_visit_holding_decision_event.1321.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1321.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1321.t: "Шарлатан"
@@ -199,6 +216,7 @@
  gdp_visit_holding_decision_event.1321.b: "Ловкий обман. Вам стоит работать на меня."
  gdp_visit_holding_decision_event.1321.b.tt: "[charlatan_recruit.GetFirstNameNoTooltip] [Select_CString(charlatan_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![charlatan_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1321.c: "У меня нет времени на фокусы…"
+ #The Hired Muscle
  gdp_visit_holding_decision_event.1322.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1322.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1322.t: "Бывалый головорез"
@@ -209,6 +227,7 @@
  gdp_visit_holding_decision_event.1322.b: "Сражайся лучше за меня."
  gdp_visit_holding_decision_event.1322.b.tt: "[hired_muscle_recruit.GetFirstNameNoTooltip] [Select_CString(hired_muscle_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![hired_muscle_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1322.c: "Думаю, мне лучше уйти…"
+ #The Numerate
  gdp_visit_holding_decision_event.1323.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1323.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1323.t: "Учёный-счетовод"
@@ -219,6 +238,7 @@
  gdp_visit_holding_decision_event.1323.b: "Как вы смотрите на то, чтобы вести такие же расчёты для #EMP моей#! компании?"
  gdp_visit_holding_decision_event.1323.b.tt: "[numerate_recruit.GetFirstNameNoTooltip] [Select_CString(numerate_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![numerate_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1323.c: "Хотя, если подумать…"
+ #The Traveler
  gdp_visit_holding_decision_event.1324.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1324.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1324.t: "Опытный путешественник"
@@ -229,6 +249,7 @@
  gdp_visit_holding_decision_event.1324.b: "Мне бы пригодился человек с вашим опытом."
  gdp_visit_holding_decision_event.1324.b.tt: "[traveler_recruit.GetFirstNameNoTooltip] [Select_CString(traveler_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![traveler_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1324.c: "Мне лень…"
+ #The Urchin
  gdp_visit_holding_decision_event.1325.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1325.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1325.t: "[Select_CString(urchin_recruit.IsFemale, 'Беспризорник', 'Беспризорница')]"
@@ -239,16 +260,18 @@
  gdp_visit_holding_decision_event.1325.b: "Моей компании как раз не хватает ловких рук."
  gdp_visit_holding_decision_event.1325.b.tt: "[urchin_recruit.GetFirstNameNoTooltip] [Select_CString(urchin_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![urchin_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1325.c: "С меня хватит!"
+ #The Herbalist
  gdp_visit_holding_decision_event.1326.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1326.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1326.t: "[Select_CString(herbalist_recruit.IsFemale, 'Травница', 'Травник')]"
- gdp_visit_holding_decision_event.1326.desc: "[herbalist_recruit.GetFirstName] не обращает на меня ни малейшего внимания, пока я подхожу ближе. [Select_CString(herbalist_recruit.IsFemale, 'Она', 'Он')] заворожённо следит за движениями пестика, превращающего растёртые ингредиенты в однородную массу.\n\n— Сначала [ROOT.Char.Custom('Abortifacient“)]… Затем, пожалуй, [ROOT.Char.GetCurrentLocation.Custom('get_region_flower_type“)]… Для варки — [ROOT.Char.Custom('RegionalDrink')]. Да… должно сработать. Как вы думаете?\n\nПочти не замечая моего присутствия, [Select_CString(herbalist_recruit.IsFemale, 'она', 'он')] поворачивается ко мне и подносит ступку к моему носу. Меня тут же обдаёт резким, едким запахом."
- gdp_visit_holding_decision_event.1326.a: "#EMP Хмм#!, [ROOT.Char.Custom('Abortifacient')] — хороший выбор. Думаю, надо добавить ещё."
+ gdp_visit_holding_decision_event.1326.desc: "[herbalist_recruit.GetFirstName] не обращает на меня ни малейшего внимания, пока я подхожу ближе. [Select_CString(herbalist_recruit.IsFemale, 'Она', 'Он')] заворожённо следит за движениями пестика, превращающего растёртые ингредиенты в однородную массу.\n\n— Сначала [ROOT.Char.Custom('Abortifacient')]… Затем, пожалуй, [ROOT.Char.GetCurrentLocation.Custom('get_region_flower_type')]… Для варки — [ROOT.Char.Custom('RegionalDrink')]. Да… должно сработать. Как вы думаете?\n\nПочти не замечая моего присутствия, [Select_CString(herbalist_recruit.IsFemale, 'она', 'он')] поворачивается ко мне и подносит ступку к моему носу. Меня тут же обдаёт резким, едким запахом."
+ gdp_visit_holding_decision_event.1326.a: "#EMP Хм-м#!, [ROOT.Char.Custom('Abortifacient')] — хороший выбор. Думаю, надо добавить ещё."
  gdp_visit_holding_decision_event.1326.a.success: "Ваш совет оказался полезным"
  gdp_visit_holding_decision_event.1326.a.failure: "Ваш совет оказался бесполезным"
  gdp_visit_holding_decision_event.1326.b: "Мне бы очень пригодился человек с вашими навыками."
  gdp_visit_holding_decision_event.1326.b.tt: "[herbalist_recruit.GetFirstNameNoTooltip] [Select_CString(herbalist_recruit.IsFemale, 'пошла', 'пошёл')] бы к вам на службу за @gold_icon![herbalist_recruit_cost|V0] [Concept('gold', 'золотых')|E], но у вас нет таких денег"
  gdp_visit_holding_decision_event.1326.c: "Меня такое не интересует."
+ # The Monk
  gdp_visit_holding_decision_event.1330.t: "[Select_CString(monk.IsFemale, 'Монахиня', 'Монах' )]"
  gdp_visit_holding_decision_event.1330.desc: "В тихом уголке местной чайной я замечаю [Select_CString(monk.IsFemale, 'монахиню', 'монаха' )]. При свете свечи [Select_CString(monk.IsFemale, 'она', 'он' )] гадает на стеблях тысячелистника, пытаясь докопаться до сокрытого в них смысла. [Select_CString(monk.IsFemale, 'Женщина', 'Мужчина' )] замечает мой интерес и обращается ко мне:\n\n«Вы пришли за мудростью оракула, друг мой? Если ваш разум открыт, а помыслы чисты, Путь откроет вам многое»."
  gdp_visit_holding_decision_event.1330.desc_returned_01: "В чайной стало ещё тише — посетителей почти не осталось. [monk.GetFirstName] всё так же сидит за столом, разложив перед собой стебли тысячелистника. Свеча почти догорела.\n\n[Select_CString(monk.IsFemale, 'она', 'он' )] даже не поднимает глаз."
@@ -264,6 +287,7 @@
  gdp_visit_holding_decision_event.1330.c.failure: "[monk.GetFirstName] уходит с безразличием на лице"
  gdp_visit_holding_decision_event.1330.d: "Пожалуй, в другой раз."
  gdp_visit_holding_decision_event.1333.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
+ # The Seasoned Caravaneer
  gdp_visit_holding_decision_event.1333.t: "[Select_CString(caravaneer.IsFemale, 'Бывалая караванщица', 'Бывалый караванщик')]"
  gdp_visit_holding_decision_event.1333.desc: "Верблюды жмутся друг к другу, стараясь укрыться под навесом загона. Из их тесной кучки доносятся редкие ворчания, перестук копыт и... #EMP храп#!? Приглядевшись, я замечаю [Select_CString(caravaneer.IsFemale, 'караванщицу, уснувшую', 'караванщика, уснувшего')] прямо на сумках. Услышав мои шаги, [Select_CString(caravaneer.IsFemale, 'она', 'он')] просыпается и спешно вскакивает на ноги, вытирая слюну с лица.\n\n[Select_CString(caravaneer.IsFemale, 'Она', 'Он')] поясняет: «Уверяю вас, хозяин конюшни знает, что я здесь. Я никогда не оставляю животных без присмотра — так они в безопасности, а я могу спать спокойно»."
  gdp_visit_holding_decision_event.1333.desc_returned_01: "Верблюды по-прежнему тесно жмутся друг к другу в загоне. На этот раз [caravaneer.GetFirstName] не спит, а поправляет подпругу своего верблюда.\n\n[Select_CString(caravaneer.IsFemale, 'Она', 'Он')] оглядывается через плечо. «Опять вы»."
@@ -279,6 +303,7 @@
  gdp_visit_holding_decision_event.1333.c.success: "[caravaneer.GetFirstNameNoTooltip] [Select_CString(caravaneer.IsFemale, 'впечатлена', 'впечатлён' )]"
  gdp_visit_holding_decision_event.1333.c.failure: "[caravaneer.GetFirstName] вместе с животными уходит прочь"
  gdp_visit_holding_decision_event.1333.d: "Пожалуй, в другой раз."
+ # The Sea Captain
  gdp_visit_holding_decision_event.1334.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1334.t: "Капитан корабля"
  gdp_visit_holding_decision_event.1334.desc: "На причале собралась толпа мужчин и женщин. Все они обступили [Select_CString(sea_captain.IsFemale, 'видавшую виды морячку', 'видавшего виды моряка' )], надеясь договориться о месте на [Select_CString(sea_captain.IsFemale, 'её', 'его' )] корабле.\n\nЯ слышу, как двое прохожих перешёптываются: «Мы опоздали! Места кончились, [sea_captain.GetTitledFirstName|U] больше никого не возьмёт». Вместо того чтобы обратиться к другому капитану, они предпочитают подождать [Select_CString(sea_captain.IsFemale, 'её', 'его' )] следующего плавания.\n\nКто [Select_CString(sea_captain.IsFemale, 'эта женщина', 'этот человек' )]? И неужели это #EMP золото#! звенит внутри [Select_CString(sea_captain.IsFemale, 'её', 'его' )] деревянной ноги?"
@@ -295,6 +320,7 @@
  gdp_visit_holding_decision_event.1334.c.success: "[sea_captain.GetFirstNameNoTooltip] [Select_CString(sea_captain.IsFemale, 'убеждена', 'убеждён' )]"
  gdp_visit_holding_decision_event.1334.c.failure: "[sea_captain.GetFirstName] отчаливает"
  gdp_visit_holding_decision_event.1334.d: "Пожалуй, в другой раз."
+ # The Carnival Jester
  gdp_visit_holding_decision_event.1335.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1335.t: "[Select_CString(carnival_jester.IsFemale, 'Карнавальная артистка', 'Карнавальный артист')]"
  gdp_visit_holding_decision_event.1335.desc: "На углу улицы собралась заворожённая толпа. Представление [Select_CString(carnival_jester.IsFemale, 'одной женщины', 'одного человека')] привлекло покупателей с окрестных торговых рядов и полностью остановило рыночную суету.\n\n[Select_CString(carnival_jester.IsFemale, 'Артистка', 'Артист')] широко раскидывает руки и провозглашает: «Смотрите же, все, кто твердил, будто мои трюки возможны лишь в полумраке карнавальных балаганов! В отличие от вас, мне не нужно прятаться за маской»."
@@ -311,6 +337,7 @@
  gdp_visit_holding_decision_event.1335.c.success: "[carnival_jester.GetFirstNameNoTooltip] [Select_CString(carnival_jester.IsFemale, 'убеждена', 'убеждён' )]"
  gdp_visit_holding_decision_event.1335.c.failure: "[carnival_jester.GetFirstName] собирает вещи и уходит"
  gdp_visit_holding_decision_event.1335.d: "Пожалуй, в другой раз."
+ # The Cook
  gdp_visit_holding_decision_event.1336.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1336.t: "Пекарь"
  gdp_visit_holding_decision_event.1336.desc_intro: "От ближайшей рыночной лавки тянет сладким запахом — это [ROOT.Char.Custom('FavoriteTreat')]. Все свободные поверхности заставлены корзинами с выпечкой.\n\n[Select_CString(cook.IsFemale, 'Хозяйка', 'Хозяин' )] лавки стоит в стороне, обхватив голову руками. Заметив меня, [Select_CString(cook.IsFemale, 'она', 'он' )] говорит:"
@@ -344,6 +371,7 @@
  gdp_visit_holding_rare_recruit_court_position.fixer: "[Concept('aptitude', 'Пригодность')|E] персонажа [ROOT.Char.GetFirstNameNoTooltip] для должности «[GetCourtPositionType('fixer_court_position').GetName()]» — [ROOT.Char.GetCourtPositionAptitude( GetCourtPositionType('fixer_court_position') )]"
  gdp_visit_holding_rare_recruit_court_line.empty: ""
  market_recruitment_success.t: "Успешный наём"
+ #Visit Docks
  gdp_visit_holding_decision_event.1400.t: "Посетить доки владения [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1400.intro: "В загруженном порту владения [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitly] рабочие усердно разгружают товары самых разных форм и размеров."
  gdp_visit_holding_decision_event.1400.asia: "Огрубевшие руки осторожно переносят ящики с шёлком и мешки чайных листьев. Вскоре эти товары отправятся по всему, полному чудес свету, путешествуя на джонках по бурным морям."
@@ -359,6 +387,7 @@
  DECISION_ALREADY_VISITING_HOLDING: "[CHARACTER.Custom('IsAlreadyVisitingHolding')]"
  DECISION_ALREADY_VISITING_HOLDING_TIME: "Это действие будет вновь доступно [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'gdp_visit_holding_is_visiting') )]"
  DECISION_ALREADY_VISITING_HOLDING_NO_TIME: "Вы уже во владении"
+ # Relax
  gdp_visit_holding_decision_event.1340.t: "Отдых во владении [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]"
  gdp_visit_holding_decision_event.1340.desc: "Мир торговли очень утомляет. Приходится обсуждать сделки и изображать фальшивые улыбки — время от времени надо как следует отдыхать от всего этого.\n\n"
  gdp_visit_holding_decision_event.1340.tea: "Здесь, в чайной, я могу ненадолго забыть о заботах компании.\n\nТак приятно просто держать в руках чашечку свежезаваренного чая, от которого поднимается пар, и перекидываться ничего не значащими словами с завсегдатаями, обсуждая новости и последние сплетни."
@@ -367,3 +396,5 @@
  gdp_visit_holding_decision_event.1340.food: "Здесь, в пиршественном зале, я могу ненадолго забыть о заботах компании.\n\nТак приятно просто наслаждаться щедрыми угощениями, среди которых и моё любимое — [ROOT.Char.Custom('FavoriteTreat')], и перекидываться ничего не значащими словами с завсегдатаями, обсуждая новости и последние сплетни."
  gdp_visit_holding_decision_event.1340.bath: "Здесь, в бане, я могу ненадолго забыть о заботах компании.\n\nТак приятно просто нежиться в целительных водах и перекидываться ничего не значащими словами с завсегдатаями, обсуждая новости и последние сплетни."
  gdp_visit_holding_decision_event.1340.a: "Надо бы отдыхать почаще."
+ guild_master_teachings_modifier: "Уроки главы гильдии"
+ guild_master_teachings_modifier_desc: "Этот персонаж недавно обучался у видного главы гильдии и жаждет новых знаний."

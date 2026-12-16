@@ -14,7 +14,7 @@
  house_unity_parameter_unity_risk_of_leaving: "Принятие [Concept('associates', 'помощниками')|E] приглашений ко [Concept('court', 'двору')|E] других [Concept('rulers', 'правителей')|E]: #N +20#!"
  house_unity_parameter_unity_very_high_risk_of_leaving: "Принятие [Concept('associates', 'помощниками')|E] приглашений ко [Concept('court', 'двору')|E] других [Concept('rulers', 'правителей')|E]: #N +50#!"
  house_unity_parameter_unity_deputy_positions_cost_less: "Жалование [Concept('deputy','сотрудника')|E] снижено: #P -50%#!"
- house_unity_parameter_unity_deputy_positions_cost_significantly_less: "Жалованье [Concept('deputy','сотрудника')|E] #EMP значительно#! снижено: #P -75%#!"
+ house_unity_parameter_unity_deputy_positions_cost_significantly_less: "Жалованье [Concept('deputy','сотрудника')|E] #EMP значительно#! снижено: #P −75%#!"
  unity_merchant_can_petition_for_noble_standing_tt: "Требуется [Concept('company_sentiment', 'направление компании')|E] «#V #emp $ennobled_cs$#!#!»"
  house_unity_parameter_unity_merchant_can_petition_for_noble_standing: "Можно использовать [Concept('interaction', 'взаимодействие')|E] #V $merchant_procure_estate_interaction$#!, а также вариант #V $merchant_purchase_land_interaction_noble_standing$#! для взаимодействия #V $merchant_purchase_land_interaction$#!"
  unity_merchant_can_request_complete_exploitative_monopolies_tt: "Чтобы попросить о [Concept('complete_monopoly', 'полной')|E] или [Concept('exploitative_monopoly', 'эксплуататорской монополии')|E], компания должна придерживаться [Concept('company_sentiment', 'направления')|E] #V #emp Ненасытность#!#!"

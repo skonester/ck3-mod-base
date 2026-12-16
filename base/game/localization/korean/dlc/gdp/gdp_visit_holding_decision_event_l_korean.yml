@@ -26,6 +26,7 @@
  VISIT_HOLDING_DECISION_EXHAUSTED_WORSHIP: "\n$EFFECT_LIST_BULLET$[ROOT.Char.GetCurrentLocation.GetCounty.GetFaith.HouseOfWorship] — [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_worship_area_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED: "이 [ROOT.Char.Custom('LocalHoldingTypeConcept')]에서 모든 기회를 살펴보았습니다. [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V] 후 새로운 선택지를 이용할 수 있습니다"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED_BLOCKER: "[CHARACTER.Custom('GetVisitHoldingDecisionAllOptionsExhaustedTooltip')]"
+ #Enter Holding Main Hub
  gdp_visit_holding_decision_event.1000.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] [ROOT.Char.Custom('LocalHoldingTypeCapitalized')] 방문"
  gdp_visit_holding_decision_event.1000.desc: "해가 떠오르자 [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]의 주민들이 하나둘 활동을 시작한다. 아침의 고요함은 하루를 시작하는 사람들의 활기찬 이야기 소리로 금세 자취를 감춘다. 눈썰미만 있다면 이 분주한 거리 곳곳에서 기회를 발견할 수 있다.\n\n오늘은 어디에서 행운을 찾아볼까?"
  gdp_visit_holding_decision_event.1000.entrepot_stewardship.toast: "중계지에서 얻은 교훈"
@@ -56,6 +57,7 @@
  gdp_visit_holding_decision_event.1000.d.exhausted: "이제 할 일은 없는 것 같군..."
  gdp_visit_holding_decision_event.1000.d.exhausted.tt: "집으로 돌아갑니다. [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V] 후 새로운 기회를 이용할 수 있습니다"
  gdp_visit_holding_decision_event.1000.not_in_patron_realm.tt: "현재 당신의 [domicile|E]는 [merchant_patrons|E]의 영지 밖에 있음"
+ #Visit Craftsmen Guild
  gdp_visit_holding_decision_event.1110.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] 조합 방문"
  gdp_visit_holding_decision_event.1110.desc: "망치가 금속을 두드리는 소리가 조합 골목 곳곳에 울려 퍼진다. 길 건너편에서는 젊은 도제가 스승의 연장을 도예 공방으로 옮기고 있다. 수세대에 걸쳐 조합 회관은 숙련공을 뛰어난 장인으로 길러 왔다.\n\n길드에서는 상인을 위한 다양한 서비스를 제공한다. 오늘은 무엇을 찾아가 볼까?"
  gdp_visit_holding_decision_event.1110.a: "손질이 필요한 유물이 하나 있어."
@@ -71,6 +73,7 @@
  gdp_visit_holding_decision_event.1110.c.cooldown.tt: "최근 조합장과 만났습니다 — [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1110_visited_guild_master_recently') )] 후 다시 시도하십시오"
  gdp_visit_holding_decision_event.1110.d: "다른 곳으로 가 볼까?"
  gdp_visit_holding_decision_event.1110.d.tt: "일단 조합에서 떠남"
+ #Visit Curator: Improve Artifacts
  gdp_visit_holding_decision_event.1111.t: "$gdp_visit_holding_decision_event.1110.t$: 유물 담당관"
  gdp_visit_holding_decision_event.1111.desc: "유물 담당관의 작업실에 들어서자 곳곳에서 모인 진귀한 물건들이 눈길을 사로잡는다. 안쪽 작업대에서는 어떤 [curator.GetWomanMan]이 단검 손잡이에 최고급 보석을 세공하느라 몸을 굽히고 있다. 진열된 장식품 하나를 살펴보는 사이, [curator.GetSheHe]는 집중을 풀고 고개를 든다.\n\n\"아, 손님이시군요! [ROOT.Char.GetTitledFirstNameNoTooltip]께서 오늘은 무슨 용무로 오셨습니까?\""
  gdp_visit_holding_decision_event.1111.a: "[artifact_target_1.GetNameNoTooltip](을)를 손질해야 할 것 같다."
@@ -81,6 +84,7 @@
  gdp_visit_holding_decision_event.1111.c.tt: "[artifact_target_3.GetName](이)가 개선될 것임"
  gdp_visit_holding_decision_event.1111.d: "나중에 다시 와야겠군..."
  gdp_visit_holding_decision_event.1111.d.tt: "조합으로 돌아간 뒤 [THIS.Char.GetCurrentLocation.GetName]에서 무엇을 더 할 수 있는지 살펴봄"
+ #Visit Blacksmith : Arms and Armor
  gdp_visit_holding_decision_event.1112.t: "$gdp_visit_holding_decision_event.1110.t$: 대장장이"
  gdp_visit_holding_decision_event.1112.desc: "대장간에 들어서자 거의 견디기 힘들 정도의 화덕 열기가 온몸을 덮친다. 대검을 두드리던 대장장이는 내 등장에 작업을 멈춘다. [blacksmith.GetSheHe]는 이마에 묻은 땀과 그을음을 훔쳐 내고는 내게 시선을 돌렸다.\n\n\"어디 보자... 훌륭한 무기와 방어구를 하나 장만하러 오셨습니까, [ROOT.Char.GetTitleAsNameNoTooltip]? [ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]에서 이보다 좋은 물건은 없을 겁니다.\""
  gdp_visit_holding_decision_event.1112.a: "[arms_armor_artifact_1.GetNameNoTooltip](이)라면 좋은 선택이 될 것 같군."
@@ -88,8 +92,12 @@
  gdp_visit_holding_decision_event.1112.c: "[arms_armor_artifact_3.GetNameNoTooltip] 같은 물건이 필요해."
  gdp_visit_holding_decision_event.1112.d: "다시 생각해 보니, 오늘은 아닌 것 같군."
  gdp_visit_holding_decision_event.1112.d.tt: "조합으로 돌아간 뒤 [THIS.Char.GetCurrentLocation.GetName]에서 무엇을 더 할 수 있는지 살펴봄"
+ #Visit Guild Master
  gdp_visit_holding_decision_event.1113.t: "$gdp_visit_holding_decision_event.1110.t$: 조합장의 안내"
  gdp_visit_holding_decision_event.1113.desc: "조합장 [guild_master.GetName](와)과의 만남은 [ROOT.Char.GetHouse.GetName] 회사에 큰 도움이 되었다. 먼지가 쌓인 사무실에서 서류와 책 더미에 둘러싸여 이야기를 나누다 보니 몇 시간이 순식간에 흘러갔다.\n\n[guild_master.GetNameNoTooltip](은)는 [guild_master.Custom('highest_skill_noun')]에 대해 남다른 통찰을 지니고 있다. [guild_master.GetHerHis|U] 이야기에 나와 내 [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName](은)는 완전히 매료되어 더 많은 것을 배우고 싶어졌다."
+ gdp_visit_holding_decision_event.1113.desc.revisit.01: "나는 내 [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName](와)과 함께 조합장 [guild_master.GetName]의 낯익은 거처를 다시 찾았다. 마침 [guild_master.GetSheHe]는 도제의 작품을 막 평가하고 난 참이었다.\n\n\"잠시만 기다리게!\" [guild_master.GetSheHe]는 이렇게 말하고는 모퉁이 너머로 사라졌다.\n\n나는 머릿속으로 물어볼 것들을 정리했고, [visiting_associate.GetNameNoTooltip](은)는 [visiting_associate.GetHerHis] [ROOT.Char.Custom('WritingInstrument')](을)를 꺼냈다. 그때 [guild_master.GetNameNoTooltip](이)가 더 많은 지식을 전해 줄 준비를 하고 방으로 돌아왔다."
+ gdp_visit_holding_decision_event.1113.desc.revisit.02: "\"발길을 끊을 수가 없었나 보군!\" 낯익은 사무실로 들어서자 조합장 [guild_master.GetNamePossessive] 미소가 한층 커졌다.\n\n\"언제나처럼 흠잡을 데 없는 지식의 샘이로군, 친애하는 [guild_master.GetFirstNameNoTooltip].\" 나는 이렇게 받아치며 가슴속에 맴도는 즐거운 기분을 만끽했다.\n\n[guild_master.GetSheHe|U]는 껄껄 웃었고, 등 뒤에서는 내 [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName](이)가 어서 본론으로 들어가고 싶어 몸을 들썩이는 게 느껴졌다."
+ gdp_visit_holding_decision_event.1113.desc.revisit.03: "우리가 [guild_master.GetHerHis] 서재로 돌아왔을 때, 조합장 [guild_master.GetName](은)는 [ROOT.Char.Custom('GetWritingMaterial')] 한 장에 무언가를 적고 있었다.\n\n[guild_master.GetSheHe|U]는 고개를 들더니 장난스럽게 한쪽 눈썹을 치켜올렸다. \"더 배우고 싶은 마음을 떨칠 수가 없는 모양이군?\"\n\n나는 고개를 끄덕이며 내 [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))] [visiting_associate.GetName]에게 곁눈질을 보냈고, [guild_master.GetSheHe]는 지난번에 하던 이야기를 이어 갈 채비를 했다."
  gdp_visit_holding_decision_event.1113.a.success: "당신과 [visiting_associate.GetName](이)가 새로운 지식을 쉽게 습득함"
  gdp_visit_holding_decision_event.1113.a_learning.failure: "고대 문헌을 해독하는 일은 쉽지 않음"
  gdp_visit_holding_decision_event.1113.a_stewardship.failure: "당신과 [visiting_associate.GetName](이)가 이해하기에는 계산식이 너무 어려움"
@@ -98,11 +106,17 @@
  gdp_visit_holding_decision_event.1113.a: "나와 [visiting_associate.GetNameNoTooltip](이)가 조금 더 머물러도 되겠나?"
  gdp_visit_holding_decision_event.1113.a.child: "가르침이 [visiting_associate.GetNamePossessive] 교육에 도움이 됨"
  gdp_visit_holding_decision_event.1113.b: "\"[visiting_associate.GetFirstNameNoTooltip]에게 강의를 부탁하고 싶은데.\""
- gdp_visit_holding_decision_event.1113.b.tt: "[guild_master.GetName](이)가 [visiting_associate.GetNameNoTooltip]에게 다음 주제를 더 가르치게 됨:"
+ gdp_visit_holding_decision_event.1113.b.tt_global: "[CHARACTER.GetName](이)가 [TARGET_CHARACTER.GetNameNoTooltip]에게 다음 주제를 더 가르치게 됨:"
+ gdp_visit_holding_decision_event.1113.b.tt_first: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
+ gdp_visit_holding_decision_event.1113.b.tt_third: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
  gdp_visit_holding_decision_event.1113.c: "\"흥미롭군, 당장 적어둬야겠어!\""
- gdp_visit_holding_decision_event.1113.c.tt: "[guild_master.GetNamePossessive] 지식은 [THIS.Char.GetHouse.GetName] 회사에 도움이 될 것임"
+ gdp_visit_holding_decision_event.1113.c.revisit: "\"자네의 가르침은 [ROOT.Char.GetHouse.GetNameNoTooltip] 회사에 정말 큰 도움이 되네.\""
+ gdp_visit_holding_decision_event.1113.c.tt_global: "[TARGET_CHARACTER.GetNamePossessive] 지식이 [CHARACTER.GetHouse.GetName] 회사에 활용될 것임:"
+ gdp_visit_holding_decision_event.1113.c.tt_first: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
+ gdp_visit_holding_decision_event.1113.c.tt_third: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
  gdp_visit_holding_decision_event.1113.d: "[guild_master.Custom('highest_skill_noun')] 이야기는 이제 됐다."
  gdp_visit_holding_decision_event.1113.d.tt: "조합으로 돌아간 뒤 [THIS.Char.GetCurrentLocation.GetName]에서 무엇을 더 할 수 있는지 살펴봄"
+ #Visit Market
  gdp_visit_holding_decision_event.1300.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] 장터 방문"
  gdp_visit_holding_decision_event.1300.asia: "위대한 비단길을 따라 자리한 다른 시장들처럼, 이곳에도 옥과 비단, 차 같은 사치품이 풍부하게 넘쳐난다.\n\n붐비는 거리 한가운데에서는 어떤 남자가 섬세한 도자기 화병을 수레에서 조심스레 내리고 있다. 그 옆에서는 화려한 옷차림의 이국 상인이 물건을 사려는 듯 노점을 둘러보고 있다."
  gdp_visit_holding_decision_event.1300.mena_india: "화려한 직물과 무늬를 새긴 도자기가 다소 어두운 골목을 환하게 물들인다. 향과 향신료 냄새가 공기를 가득 채워 사람들을 반긴다.\n\n골목 한구석에서는 행상이 지나가던 사람에게 최고급 황동 접시를 사라고 필사적으로 설득하고 있다. 거래를 성사하기에 더없이 좋은 순간이다."
@@ -147,6 +161,7 @@
  gdp_visit_holding_decision_event.1300.j.tt: "[stress_loss_i][stress|E] 일부 해소"
  gdp_visit_holding_decision_event.1300.j.associate.tt: "[visiting_associate.GetShortUIName](이)가 [stress|E]를 상실함"
  gdp_visit_holding_decision_event.1300.j.cooldown.tt: "최근 휴식을 취했습니다 — [GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1320_has_relaxed_recently') )] 후 다시 시도하십시오"
+ #Visit Foreign Traders
  gdp_visit_holding_decision_event.1310.t: "$gdp_visit_holding_decision_event.1300.t$: 기회 모색"
  gdp_visit_holding_decision_event.1310.desc: "최근 들어 이국의 짐승과 보물에 관한 이야기를 자주 듣게 되었다. 오늘은 시장을 샅샅이 뒤져 그 소문에 대해 더 잘 아는 사람을 찾아볼 생각이다.\n\n무역상 사이에서 낯선 억양을 쓰는 어떤 [foreigner.GetWomanMan]이 시큰둥한 표정의 현지 상인에게 먼 이국에서의 모험담을 자랑스럽게 늘어놓는 모습이 눈에 띈다. 물론 허풍쟁이일 수도 있지만, 어쩌면 [foreigner.GetHerHis] 이야기에 진실이 담겨 있을지도 모른다. 금화를 조금 쥐여 주면 더 많은 이야기를 들을 수 있을까..."
  spawn_merchant_contract_interaction_duplicate_tt: "해당 유형의 [task_contract|E]를 이미 수락했거나 이용 가능한 상태임"
@@ -159,6 +174,7 @@
  gdp_visit_holding_decision_event.1310.c: "차라리 [ROOT.Char.GetHouse.GetNameNoTooltip] 회사에 투자해야겠다."
  gdp_visit_holding_decision_event.1310.c.tt: "지도에 [company_purpose|E][trade_opportunity_i][trade_opportunity|E] 를 생성함"
  gdp_visit_holding_decision_event.1310.d: "오늘은 다른 곳을 둘러보는 편이 낫겠군..."
+ #Recruit Interesting People
  gdp_visit_holding_decision_event.1320.t_market: "$gdp_visit_holding_decision_event.1300.t$: 인재 물색"
  gdp_visit_holding_decision_event.1320.t_docks: "$gdp_visit_holding_decision_event.1400.t$: 인재 물색"
  gdp_visit_holding_decision_event.1320.desc: "군중을 둘러보던 중, 눈에 띄는 후보 셋을 발견했다!"
@@ -189,6 +205,7 @@
  gdp_visit_holding_decision_event.1320.e: "마음에 드는 사람이 없어..."
  gdp_visit_holding_decision_event.1320.e.tt: "[THIS.Char.GetCurrentLocation.GetNameNoTooltip]에 어떤 것들이 더 있는지 살펴보기 위해 부두로 돌아감"
  gdp_visit_holding_decision_event.1320.tt: "다른 눈여겨볼 만한 영입 대상이 있는지 다시 살펴봄"
+ #The Charlatan
  gdp_visit_holding_decision_event.1321.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1321.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1321.t: "사기꾼"
@@ -199,6 +216,7 @@
  gdp_visit_holding_decision_event.1321.b: "제법 능숙한 속임수군. 차라리 내 밑에서 일하는 게 어떻겠나?"
  gdp_visit_holding_decision_event.1321.b.tt: "[charlatan_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![charlatan_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1321.c: "묘기를 구경할 시간은 없어..."
+ #The Hired Muscle
  gdp_visit_holding_decision_event.1322.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1322.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1322.t: "거친 무뢰한"
@@ -209,6 +227,7 @@
  gdp_visit_holding_decision_event.1322.b: "그 대신 나를 위해 싸워라."
  gdp_visit_holding_decision_event.1322.b.tt: "[hired_muscle_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![hired_muscle_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1322.c: "이제 그만 가는 게 좋겠군..."
+ #The Numerate
  gdp_visit_holding_decision_event.1323.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1323.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1323.t: "수학에 밝은 학자"
@@ -219,6 +238,7 @@
  gdp_visit_holding_decision_event.1323.b: "차라리 #EMP 내#! 회사에서 이 일을 맡아보는 건 어떻겠나?"
  gdp_visit_holding_decision_event.1323.b.tt: "[numerate_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![numerate_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1323.c: "다시 생각해 봤는데..."
+ #The Traveler
  gdp_visit_holding_decision_event.1324.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1324.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1324.t: "노련한 여행자"
@@ -229,6 +249,7 @@
  gdp_visit_holding_decision_event.1324.b: "내겐 자네 같은 전문가가 필요해."
  gdp_visit_holding_decision_event.1324.b.tt: "[traveler_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![traveler_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1324.c: "신경 쓸 여유가 없군..."
+ #The Urchin
  gdp_visit_holding_decision_event.1325.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1325.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1325.t: "거리의 아이"
@@ -239,6 +260,7 @@
  gdp_visit_holding_decision_event.1325.b: "내 회사에는 손재주가 좋은 사람이 필요하다."
  gdp_visit_holding_decision_event.1325.b.tt: "[urchin_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![urchin_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1325.c: "이쯤이면 됐다!"
+ #The Herbalist
  gdp_visit_holding_decision_event.1326.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1326.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1326.t: "약초사"
@@ -249,6 +271,7 @@
  gdp_visit_holding_decision_event.1326.b: "내겐 자네 같은 솜씨를 지닌 사람이 필요하다."
  gdp_visit_holding_decision_event.1326.b.tt: "[herbalist_recruit.GetFirstNameNoTooltip] 고용에 필요한 @gold_icon![herbalist_recruit_cost|V0] [gold|E]를 $gdp_visit_holding_decision_event.1320.no_gold.tt$ "
  gdp_visit_holding_decision_event.1326.c: "이건 내 적성에 맞지 않는군."
+ # The Monk
  gdp_visit_holding_decision_event.1330.t: "승려"
  gdp_visit_holding_decision_event.1330.desc: "현지 찻집의 조용한 구석에서 승려 한 명이 촛불이 비추는 탁자에 톱풀 줄기를 펼쳐 놓고 점괘를 풀이하고 있다. 승려는 내 관심을 알아차리고 나를 바라본다.\n\n\"벗이여, 그대는 신탁을 따르는 제자인가? 열린 마음으로 진실하게 임한다면, 도는 그대에게 많은 것을 보여 줄 것이네.\""
  gdp_visit_holding_decision_event.1330.desc_returned_01: "찻집은 전보다 한산해졌다. [monk.GetFirstName](은)는 여전히 톱풀 줄기를 앞에 펼쳐 놓고 앉아 있고, 초는 더 많이 타들어 갔다.\n\n[monk.GetSheHe|U]는 고개조차 들지 않는다."
@@ -264,6 +287,7 @@
  gdp_visit_holding_decision_event.1330.c.failure: "[monk.GetFirstName](이)가 별다른 인상을 받지 못한 채 떠남"
  gdp_visit_holding_decision_event.1330.d: "나중에 해야겠군."
  gdp_visit_holding_decision_event.1333.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
+ # The Seasoned Caravaneer
  gdp_visit_holding_decision_event.1333.t: "노련한 상단원"
  gdp_visit_holding_decision_event.1333.desc: "단봉낙타들이 우리 안의 비좁은 피신처에서 서로 몸을 바짝 붙이고 있다. 낙타들 사이에서는 이따금 끙끙거리는 소리와 발굽을 구르는 소리가 들린다. 그런데... #EMP 코 고는 소리#!?\n\n자세히 살펴보니 상단원 한 명이 안장가방에 기대어 잠들어 있다. [caravaneer.GetSheHe|U]는 내가 다가가는 소리에 잠에서 깨어 황급히 일어서더니 얼굴에 묻은 침을 닦는다.\n\n상단원이 설명한다. \"장담하건대 마구간 주인도 제가 여기 있다는 걸 알고 있습니다. 동물들의 안전과 제 마음의 평안을 위해서라도 저는 녀석들 곁을 떠나지 않습니다.\""
  gdp_visit_holding_decision_event.1333.desc_returned_01: "단봉낙타들은 여전히 우리 안에 빽빽하게 모여 있다. 이번에는 [caravaneer.GetFirstName](이)가 깨어서 안장을 고정하는 배띠를 손으로 훑고 있다.\n\n[caravaneer.GetSheHe|U]는 어깨 너머로 힐끗 돌아본다. \"또 당신이군요.\""
@@ -279,6 +303,7 @@
  gdp_visit_holding_decision_event.1333.c.success: "[caravaneer.GetFirstNameNoTooltip]에게 깊은 인상을 남김"
  gdp_visit_holding_decision_event.1333.c.failure: "[caravaneer.GetFirstName](이)가 동물들을 데리고 떠남"
  gdp_visit_holding_decision_event.1333.d: "나중에 해야겠군."
+ # The Sea Captain
  gdp_visit_holding_decision_event.1334.t_docks: "$gdp_visit_holding_decision_event.1400.t$:"
  gdp_visit_holding_decision_event.1334.t: "선장"
  gdp_visit_holding_decision_event.1334.desc: "부두가 사람들로 북적인다. 남녀 여러 명이 세월의 흔적이 역력한 선원 한 명의 주위에 모여 [sea_captain.GetHerHis] 배에 승선할 자리를 구하려 하고 있다.\n\n지나가던 두 사람이 속삭이는 소리가 들린다. \"너무 늦었어! [sea_captain.GetTitledFirstName|U]의 배에는 우리가 탈 자리가 없을 거야.\" 두 사람은 다른 선원을 찾는 대신 그가 다시 돌아올 때까지 기다리기로 한다.\n\n대체 이 사람은 누구일까? 그리고 [sea_captain.GetHerHis] 의족 안에서 짤랑거리는 저 소리는 설마 #EMP 금화#! 소리인가?"
@@ -295,6 +320,7 @@
  gdp_visit_holding_decision_event.1334.c.success: "[sea_captain.GetFirstNameNoTooltip](이)가 설득됨"
  gdp_visit_holding_decision_event.1334.c.failure: "[sea_captain.GetFirstName](이)가 출항함"
  gdp_visit_holding_decision_event.1334.d: "나중에 해야겠군."
+ # The Carnival Jester
  gdp_visit_holding_decision_event.1335.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1335.t: "축제 어릿광대"
  gdp_visit_holding_decision_event.1335.desc: "거리 한쪽에서 공연을 펼치는 사람 주위로 관객들이 넋을 잃고 모여든다. 근처 상점의 손님들까지 공연을 보러 몰려들면서 시장의 거래가 완전히 멈춰 버린다.\n\n공연자가 [carnival_jester.GetHerHis] 팔을 펼치며 말한다. \"잘 보시오! 어두컴컴한 축제 공연장이 아니면 내 묘기를 펼칠 수 없다고 했던 분들! 나는 당신들과 달리 가면 뒤에 숨을 필요가 없소.\""
@@ -311,6 +337,7 @@
  gdp_visit_holding_decision_event.1335.c.success: "[carnival_jester.GetFirstNameNoTooltip](이)가 설득됨"
  gdp_visit_holding_decision_event.1335.c.failure: "[carnival_jester.GetFirstName](이)가 짐을 싸서 떠남"
  gdp_visit_holding_decision_event.1335.d: "나중에 해야겠군."
+ # The Cook
  gdp_visit_holding_decision_event.1336.t_market: "$gdp_visit_holding_decision_event.1300.t$:"
  gdp_visit_holding_decision_event.1336.t: "제빵사"
  gdp_visit_holding_decision_event.1336.desc_intro: "근처 시장 좌판에서 갓 구운 [ROOT.Char.Custom('FavoriteTreat')]의 달콤한 냄새가 풍겨 온다. 구운 음식이 담긴 바구니가 빈자리마다 쌓여 있다.\n\n가게 주인은 한쪽에 서서 두 손으로 머리를 감싸 쥐고 있다. [cook.GetSheHe]는 나를 발견하고 입을 연다."
@@ -344,6 +371,7 @@
  gdp_visit_holding_rare_recruit_court_position.fixer: "당신의 [GetCourtPositionType('fixer_court_position').GetName()](으)로서 [ROOT.Char.GetFirstNamePossessiveNoTooltip] [aptitude|E]은 [ROOT.Char.GetCourtPositionAptitude( GetCourtPositionType('fixer_court_position') )]임"
  gdp_visit_holding_rare_recruit_court_line.empty: ""
  market_recruitment_success.t: "고용 성공"
+ #Visit Docks
  gdp_visit_holding_decision_event.1400.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip] 부두 방문"
  gdp_visit_holding_decision_event.1400.intro: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitly]의 분주한 항구에서는 부두 노동자들이 온갖 크기의 화물을 부지런히 하역하고 있다."
  gdp_visit_holding_decision_event.1400.asia: "비단 상자와 찻잎 자루가 굳은살 박인 손길에 조심스레 옮겨진다. 머지않아 이 물건들은 거친 바다를 정크선에 실려 안전하게 운반되어, 알려진 세계 곳곳으로 진귀한 상품을 전하게 될 것이다."
@@ -359,6 +387,7 @@
  DECISION_ALREADY_VISITING_HOLDING: "[CHARACTER.Custom('IsAlreadyVisitingHolding')]"
  DECISION_ALREADY_VISITING_HOLDING_TIME: "해당 행동은 [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'gdp_visit_holding_is_visiting') )]부터 다시 사용할 수 있음"
  DECISION_ALREADY_VISITING_HOLDING_NO_TIME: "이미 봉토에 방문 중임"
+ # Relax
  gdp_visit_holding_decision_event.1340.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]에서의 휴식"
  gdp_visit_holding_decision_event.1340.desc: "상업의 세계는 피곤한 법이다. 제대로 쉬지 않고서는 거래를 검토하는 것도, 가식적인 미소를 짓는 것도 한계가 있다.\n\n"
  gdp_visit_holding_decision_event.1340.tea: "이 찻집에서는 잠시나마 회사 걱정을 잊을 수 있다.\n\n갓 우려낸 따끈한 차를 천천히 음미하며 현지 단골들과 시시한 이야기부터 새로운 소식과 소문까지 나누는 것만으로도 한결 마음이 편안해진다."
@@ -367,3 +396,5 @@
  gdp_visit_holding_decision_event.1340.food: "이 연회장에서는 잠시나마 회사 걱정을 잊을 수 있다.\n\n푸짐하게 차려진 음식 사이에서 [ROOT.Char.Custom('FavoriteTreat')](을)를 조금씩 집어 먹으며 현지 단골들과 시시한 이야기부터 새로운 소식과 소문까지 나누는 것만으로도 한결 마음이 편안해진다."
  gdp_visit_holding_decision_event.1340.bath: "이 목욕탕에서는 잠시나마 회사 걱정을 잊을 수 있다.\n\n물에 몸을 담그고 피로를 풀며 현지 단골들과 시시한 이야기부터 새로운 소식과 소문까지 나누는 것만으로도 한결 마음이 편안해진다."
  gdp_visit_holding_decision_event.1340.a: "이런 시간을 더 자주 가져야겠어."
+ guild_master_teachings_modifier: "조합장의 가르침"
+ guild_master_teachings_modifier_desc: "해당 인물은 최근 저명한 조합장에게 가르침을 받았으며, 더 배우기를 갈망하고 있습니다."

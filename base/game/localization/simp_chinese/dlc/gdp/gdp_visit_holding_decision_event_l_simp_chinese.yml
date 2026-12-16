@@ -26,6 +26,7 @@
  VISIT_HOLDING_DECISION_EXHAUSTED_WORSHIP: "\n$EFFECT_LIST_BULLET$[ROOT.Char.GetCurrentLocation.GetCounty.GetFaith.HouseOfWorship]——[GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_worship_area_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED: "你已探索完这个[ROOT.Char.Custom('LocalHoldingTypeConcept')]的所有机会。新的选项将在[GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]后可用"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED_BLOCKER: "[CHARACTER.Custom('GetVisitHoldingDecisionAllOptionsExhaustedTooltip')]"
+ #Enter Holding Main Hub
  gdp_visit_holding_decision_event.1000.t: "造访[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip][ROOT.Char.Custom('LocalHoldingTypeCapitalized')]"
  gdp_visit_holding_decision_event.1000.desc: "太阳冉冉升起，[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]的居民们也纷纷起身劳作。清晨的静谧很快被往来人群的谈笑与日常劳作声打破。只要细心观察，你就能发现热闹街巷的每一处都藏着机遇。\n\n今天，我应该去哪里寻觅新的财富？"
  gdp_visit_holding_decision_event.1000.entrepot_stewardship.toast: "货栈的一课"
@@ -56,6 +57,7 @@
  gdp_visit_holding_decision_event.1000.d.exhausted: "看来没什么可做的了……"
  gdp_visit_holding_decision_event.1000.d.exhausted.tt: "回家。新的机会将在[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]后可用"
  gdp_visit_holding_decision_event.1000.not_in_patron_realm.tt: "你的[domicile|E]当前不位于[merchant_patrons|E]的领地内"
+ #Visit Craftsmen Guild
  gdp_visit_holding_decision_event.1110.t: "造访[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]行会"
  gdp_visit_holding_decision_event.1110.desc: "街巷间不断传来金属敲击的声响，一名年轻学徒正抬着师傅的工具箱走入一间陶器作坊。长久以来，行会会馆将一代代青涩的学徒打磨为技艺精湛的匠人。\n\n行会能为商人提供各式各样的服务，今天我应当寻求哪一项帮助？"
  gdp_visit_holding_decision_event.1110.a: "我有一件宝物需要打磨一下。"
@@ -71,6 +73,7 @@
  gdp_visit_holding_decision_event.1110.c.cooldown.tt: "你最近拜访过行会首领——[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1110_visited_guild_master_recently') )]后再试"
  gdp_visit_holding_decision_event.1110.d: "还是换个地方看看吧？"
  gdp_visit_holding_decision_event.1110.d.tt: "暂时离开行会区域"
+ #Visit Curator: Improve Artifacts
  gdp_visit_holding_decision_event.1111.t: "$gdp_visit_holding_decision_event.1110.t$：修缮师"
  gdp_visit_holding_decision_event.1111.desc: "走进修缮师的工坊，映入眼帘的是来自四面八方的奇珍异宝。后方工作台边，一位[curator.GetWomanMan]正俯身于匕首前，在刀柄上雕刻最精美的宝石。当我端详一件展品时，[curator.GetSheHe]从专注中回过神来。\n\n“啊，来客人了！今天有什么可以帮到[ROOT.Char.GetTitledFirstNameNoTooltip]的？”"
  gdp_visit_holding_decision_event.1111.a: "也许[artifact_target_1.GetNameNoTooltip]需要擦亮一下。"
@@ -81,6 +84,7 @@
  gdp_visit_holding_decision_event.1111.c.tt: "[artifact_target_3.GetName]将获得提升"
  gdp_visit_holding_decision_event.1111.d: "我可能得晚点再来……"
  gdp_visit_holding_decision_event.1111.d.tt: "回到行会，看看在[THIS.Char.GetCurrentLocation.GetName]还有什么能做的"
+ #Visit Blacksmith : Arms and Armor
  gdp_visit_holding_decision_event.1112.t: "$gdp_visit_holding_decision_event.1110.t$：铁匠铺"
  gdp_visit_holding_decision_event.1112.desc: "走进铁匠铺，炉火的热浪扑面而来，几乎让人喘不过气。一位铁匠正挥动铁锤，锻造着一柄阔剑。见有人进来，[blacksmith.GetHerHis]停下了手中的活计，[blacksmith.GetSheHe]抬手抹了抹额头上混着汗水与煤灰的污渍，转过头望向我。\n\n“哟，来了位[ROOT.Char.GetTitleAsNameNoTooltip]。你今天是想添置些精良的武器和护甲吗？放眼整个[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]，你可找不到比这儿更好的东西了。”"
  gdp_visit_holding_decision_event.1112.a: "[arms_armor_artifact_1.GetNameNoTooltip]对我的藏品是一个很好的补充。"
@@ -88,8 +92,12 @@
  gdp_visit_holding_decision_event.1112.c: "我可以用得上像[arms_armor_artifact_3.GetNameNoTooltip]这样的装备。"
  gdp_visit_holding_decision_event.1112.d: "转念一想，今天算了。"
  gdp_visit_holding_decision_event.1112.d.tt: "回到行会，看看在[THIS.Char.GetCurrentLocation.GetName]还有什么能做的"
+ #Visit Guild Master
  gdp_visit_holding_decision_event.1113.t: "$gdp_visit_holding_decision_event.1110.t$：行会首领的指点"
  gdp_visit_holding_decision_event.1113.desc: "与行会首领[guild_master.GetName]的会面，令[ROOT.Char.GetHouse.GetName]商会获益良多。那间布满灰尘的书房里堆满了卷宗与文书，不知不觉间，几个小时就过去了。\n\n[guild_master.GetNameNoTooltip]在[guild_master.Custom('highest_skill_noun')]方面有着独到的见解。[guild_master.GetHerHis|U]的言谈让我的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))][visiting_associate.GetName]深深着迷，我们只想继续聆听更多充满智慧的经验分享。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.01: "我和我的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))][visiting_associate.GetName]回到行会大师[guild_master.GetName]熟悉的住处，正赶上[guild_master.GetSheHe]完成[guild_master.GetHerHis]对一名学徒作品的评估。\n\n“我马上就来！”[guild_master.GetSheHe]说道，随后消失在拐角处。\n\n我在心里准备好问题，[visiting_associate.GetNameNoTooltip]拿出[visiting_associate.GetHerHis]的[ROOT.Char.Custom('WritingInstrument')]，这时[guild_master.GetNameNoTooltip]重新走进房间，准备传授更多知识。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.02: "“看来你还是忍不住来了！”我们走进行会大师[guild_master.GetNamePossessive]那间熟悉的办公室时，[guild_master.GetHerHis]的笑容更灿烂了。\n\n“一如既往，纯粹的知识传播者，亲爱的[guild_master.GetFirstNameNoTooltip]，”我回敬道，任由那股欢快的感觉在胸中萦绕。\n\n[guild_master.GetSheHe|U]轻笑一声，而我感到身后的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))][visiting_associate.GetName]正挪动着脚步，迫不及待想要继续。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.03: "当我们回到行会大师[guild_master.GetName]的书房时，[guild_master.GetHerHis]正用一张[ROOT.Char.Custom('GetWritingMaterial')]做笔记。\n\n[guild_master.GetSheHe|U]抬起头，俏皮地挑了挑眉：“怎么，又被求知欲缠上了，是吧？”\n\n我点头赞同，同时朝我的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))][visiting_associate.GetName]瞥了一眼，而[guild_master.GetSheHe]也正准备从我们刚才停下的地方继续。"
  gdp_visit_holding_decision_event.1113.a.success: "你与[visiting_associate.GetName]轻松领会了所学知识"
  gdp_visit_holding_decision_event.1113.a_learning.failure: "解读这些古老的手稿并非易事"
  gdp_visit_holding_decision_event.1113.a_stewardship.failure: "你和[visiting_associate.GetName]并没有理解这些算式"
@@ -98,11 +106,17 @@
  gdp_visit_holding_decision_event.1113.a: "“我能和[visiting_associate.GetNameNoTooltip]多待一段时间吗？”"
  gdp_visit_holding_decision_event.1113.a.child: "这些教导将提升[visiting_associate.GetNamePossessive]的教育成果"
  gdp_visit_holding_decision_event.1113.b: "“请为[visiting_associate.GetFirstNameNoTooltip]就此事多作讲解。”"
- gdp_visit_holding_decision_event.1113.b.tt: "[guild_master.GetName]将给[visiting_associate.GetNameNoTooltip]多讲讲这方面知识："
+ gdp_visit_holding_decision_event.1113.b.tt_global: "[CHARACTER.GetName]将给[TARGET_CHARACTER.GetNameNoTooltip]多讲讲这方面知识："
+ gdp_visit_holding_decision_event.1113.b.tt_first: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
+ gdp_visit_holding_decision_event.1113.b.tt_third: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
  gdp_visit_holding_decision_event.1113.c: "“有意思，我得赶紧记下来！”"
- gdp_visit_holding_decision_event.1113.c.tt: "[guild_master.GetNamePossessive]的知识会帮到[THIS.Char.GetHouse.GetName]商会"
+ gdp_visit_holding_decision_event.1113.c.revisit: "“您的教导对[ROOT.Char.GetHouse.GetNameNoTooltip]商会确实大有裨益。”"
+ gdp_visit_holding_decision_event.1113.c.tt_global: "[TARGET_CHARACTER.GetNamePossessive]的知识将应用于[CHARACTER.GetHouse.GetName]商会："
+ gdp_visit_holding_decision_event.1113.c.tt_first: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
+ gdp_visit_holding_decision_event.1113.c.tt_third: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
  gdp_visit_holding_decision_event.1113.d: "今天的[guild_master.Custom('highest_skill_noun')]话题就聊到这儿吧。"
  gdp_visit_holding_decision_event.1113.d.tt: "回到行会，看看在[THIS.Char.GetCurrentLocation.GetName]还有什么能做的"
+ #Visit Market
  gdp_visit_holding_decision_event.1300.t: "造访[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]集市"
  gdp_visit_holding_decision_event.1300.asia: "与丝路上所有的集市一样，这里的摊位也琳琅满目，摆满了玉石、丝绸、茶叶等珍品奇货。\n\n拥挤的街道上，一名男子正小心翼翼地卸下一车精致的瓷瓶。一旁，身着艳丽服饰的异域商人逐个摊位仔细查看，迫不及待地想要采购称心的货物。"
  gdp_visit_holding_decision_event.1300.mena_india: "色彩缤纷的织物、纹饰精美的陶器，让原本昏暗的街巷一下子鲜亮起来。空气中飘荡着熏香与香料的芬芳，令人心旷神怡。\n\n角落里，一名小贩正卖力地向路人推销他那做工上乘的铜盘，对方却面露迟疑。现在，正是谈上一笔买卖的时机。"
@@ -147,6 +161,7 @@
  gdp_visit_holding_decision_event.1300.j.tt: "释放一些[stress_loss_i][stress|E]"
  gdp_visit_holding_decision_event.1300.j.associate.tt: "[visiting_associate.GetShortUIName]失去[stress|E]"
  gdp_visit_holding_decision_event.1300.j.cooldown.tt: "你最近已经放松过了——[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1320_has_relaxed_recently') )]后再尝试"
+ #Visit Foreign Traders
  gdp_visit_holding_decision_event.1310.t: "$gdp_visit_holding_decision_event.1300.t$：寻找商机"
  gdp_visit_holding_decision_event.1310.desc: "近来关于奇珍异兽的传闻不绝于耳。今天我决定去集市转转，看能否打探到更多消息。\n\n人群中，我注意到一个口音奇特的外乡人。[foreigner.GetSheHe|U]正对一位兴致索然的本地商贩滔滔不绝，大肆吹嘘自己在远方的游历经历。这个[foreigner.GetWomanMan]或许只是在夸夸其谈，但传闻也未必全是空穴来风。说不定花上几枚金币，就能让[foreigner.GetHerHis]吐露些细节……"
  spawn_merchant_contract_interaction_duplicate_tt: "你已经接受或拥有同类型的[task_contract|E]"
@@ -159,6 +174,7 @@
  gdp_visit_holding_decision_event.1310.c: "我需要对[ROOT.Char.GetHouse.GetNameNoTooltip]商会进行投资。"
  gdp_visit_holding_decision_event.1310.c.tt: "在地图上生成一份[company_purpose|E][trade_opportunity_i][trade_opportunity|E]"
  gdp_visit_holding_decision_event.1310.d: "今天我还是去别处看看吧……"
+ #Recruit Interesting People
  gdp_visit_holding_decision_event.1320.t_market: "$gdp_visit_holding_decision_event.1300.t$：招募人手"
  gdp_visit_holding_decision_event.1320.t_docks: "$gdp_visit_holding_decision_event.1400.t$：招募人手"
  gdp_visit_holding_decision_event.1320.desc: "放眼望去，我发现三位有潜力的候选人！"
@@ -189,6 +205,7 @@
  gdp_visit_holding_decision_event.1320.e: "没有能让我看上眼的……"
  gdp_visit_holding_decision_event.1320.e.tt: "回到码头，看看在[THIS.Char.GetCurrentLocation.GetNameNoTooltip]还有什么能做的。"
  gdp_visit_holding_decision_event.1320.tt: "回去看看有没有其他有趣的招募对象"
+ #The Charlatan
  gdp_visit_holding_decision_event.1321.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1321.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1321.t: "江湖骗子"
@@ -199,6 +216,7 @@
  gdp_visit_holding_decision_event.1321.b: "手法倒是精妙，你应该为我工作。"
  gdp_visit_holding_decision_event.1321.b.tt: "招募[charlatan_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![charlatan_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1321.c: "我没空陪你玩这些把戏……"
+ #The Hired Muscle
  gdp_visit_holding_decision_event.1322.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1322.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1322.t: "彪悍无赖"
@@ -209,6 +227,7 @@
  gdp_visit_holding_decision_event.1322.b: "不如为我而战。"
  gdp_visit_holding_decision_event.1322.b.tt: "招募[hired_muscle_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![hired_muscle_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1322.c: "我想我该走了……"
+ #The Numerate
  gdp_visit_holding_decision_event.1323.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1323.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1323.t: "精算之士"
@@ -219,6 +238,7 @@
  gdp_visit_holding_decision_event.1323.b: "要不要来为#EMP 我#!的商会打理账目？"
  gdp_visit_holding_decision_event.1323.b.tt: "招募[numerate_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![numerate_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1323.c: "让我再想想……"
+ #The Traveler
  gdp_visit_holding_decision_event.1324.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1324.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1324.t: "老练的旅行者"
@@ -229,6 +249,7 @@
  gdp_visit_holding_decision_event.1324.b: "我能用得上你的能力。"
  gdp_visit_holding_decision_event.1324.b.tt: "招募[traveler_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![traveler_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1324.c: "我懒得理……"
+ #The Urchin
  gdp_visit_holding_decision_event.1325.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1325.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1325.t: "流浪儿"
@@ -239,6 +260,7 @@
  gdp_visit_holding_decision_event.1325.b: "我的商会用得上这样的人。"
  gdp_visit_holding_decision_event.1325.b.tt: "招募[urchin_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![urchin_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1325.c: "够了！"
+ #The Herbalist
  gdp_visit_holding_decision_event.1326.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1326.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1326.t: "草药师"
@@ -249,6 +271,7 @@
  gdp_visit_holding_decision_event.1326.b: "我用得上你的能力。"
  gdp_visit_holding_decision_event.1326.b.tt: "招募[herbalist_recruit.GetFirstNameNoTooltip]需要花费@gold_icon![herbalist_recruit_cost|V0][gold|E]，$gdp_visit_holding_decision_event.1320.no_gold.tt$"
  gdp_visit_holding_decision_event.1326.c: "我想这不适合我。"
+ # The Monk
  gdp_visit_holding_decision_event.1330.t: "僧人"
  gdp_visit_holding_decision_event.1330.desc: "在当地茶室的一个安静角落，我看见一位僧人正借着烛光，在面前的桌案上用蓍草占卜。察觉到我的兴趣。[monk.GetHerHis]抬眼看向我。\n\n“朋友，你相信神谕吗？只要你心怀坦诚，道会向你展现诸多启示。”"
  gdp_visit_holding_decision_event.1330.desc_returned_01: "茶馆比先前更加冷清。[monk.GetFirstName]仍坐在那里，面前摊开着蓍草，烛火已燃得更低。\n\n[monk.GetSheHe|U]没有抬头。"
@@ -264,6 +287,7 @@
  gdp_visit_holding_decision_event.1330.c.failure: "[monk.GetFirstName]转身离去，不为所动"
  gdp_visit_holding_decision_event.1330.d: "或许下次吧。"
  gdp_visit_holding_decision_event.1333.t_market: "$gdp_visit_holding_decision_event.1300.t$："
+ # The Seasoned Caravaneer
  gdp_visit_holding_decision_event.1333.t: "经验丰富的商队首领"
  gdp_visit_holding_decision_event.1333.desc: "单峰驼挤在围栏里仅有的一点遮蔽处里。驼群里时不时传来咕哝声、蹄子跺地的声响，还有……#EMP 呼噜声#!？\n\n我凑近看，发现一个商队伙计靠着自己的鞍囊睡着了。[caravaneer.GetSheHe|U]被我的脚步声惊醒，迅速起身，擦擦[caravaneer.GetHerHis]脸上的口水。\n\n[caravaneer.GetHerHis]解释道：“我可以保证，马厩主人知道我在这里。我从不离开我的牲口，为了它们的安全，也好让我自己安心。”"
  gdp_visit_holding_decision_event.1333.desc_returned_01: "单峰骆驼仍紧紧挤在围栏里。这一回[caravaneer.GetFirstName]醒着，一只手正沿着马肚鞍带往下摸。\n\n[caravaneer.GetSheHe|U]回头瞥了一眼。“又是你。”"
@@ -279,6 +303,7 @@
  gdp_visit_holding_decision_event.1333.c.success: "你给[caravaneer.GetFirstNameNoTooltip]留下深刻印象"
  gdp_visit_holding_decision_event.1333.c.failure: "[caravaneer.GetFirstName]带着[caravaneer.GetHerHis]的牲畜离开了。"
  gdp_visit_holding_decision_event.1333.d: "或许下次吧。"
+ # The Sea Captain
  gdp_visit_holding_decision_event.1334.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1334.t: "海员"
  gdp_visit_holding_decision_event.1334.desc: "码头边挤满了人，男男女女围在一个饱经风霜的水手身旁，希望能搭上[sea_captain.GetHerHis]的船出海。\n\n我撞见两个路人在窃窃私语：“我们来晚了！[sea_captain.GetTitledFirstName|U]的船上没有空位给我们了。”他们没去找别的水手，而是选择等[sea_captain.GetHerHis]下次返航。\n\n这[sea_captain.GetWomanMan]到底是谁？也许[sea_captain.GetHerHis]的木腿里面，正有#EMP 金币#!叮当作响？"
@@ -295,6 +320,7 @@
  gdp_visit_holding_decision_event.1334.c.success: "[sea_captain.GetFirstNameNoTooltip]被说服"
  gdp_visit_holding_decision_event.1334.c.failure: "[sea_captain.GetFirstName]开船离开"
  gdp_visit_holding_decision_event.1334.d: "或许下次吧。"
+ # The Carnival Jester
  gdp_visit_holding_decision_event.1335.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1335.t: "嘉年华小丑"
  gdp_visit_holding_decision_event.1335.desc: "一群看得入神的观众围在街角表演的[carnival_jester.GetWomanMan]身边，连附近摊位的买家都被吸引过来，市场的买卖陷入停顿。\n\n表演者张开[carnival_jester.GetHerHis]的手臂喊道：“看看这里，之前有人说我的把戏只在光线昏暗的嘉年华里才能演成。我和你们不一样，根本用不着躲在任何面具后面。”"
@@ -311,6 +337,7 @@
  gdp_visit_holding_decision_event.1335.c.success: "[carnival_jester.GetFirstNameNoTooltip]被说服"
  gdp_visit_holding_decision_event.1335.c.failure: "[carnival_jester.GetFirstName]收拾行装离开了"
  gdp_visit_holding_decision_event.1335.d: "或许下次吧。"
+ # The Cook
  gdp_visit_holding_decision_event.1336.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1336.t: "面包师"
  gdp_visit_holding_decision_event.1336.desc_intro: "新鲜出炉的[ROOT.Char.Custom('FavoriteTreat')]甜香从附近的市场摊位飘来。一篮篮烘焙好的食物堆满了所有能放东西的地方。\n\n开店的[cook.GetWomanMan]站在一旁，双手按着脑袋。看见我之后，[cook.GetSheHe]开口说道，"
@@ -344,6 +371,7 @@
  gdp_visit_holding_rare_recruit_court_position.fixer: "[ROOT.Char.GetFirstNamePossessiveNoTooltip]担任[GetCourtPositionType('fixer_court_position').GetName()]的[aptitude|E]为[ROOT.Char.GetCourtPositionAptitude( GetCourtPositionType('fixer_court_position') )]"
  gdp_visit_holding_rare_recruit_court_line.empty: ""
  market_recruitment_success.t: "成功招募"
+ #Visit Docks
  gdp_visit_holding_decision_event.1400.t: "造访[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]码头"
  gdp_visit_holding_decision_event.1400.intro: "繁忙的[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitly]港口上，码头工人正忙着装卸各式各样的货物。"
  gdp_visit_holding_decision_event.1400.asia: "一箱箱丝绸、一袋袋茶叶，被一双双粗糙的大手小心装卸。这些珍货随后会搭乘远洋的楼船，闯过汹涌海浪，运往世界各地。"
@@ -359,6 +387,7 @@
  DECISION_ALREADY_VISITING_HOLDING: "[CHARACTER.Custom('IsAlreadyVisitingHolding')]"
  DECISION_ALREADY_VISITING_HOLDING_TIME: "该行动将于[GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'gdp_visit_holding_is_visiting') )]后再次可用"
  DECISION_ALREADY_VISITING_HOLDING_NO_TIME: "你已经在造访地产了"
+ # Relax
  gdp_visit_holding_decision_event.1340.t: "在[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]的闲暇时光"
  gdp_visit_holding_decision_event.1340.desc: "商界的日子有时很是熬人，人能过目的交易数量有限，能挤出的假笑也有上限，没有一次像样的休息根本撑不下去。\n\n"
  gdp_visit_holding_decision_event.1340.tea: "在这间茶馆里，我可以暂时把商队的烦心事抛在脑后。\n\n捧着一杯热气腾腾的新茶，和当地的常客随便聊几句闲话、说说见闻和八卦，实在是件让人松快的事。"
@@ -367,3 +396,5 @@
  gdp_visit_holding_decision_event.1340.food: "在这间宴会厅里，我可以暂时把商队的烦心事抛在脑后。\n\n随便吃点餐食，小口啃着[ROOT.Char.Custom('FavoriteTreat')]，和当地的常客随便聊几句闲话、说说见闻和八卦，实在是件让人松快的事。"
  gdp_visit_holding_decision_event.1340.bath: "在这间澡堂里，我可以暂时把商队的烦心事抛在脑后。\n\n泡在让人恢复精力的温水里，和当地的常客随便聊几句闲话、说说见闻和八卦，实在是件让人松快的事。"
  gdp_visit_holding_decision_event.1340.a: "我应该常来。"
+ guild_master_teachings_modifier: "行会大师的教导"
+ guild_master_teachings_modifier_desc: "该角色近期接受了一位知名行会大师的指导，并渴望获得更多指导。"

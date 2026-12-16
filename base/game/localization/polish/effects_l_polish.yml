@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "Używając zadania „$TASK$”, postać wyznacza osobę, którą jest [TARGET_CHARACTER.GetUINameNotMe], na [Concept('trader', 'handlarza')|E] następującego szlaku handlowego: [TRADE_ROUTE.GetName]"
  ASSIGN_TRADER_EFFECT_FIRST: "Używając zadania „$TASK$”, zostajesz [Concept('trader', 'handlarzem')|E] następującego szlaku handlowego: [TRADE_ROUTE.GetName]"
  ASSIGN_TRADER_EFFECT_THIRD: "Używając zadania „$TASK$”, [TARGET_CHARACTER.GetUINameNotMe] zostaje [Concept('trader', 'handlarzem')|E] następującego szlaku handlowego: [TRADE_ROUTE.GetName]"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUINameNotMe] otrzyma [tolls|El] (stawka: [TOLL_LEVEL.GetName|l], #weak [TOLL_LEVEL.GetRouteOwnerTollRate|N%0]#!) na rynku o nazwie [TRADE_MARKET.GetName] do #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUINameNotMe] otrzyma [tolls|El] (poziom: [TOLL_LEVEL.GetName|l], stawka: #weak [TOLL_LEVEL.GetRouteOwnerTollRate|N%0]#!) na rynku o nazwie [TRADE_MARKET.GetName] na #V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "Otrzymasz [tolls|El] (stawka: [TOLL_LEVEL.GetName|l], #weak [TOLL_LEVEL.GetRouteOwnerTollRate|N%0]#!) na rynku o nazwie [TRADE_MARKET.GetName]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "Odbiera zwolnienie z [Concept('toll', 'opłaty')|E] na rynku o nazwie [TRADE_MARKET.GetName] osobie znanej jako [TARGET_CHARACTER.GetUINameNotMe]"
@@ -1789,8 +1789,8 @@
  LOST_THE_BUILDING_NAME: "Ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] utraciły następującą [Concept('building', 'budowlę')|E]: [BUILDING_TYPE.GetName|l]"
  PROVINCE_LOSES_THE_BUILDING_NAME: "Ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] tracą następującą [Concept('building', 'budowlę')|E]: [BUILDING_TYPE.GetName|l]"
  PROVINCE_LOST_THE_BUILDING_NAME: "Ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] utraciły następującą [Concept('building', 'budowlę')|E]: [BUILDING_TYPE.GetName|l]"
- SET_HOLDING_TYPE_EFFECT_GLOBAL: "Zmienia ziemie o nazwie [PROVINCE.GetBaronyNameExplicitlyGetName] w następującą [holding|El]: $NEW_HOLDING_TYPE_NAME$"
- SET_HOLDING_TYPE_EFFECT_GLOBAL_PAST: "Zmieniono ziemie o nazwie [PROVINCE.GetBaronyNameExplicitlyGetName] w następującą [holding|El]: $NEW_HOLDING_TYPE_NAME$"
+ SET_HOLDING_TYPE_EFFECT_GLOBAL: "Zmienia ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] w następującą [holding|El]: $NEW_HOLDING_TYPE_NAME$"
+ SET_HOLDING_TYPE_EFFECT_GLOBAL_PAST: "Zmieniono ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] w następującą [holding|El]: $NEW_HOLDING_TYPE_NAME$"
  SET_HOLDING_TYPE_EFFECT_THIRD: "$SET_HOLDING_TYPE_EFFECT_GLOBAL$"
  SET_HOLDING_TYPE_EFFECT_THIRD_PAST: "$SET_HOLDING_TYPE_EFFECT_GLOBAL_PAST$"
  change_province_size_global: "Ziemie o nazwie [PROVINCE.GetBaronyNameExplicitly] zwiększają [settlement_size|El] o $VALUE|+0$"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "Nie będzie już mieć [Concept('fallback_heir', 'dziedzica zastępczego')|E] ani [Concept('fallback_heir_title', 'tytułu dziedzica zastępczego')|E]"
  clear_fallback_succession_first: "Nie będziesz już mieć [Concept('fallback_heir', 'dziedzica zastępczego')|E] ani [Concept('fallback_heir_title', 'tytułu dziedzica zastępczego')|E]"
  clear_fallback_succession_third: "[CHARACTER.GetShortUINameNotMe] nie będzie już mieć [Concept('fallback_heir', 'dziedzica zastępczego')|E] ani [Concept('fallback_heir_title', 'tytułu dziedzica zastępczego')|E]"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "Wstępuje do [Concept('clergy', 'duchowieństwa')|E]"
  join_organization_global_past: "Wstąpiono do [Concept('clergy', 'duchowieństwa')|E]"
  join_organization_first: "Wstępujesz do [Concept('clergy', 'duchowieństwa')|E]"

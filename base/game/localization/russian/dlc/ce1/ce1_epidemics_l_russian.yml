@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "Сопротивляемость поветрию"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "Сопротивляемость поветрию снижает [Concept('infection_rate', 'уровень заболеваемости')|E] [Concept('barony', 'баронства')|E] или [Concept('county', 'графства')|E], уменьшая последствия [Concept('epidemic', 'поветрия')|E].\n\nСопротивляемость можно повысить с помощью [Concept('buildings', 'зданий')|E], таких как $building_type_hospices_01$ или $building_type_burial_site_01$ #weak (в [Concept('duchy_district', 'герцогском районе')|E])#!, [Concept('court_position_tasks', 'поручений')|E], которые будет выполнять $court_physician_court_position$, [Concept('decisions', 'решений')|E] или событий."
+ game_concept_epidemic_resistance_desc: "Сопротивляемость поветрию снижает [Concept('infection_rate', 'уровень заболеваемости')|E] [Concept('holding', 'владения')|E], уменьшая последствия [Concept('epidemic', 'поветрия')|E].\n\nС ростом [Concept('settlement_size', 'размера поселения')|E] снижается сопротивляемость поветрию.\n\nСопротивляемость поветрию можно увеличить с помощью:\n$BULLET_WITH_TAB$[Concept('districts', 'Районов')|E], таких как [GetDistrictType('endowment_district').GetName]\n$BULLET_WITH_TAB$[Concept('court_position_tasks', 'Поручений')|E] придворному врачу"
  game_concept_epidemic_res: "Сопротивление поветрию"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "Шанс заражения"

@@ -1,6 +1,6 @@
 ﻿l_polish:
- # Secular Faith & Rite — ambient (yearly pool) events
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Secular Faith and Rite yearly events
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "W twoich myślach zakorzeniła się praktyka wykraczająca poza twoją własną [Concept('faith', 'wiarę')|E] i zdobywasz [Concept('agnostic_knowledge', 'wiedzę')|E] na temat [Concept('core_tenet', 'dogmatu')|E] „[pam_sf_seeded_tenet.GetBaseName]”."
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
  pam_sf_friend_godparent: "[CHARACTER.GetShortUINameNotMe] to rodzic chrzestny osoby znanej jako [TARGET_CHARACTER.GetShortUINameNotMe], a duchowa więź przerodziła się w przyjaźń."
@@ -20,7 +20,7 @@
  pam_sf_rival_bought_office_corresponding: "[TARGET_CHARACTER.GetShortUINameNotMe] sprzedaje stanowisko kościelne, które zajmuje [CHARACTER.GetShortUINameNotMeNoTooltip], nieznajomemu, który jest w stanie za nie zapłacić."
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUINameNotMe] zmusza osobę znaną jako [CHARACTER.GetShortUINameNotMe] do wstąpienia do zakonu i złożenia ślubów."
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUINameNotMe] zmusza osobę znaną jako [TARGET_CHARACTER.GetShortUINameNotMe] do wstąpienia do zakonu i złożenia ślubów."
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "wielebny ojciec"
  pam_my_liege_reverend_mother: "wielebna matka"
  pam_my_liege_captain: "kapitan"
@@ -261,13 +261,13 @@
  pam_sf_carnal_art_2: "wzbierająca rzeka"
  pam_sf_carnal_art_3: "splątane pnącza"
  pam_sf_carnal_art_4: "ciasne objęcia"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "rozłupywanie bambusa"
  pam_sf_carnal_art_6: "sztuczka klaczy"
  pam_sf_carnal_art_7: "rozkwitający lotos"
  pam_sf_carnal_art_8: "żona Indry"
  pam_sf_carnal_art_9: "wznosząca się kobra"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "węzeł kochanków"
  pam_sf_carnal_art_11: "róża i cierń"
  pam_sf_carnal_art_12: "sekret trubadura"

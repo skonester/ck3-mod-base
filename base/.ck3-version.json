@@ -1,25 +1,25 @@
 {
-  "version": "1.21.1.1",
+  "version": "1.21.2",
   "version_name": "Florin",
-  "updated": "2026-12-04T13:18:49.000Z",
+  "updated": "2026-12-15T08:57:04.000Z",
   "release_notes": {
-    "title": "1.21.1",
-    "date": "2026-12-03",
-    "file": "release-notes/1_21_1_0_2026-12-03.md",
-    "url": "https://store.steampowered.com/news/app/1158310/view/699909037811040609"
+    "title": "1.21.2",
+    "date": "2026-12-15",
+    "file": "release-notes/1_21_2_0_2026-12-15.md",
+    "url": "https://store.steampowered.com/news/app/1158310/view/562549970963531729"
   },
   "depots": {
     "1158311": {
-      "manifest": "2924143681499863218",
-      "updated": "2026-12-01T15:55:27.000Z"
+      "manifest": "2417226864277368570",
+      "updated": "2026-12-15T08:55:35.000Z"
     },
     "1158312": {
-      "manifest": "1372992950360415463",
-      "updated": "2026-12-04T13:17:07.000Z"
+      "manifest": "8602170409258890601",
+      "updated": "2026-12-15T08:57:04.000Z"
     },
     "1158315": {
-      "manifest": "5707524480284807269",
-      "updated": "2026-12-04T13:18:49.000Z"
+      "manifest": "2041725278614258096",
+      "updated": "2026-12-14T10:41:34.000Z"
     },
     "1296730": {
       "manifest": "4673314442703562503",

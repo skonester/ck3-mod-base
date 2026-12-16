@@ -67,6 +67,7 @@
  trade_category_all_buy_price_mult: "[buy_price|E] de [trade_goods|El] [trade_goods_i]"
  trade_category_all_xp_gain_mult: "Ganancia de [trade_expertise|El] de [trade_goods|El] [trade_goods_i]"
  artifact_trade_category_all_xp_gain_mult_1_modifier: "Ganancia de [trade_expertise|El] en [trade_goods|El]"
+ artifact_trade_competitiveness_add_1_modifier: "[trade_competitiveness|E]"
  trade_category_cereals_xp_gain_mult: "Ganancia de [trade_expertise|El] de [GetTradeGoodCategory('trade_category_cereals').GetName|l] @trade_category_cereals!"
  trade_category_meat_xp_gain_mult: "Ganancia de [trade_expertise|El] de [GetTradeGoodCategory('trade_category_meat').GetName|l] @trade_category_meat!"
  trade_category_comforts_xp_gain_mult: "Ganancia de [trade_expertise|El] de [GetTradeGoodCategory('trade_category_comforts').GetName|l] @trade_category_comforts!"

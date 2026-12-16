@@ -356,6 +356,38 @@ msg_army_affects_trade = {
 	message_filter_type = army_affects_trade
 }
 
+msg_merchant_company_siege_looted = {
+	icon = "siege"
+	title = event_message_title
+	desc = event_message_effect
+	style = bad
+	message_filter_type = merchant_company_looted
+}
+
+msg_merchant_company_raid_looted = {
+	icon = "raid"
+	title = event_message_title
+	desc = event_message_effect
+	style = bad
+	message_filter_type = merchant_company_looted
+}
+
+msg_merchant_company_siege_loot = {
+	icon = "siege"
+	title = event_message_title
+	desc = event_message_effect
+	style = good
+	message_filter_type = merchant_company_loot
+}
+
+msg_merchant_company_raid_loot = {
+	icon = "raid"
+	title = event_message_title
+	desc = event_message_effect
+	style = good
+	message_filter_type = merchant_company_loot
+}
+
 msg_patrician_joined = {
 	icon = "republic"
 	title = event_message_title

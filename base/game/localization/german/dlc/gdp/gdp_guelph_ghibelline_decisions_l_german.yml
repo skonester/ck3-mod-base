@@ -108,7 +108,7 @@
  every_guelph_favored_by_pope_tt: "Erhält [EmptyScope.ScriptValue('gg_pope_opinion_value')|P0] [opinion|E] bei [GetTitleByKey('k_papal_state').GetHolder.GetShortUIName] #weak ($favored_by_pope_opinion$)#!"
  FAVORED_BY_POPE: "Ihr habt den [modifier|E] „[GetModifier('favored_by_pope_modifier').GetNameWithTooltip]“: $VALUE|=+0$"
  gg_guelph_victory_pope_church_authority_tt: "[GetTitleByKey('k_papal_state').GetHolder.GetShortUIName] erhält eine Stufe [church_authority|E]"
- ghibelline_victory_hre_effects_global: "[GetTitleByKey('e_hre').GetName|U]:\n$EFFECT_LIST_BULLET$Wird [de_jure|E][Concept('de_jure', 'De-jure')|E]-Lehnsherr von: [GetTitleByKey('k_italy').GetName]\n$EFFECT_LIST_BULLET$Wird [Concept('de_jure', 'De-jure')E]-liege von: [GetTitleByKey('k_romagna').GetName]"
+ ghibelline_victory_hre_effects_global: "[GetTitleByKey('e_hre').GetName|U]:\n$EFFECT_LIST_BULLET$Wird [de_jure|E][Concept('de_jure', 'De-jure')|E]-Lehnsherr von: [GetTitleByKey('k_italy').GetName]\n$EFFECT_LIST_BULLET$Wird [Concept('de_jure', 'De-jure')|E]-liege von: [GetTitleByKey('k_romagna').GetName]"
  ghibelline_victory_hre_effects_global_past: "[GetTitleByKey('e_hre').GetName|U]:\n$EFFECT_LIST_BULLET$Wurde [Concept('de_jure', 'De-jure')|E]-Lehnsherr von: [GetTitleByKey('k_italy').GetName]\n$EFFECT_LIST_BULLET$Wurde [Concept('de_jure', 'De-jure')|E]-Lehnsherr von: [GetTitleByKey('k_romagna').GetName]"
  ghibelline_victory_hre_effects_first: "$ghibelline_victory_hre_effects_global$"
  ghibelline_victory_hre_effects_first_past: "$ghibelline_victory_hre_effects_global_past$"

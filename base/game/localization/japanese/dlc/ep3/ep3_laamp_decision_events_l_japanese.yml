@@ -7,7 +7,7 @@
  ep3_laamp_decision_event.1000.desc_intro_returned_from_second: "私は[ROOT.Char.Custom('GetMainsquareCommons')]の反対側から、色とりどりの液体が入った小さなガラス瓶を何十本も持った旅の商人の横を通り過ぎながら、素早く道を引き返していく。"
  ep3_laamp_decision_event.1000.desc_intro_returned_from_tavern: "私は[ROOT.Char.Custom('GetTavernDwelling')]を出て、光に目を細め、外の新鮮な空気を吸い込む。近くで[visiting_location.GetTitle.GetHolder.Custom('GetLocalStreetFoodPlural')]を売っている[visiting_location.GetCounty.GetCulture.GetNameNoTooltip]の匂いを嗅ぐと、よだれが出てくる。"
  ep3_laamp_decision_event.1000.desc_intro_returned_from_church: "[visiting_location.GetCounty.GetFaith.HouseOfWorship]から戻る途中、[visiting_location.GetCounty.GetFaith.AltPriestTermPlural]の一団が静かに歌を口ずさみながら、ゆっくりと列をなして広場を歩いているのを見かける。"
- ep3_laamp_decision_event.1000.desc_intro_returned_from_castle: "城門から戻ると、むさ苦しい[visiting_location.GetCounty.GetCulture.GetCollectiveNounounNoTooltip]の兵士たちが周囲を見回り、あまりに怪しげな者や変わった者を監視しているのに気付く。"
+ ep3_laamp_decision_event.1000.desc_intro_returned_from_castle: "城門から戻ると、むさ苦しい[visiting_location.GetCounty.GetCulture.GetCollectiveNounNoTooltip]の兵士たちが周囲を見回り、あまりに怪しげな者や変わった者を監視しているのに気付く。"
  ep3_laamp_decision_event.1000.desc_intro_returned_from_craftsmen: "職人たちを訪ねた後、大広場では少数の大道芸人たちが簡単な芸をして、そこそこの観客を集めている。"
  ep3_laamp_decision_event.1000.desc_intro_returned_generic_01: "[visiting_location.GetTitle.GetNameNoTierNoTooltip]の[ROOT.Char.Custom('GetMainsquareCommons')]を列になって歩いているのは、[neighboring_county.GetTitle.GetNameNoTierNoTooltip]に向かう好奇心旺盛な異国の商人たちだ。"
  ep3_laamp_decision_event.1000.desc_intro_returned_generic_02: "[ROOT.Char.Custom('GetMainsquareCommons')]に戻ると、飼いならされた[ROOT.Char.Custom('RegionalFerociousAnimal')]がたまたまそこにいた通りすがりの人に熱烈な挨拶をするためにゆっくりと近づいてきて、大騒ぎになる。"
@@ -19,7 +19,7 @@
  ep3_laamp_decision_event.1000.desc_intro_tribal_holding_02: "[visiting_location.GetTitle.GetNameNoTier]の中心部へ向かう途中、好戦的な部族の集落をいくつか通過する。\n\n槍、短剣、弓だけでなく、[ROOT.Char.Custom('GetTribalTradegoods')]、土着の信仰など、そのすべてが[visiting_location.GetHolding.GetType.GetName|l]を構成している。たいていは友好的に頷いて挨拶してもらえるが、怪しむ視線を向けられることもある。"
  ep3_laamp_decision_event.1000.desc_intro_church_holding: "さまざまな聖歌が[visiting_location.GetTitle.GetNameNoTier]の[ROOT.Char.Custom('LocalHoldingType')|l]中に心地よく響く。美しい都市であり、宗教と結びつきのある場所であることに疑いの余地はない。\n\n正門をくぐると、[visiting_location.GetCounty.GetFaith.GetAdjectiveNoTooltip]の装飾品が壁や柱、足場にたくさん置かれている。"
  ep3_laamp_decision_event.1000.desc_intro_castle_holding: "[visiting_location.GetHolding.GetType.GetName|l]はきわめて荘厳な場所であり、[visiting_location.GetTitle.GetNameNoTier]も例外ではない。[visiting_location.GetCounty.GetCulture.GetCollectiveNounNoTooltip|U]の部隊と旗が街のいたるところで見られる。\n\n正門をくぐると、城壁の隙間から外を覗き見る数人の衛兵を発見する。"
- ep3_laamp_decision_event.1000.desc_intro_city_holding: "[visiting_location.GetCounty.GetCulture.GetCollectiveNounounNoTooltip]にとって重要な貿易の合流点であり、[visiting_location.GetTitle.GetNameNoTier]の市場で生み出された富は街の隅々まで染み込んでいる。\n\n街の門をくぐると、地元の商人の叫び声があちこちから聞こえてきて、商人の看板をあちこちで見かける。"
+ ep3_laamp_decision_event.1000.desc_intro_city_holding: "[visiting_location.GetCounty.GetCulture.GetCollectiveNounNoTooltip]にとって重要な貿易の合流点であり、[visiting_location.GetTitle.GetNameNoTier]の市場で生み出された富は街の隅々まで染み込んでいる。\n\n街の門をくぐると、地元の商人の叫び声があちこちから聞こえてきて、商人の看板をあちこちで見かける。"
  #Northern Europe
  ep3_laamp_decision_event.1000.desc_outro_regional_scandinavia_summer_returned_01: "\n\nこの時期にはほとんど太陽が沈まないため、まだ日が出ており、その光と同じくらい明るいのは[ROOT.Char.Custom('SettlementCity')|l]の人々の青白い肌だけだ。"
  ep3_laamp_decision_event.1000.desc_outro_regional_scandinavia_summer_returned_02: "\n\n[ROOT.Char.Custom('SettlementCity')|l]の[ROOT.Char.Custom('GetSquareCommons')]に不安定な温かい雨が降り注ぎ、人や家畜の体を濡らしている。"
@@ -41,7 +41,7 @@
  #Middle East
  ep3_laamp_decision_event.1000.desc_outro_regional_middle_east_returned_01: "\n\n外はまだ暑く、人々は少し場所を移動して、空いている影の中に入る。[ROOT.Char.Custom('SettlementCity')|l]の周縁では不吉なハゲワシが円を描いて飛んでいる。"
  ep3_laamp_decision_event.1000.desc_outro_regional_middle_east_returned_02: "\n\nサソリが素早く通り過ぎると、風が砂の渦を巻き起こし、砂漠の太陽に照らされて幽玄な輝きを放つ。"
- ep3_laamp_decision_event.1000.desc_outro_regional_middle_east_returned_03: "\n\n右手には古いモスクの廃墟があり、その建築資材は地元の[visiting_location.GetCounty.GetCulture.GetCollectiveNounounNoTooltip|U]によって再利用されている。"
+ ep3_laamp_decision_event.1000.desc_outro_regional_middle_east_returned_03: "\n\n右手には古いモスクの廃墟があり、その建築資材は地元の[visiting_location.GetCounty.GetCulture.GetCollectiveNounNoTooltip|U]によって再利用されている。"
  #India
  ep3_laamp_decision_event.1000.desc_outro_regional_india_returned_01: "\n\n頭上では、なぜか混乱しているらしいマカクの群れが木から木へと激しく移動している。"
  ep3_laamp_decision_event.1000.desc_outro_regional_india_returned_02: "\n\n近くの建物の屋上では、絶え間なく鳴き続ける美しいインコの大群が人々を楽しませ、我々がいかに自然の近くにいるのかを思い出させてくれる。"
@@ -280,7 +280,7 @@
  ep3_laamp_decision_event.1025.desc_tribal_reused_crier: "[laamp_town_crier.GetFirstName]という名の長老は、私が戻ってくると感謝の笑顔を見せる。\n\n少し気さくに話した後、[laamp_town_crier.GetSheHe]は現在の状況と対処が必要な仕事について教えてくれる。"
  ep3_laamp_decision_event.1025.desc: "街の触れ役は近づいてきた私を見て元気になると、地元の貴族が張り出した近場での契約について絶え間なく喋る。\n\nまだ[laamp_town_crier.GetSheHe|U]のそばには白色と茶色がかった灰色の濃淡色の老ネコがおり、青い目を半分だけ開けてこちらを見ているが、私は話題に上がっている仕事の一覧に熱心に耳を傾ける。"
  ep3_laamp_decision_event.1025.desc_tribal: "私が近づいていくと、長老の[laamp_town_crier.GetFirstName]は友好的な目をこちらに向ける。\n\n雄牛の荷車を慎重に手入れしながら、[laamp_town_crier.GetSheHe]はすぐ近くで対処が必要な地元の問題と仕事について教えてくれる。"
- ep3_laamp_decision_event.1025.desc_legendary_returned_01: "街の触れ役のところに戻ると、[laamp_town_ccrier.GetSheHe]が集めたわずかな聴衆は、遠方の貴族が苦境に陥っており助けを求めているという話に合わせて、うーん、ほーう、と声を上げている。\n\n私は前に話題に上がった通常の仕事のことを思い出し、片眉を上げる。"
+ ep3_laamp_decision_event.1025.desc_legendary_returned_01: "街の触れ役のところに戻ると、[laamp_town_crier.GetSheHe]が集めたわずかな聴衆は、遠方の貴族が苦境に陥っており助けを求めているという話に合わせて、うーん、ほーう、と声を上げている。\n\n私は前に話題に上がった通常の仕事のことを思い出し、片眉を上げる。"
  ep3_laamp_decision_event.1025.desc_legendary_returned_02: "街の触れ役のところに戻ると、[laamp_town_crier.GetSheHe]がまた別のふらりとやって来た傍観者たちを相手に、遠方の貴族についてますます誇張した話を吹き込んでいる。\n\n私は以前に話題に上がった仕事のことを考えながら、静かに鼻歌を歌う。"
  ep3_laamp_decision_event.1025.desc_tribal_legendary_returned_01: "長老のところに戻ると、先ほどの部族民がほかの部族民と大声でうわさ話をしており、遠方の貴族の苦境についてもありのまま詳しく話している。\n\n長老の[laamp_town_crier.GetFirstName]は傍らからその光景を眺めながら、[laamp_town_crier.GetHerHim]に非難するような視線を送っている。私は対処が必要な地域の仕事について質問しようと長老に近づく。"
  ep3_laamp_decision_event.1025.desc_tribal_legendary_returned_02: "長老のところに戻ると、[laamp_town_crier.GetSheHe]はどうやらほかの部族民を叱っていたようで、その[laamp_town_crier.GetWomanMan]は今、近くの荷車に座ってすねている。\n\n長老はほかの[laamp_town_crier.GetWomanMan]と会話を始めると顔が明るくなり、私が近寄ると、[laamp_town_crier.GetFirstName]は親切にも今できる仕事についてもう一度教えてくれる。"

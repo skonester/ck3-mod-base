@@ -91,7 +91,7 @@
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_route ?= {
@@ -114,7 +114,7 @@
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}
@@ -236,7 +236,7 @@ silk_road_caravan = { # PAIRED: silk_road_network
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_value
-					trade_opportunities_competitive_pressure_success_effect = yes
+					trade_opportunities_additional_rewards_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 				}
 				var:task_contract_route ?= {
@@ -259,7 +259,7 @@ silk_road_caravan = { # PAIRED: silk_road_network
 						multiply = merchant_contract_prestige_reward_mult_value
 					}
 					add_short_term_gold = merchant_contract_gold_reward_critical_value
-					trade_opportunities_competitive_pressure_critical_success_effect = yes
+					trade_opportunities_additional_rewards_critical_success_effect = yes
 					merchant_binding_contracts_trade_opportunity_success_effect = yes
 					merchant_port_factors_trade_opportunity_success_effect = yes
 				}

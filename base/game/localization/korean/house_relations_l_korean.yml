@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUIName|U](이)가 [target_char.GetShortUINamePossessive] 특허장 교란을 시도했습니다"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUIName|U](이)가 [target_char.GetShortUINamePossessive] [trade_routes|E]를 방해했음"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUIName|U](이)가 [target_char.GetShortUINamePossessive] [trade_routes|E]를 방해하려 시도했음"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUIName|U](이)가 [target_char.GetShortUINamePossessive] [trade_monopoly|E]을 해체했음"

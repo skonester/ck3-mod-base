@@ -46,7 +46,7 @@
  reactive_advice_construction_queue_reserve_desc: "如果你想保留一些[gold|E]或其他资源，可以将其储备在此处。\n\n储备资源不会用于启动队列中的建筑，从而确保你始终保留一笔备用资源。"
  reactive_advice_construction_queue_summary: "$REACTIVE_ADVICE_CONSTRUCTION_QUEUE$"
  reactive_advice_construction_queue_summary_desc: "关于建筑队列的说明就是这些了，祝你建造愉快！"
- # Profit Route Planner (auto-opens with the Route Planner, no important_action)
+ # Profit Route Planner advice, opens together with the Route Planner
  REACTIVE_ADVICE_TRADE_ROUTE_PLANNER: "贸易路线"
  reactive_advice_trade_route_planner: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"
  reactive_advice_trade_route_planner_intro: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"

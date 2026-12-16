@@ -145,7 +145,7 @@ c_cordoba = {
 	}
 
 	711.1.1 = {
-		holder = levantine0041 # Mughit
+		holder = levantine0003 # Mughit
 		liege = k_arabia
 		government = clan_government
 	}

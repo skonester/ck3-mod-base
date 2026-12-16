@@ -1,5 +1,4 @@
 ﻿l_english:
- # TODO_PAM  
  christian_fulfillment_level_0: "Doomed"
  christian_fulfillment_level_1: "Forsaken"
  christian_fulfillment_level_2: "Troubled"
@@ -143,7 +142,7 @@
  pam_denied_new_pope_modifier: "Denied the New Pope"
  pam_denied_new_pope_modifier_desc: "This character has refused to recognize the newly elected Pope."
 
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "Sanctified Standing"
  pam_dulia_relic_piety_per_dread_modifier: "Aura of the Martyr"
  pam_dulia_relic_piety_per_knight_modifier: "Blessing of the Host"
@@ -158,29 +157,29 @@
  pam_ecumenical_council_primacy_upheld_modifier: "Primacy Upheld"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "This character was asked in open council whose office the churches of the faith answer to, and settled the question from the chair."
 
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "A New Intercessor"
  pam_dulia_new_saint_modifier_desc: "This character is inspired by the recent proclamation of a new saint."
 
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "Pilgrim of Every Seat"
  pam_pilgrim_of_every_holy_site_modifier_desc: "This character has stood vigil in every holy site of their faith."
 
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "A Bond Kept"
  tenet_harmonious_society_five_bonds_modifier_desc: "Ruler and subject, parent and child, husband and wife, elder and younger, friend and friend. This character keeps one of these five relationships in good order."
 
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "Chain of Ordination"
  tenet_apostolic_succession_episcopate_modifier_desc: "This character's faith ordains each bishop through an unbroken line of earlier bishops: a historic source of honored legitimacy."
  modifier_definition_value_per_theocratic_vassal: "\t#weak Increase per [theocratic_vassal|E] (max [EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')])#!"
 
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "Choirs of the Faithful"
  tenet_divine_liturgy_choirs_modifier_desc: "This character's churches sing the same words at the same hours, unchanged for generations."
  modifier_definition_value_per_held_temple: "\t#weak Increase per held [temple_holding|E] (max [EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')])#!"
 
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "Worthily Officiated"
  tenet_divine_liturgy_officiant_modifier_desc: "This character takes the Divine Liturgy of their faith extremely seriously."
  tenet_divine_liturgy_schola_cantorum_modifier: "Schola Cantorum"
@@ -191,13 +190,13 @@
  tenet_polyamory_new_beloved_modifier_desc: "A new beloved has this character walking on air."
  modifier_definition_value_per_chaplain_learning: "\t#weak Increase per point of [court_chaplain|E] [learning|E] (max [EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')])#!"
 
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "Debt of Punishment"
  tenet_purgatory_sin_penalty_modifier_desc: "A sin confessed is a sin forgiven, but the debt of punishment it incurred is not thereby cancelled. What is not paid down in this life is exacted in the next, and the faithful can see well enough which of the two this character has chosen."
  tenet_original_sin_sinners_insight_modifier: "Sinner's Insight"
  tenet_original_sin_sinners_insight_modifier_desc: "Whoever carries the weight of sin knows exactly where it hides in others."
 
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "Blooded"
  pam_holy_weapon_1_artifact_modifier_desc: "This [holy_relic|E] has been carried to victory against the enemies of its [faith|E]. The devout have begun to take notice of it."
  pam_holy_weapon_2_artifact_modifier: "Proven in War"

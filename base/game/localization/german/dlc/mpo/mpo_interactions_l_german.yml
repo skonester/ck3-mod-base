@@ -14,7 +14,7 @@
  no_raiding_hostility_tt: "Darf nicht #EMP feindselig#! aufgrund jüngster [Concept('raiding', 'Überfälle')|E] sein"
  already_accepted_confederation_root_tt: "Hat bereits „#high $offer_confederation_interaction$#!“ von #high Euch#! angenommen"
  already_accepted_confederation_other_tt: "Hat „#high $offer_confederation_interaction$#!“ von einem anderen [ruler|E] innerhalb der letzten #high 5 Jahre#! angenommen"
- SAME_CULTURE_REASON: "Gemeinsame [ROOT.Char.GetCulture.GetCollectiveAdjective|l]e [culture|E]: $VALUE|+0=$"
+ SAME_CULTURE_REASON: "Gemeinsame [ROOT.Char.GetCulture.GetCollectiveNoun|l]e [culture|E]: $VALUE|+0=$"
  RELATED_CULTURES_REASON: "[culture|E] von [recipient.GetShortUINameNoTooltip] ist verwandt mit Eurer: $VALUE|+0=$"
  DIFFERENT_CULTURE_REASON: "[culture|E] von [recipient.GetShortUINameNoTooltip] ist nicht verwandt mit Eurer: $VALUE|+0=$"
  offer_vassalization_interaction_aibehavior_house_tt: "[recipient.Custom('DE_PRO_PER_S_3P_N')|U] gehört zu Eurem [house|E]: $VALUE|=+0$"

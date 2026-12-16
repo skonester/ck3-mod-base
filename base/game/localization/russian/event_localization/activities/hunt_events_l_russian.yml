@@ -522,7 +522,7 @@
  hunt.2530.desc: "«Поговаривают, [sighting_county.GetNameNoTier] — отличное место для охоты. Дескать, [sighting_province.Custom('GetTerrainTypePlural')|l] там прямо кишат дичью, [sighting_county.Custom('GetAnimalType')|l] водится в изобилии!»"
  hunt.2540.t: "Отсюда — туда"
  hunt.2540.desc: "«[ROOT.Char.Custom('FormOfAddressForLiege')|U], твои лесники сообщают, что [sighting_county.Custom('GetAnimalPlural')|l], которые в изобилии водятся в графстве [old_sighting_county.GetBaseNameNoTier], похоже, ушли в графство [sighting_county.GetName]!»"
- hunt.2540.legendary: "«[ROOT.Char.Custom('FormOfAddressForLiege')|U], ваши лесники сообщают, что [sighting_county.Custom('GetLegendaryColor_RU_END')][sighting_county.Custom('GetAnimalType_RU_END_A')] [sighting_county.Custom('GetAnimalType')|l] из графства [old_sighting_county.GetBaseNameNoTier] перебирается в соседнее графство — [sighting_county.GetBaseNameNoTier]!"
+ hunt.2540.legendary: "«[ROOT.Char.Custom('FormOfAddressForLiege')|U], ваши лесники сообщают, что [sighting_county.Custom('GetLegendaryColor_RU_TRUNC')][sighting_county.Custom('GetAnimalType_RU_Nom_END')] [sighting_county.Custom('GetAnimalType')|l] из графства [old_sighting_county.GetBaseNameNoTier] перебирается в соседнее графство — [sighting_county.GetBaseNameNoTier]!"
  hunt.2540.closing: "\n\n«Вам следовало бы устроить охоту, пока не поздно»."
  hunt.2540.white: "Говорят, что в утреннем тумане он сияет, словно божественный свет...»"
  hunt.2540.black: "Говорят, что это вестник вечера, черная дыра посреди природы...»"

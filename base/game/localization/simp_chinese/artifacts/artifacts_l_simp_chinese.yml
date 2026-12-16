@@ -1135,6 +1135,8 @@
  easteregg_artifact_map_lohmander_description: "这本皮革装订的小书讲述了一位斯堪的纳维亚文士的故事以及他从西方前往印度的旅程。书中详细介绍了路途中的危险、具体路线和装备需求，以及去哪里取水、哪里需要特定类型的鞋子等等。它还提供了大量关于当地食物和舞蹈的信息。\n\n里面还夹着几份折叠好的地图，画出了次大陆以及许多其他地方，并注明了遥远的地点，以及它们过去的名字。"
  easteregg_artifact_jason_sword: "圣玛尔定之剑"
  easteregg_artifact_jason_sword_description: "沿着刃部的血槽，有人胡乱刻上了一段话：“我是这个。”"
+ easteregg_artifact_max_book: "死昆虫及其奇闻异事"
+ easteregg_artifact_max_book_description: "一部极其详尽地记述各种虫子以及它们死后会怎样的典籍。行文很快失控，沦为充斥阴谋论的小册子，质疑死亡这一概念本身。"
  child_toy_template_tt: "必须是[child|E]才能作为[inventory_artifact|E]装备"
  #Blessed Junk
  fp2_blessed_junk: "[ROOT.Char.Custom('TrinketLookAdjective')|U]$blessed_artifact_modifier$"

@@ -259,7 +259,7 @@
  nomad_events.0260.c.tt.success: "[priest.GetShortUINameNoTooltip|U] ist beeindruckt"
  nomad_events.0260.c.tt.failure: "Ihr macht Euch zum Narren"
  nomad_events.0260.d: "„Geht mir aus den Augen.“"
- mpo_nomad_events.1080.t: "[escaped_criminal.Custom('DE_ART_DEF_S_N')|U] Holzkragenträger[escaped_criminal.Custom('DE_END_NOU_S_GS_N')]"
+ mpo_nomad_events.1080.t: "[escaped_warrior.Custom('DE_ART_DEF_S_N')|U] Holzkragenträger[escaped_warrior.Custom('DE_END_NOU_S_GS_N')]"
  mpo_nomad_events.1080.desc_high_intro: "[neighbor_ruler.GetTitledFirstName|U], [Select_CString(neighbor_ruler.IsFemale, 'deren', 'dessen')] Jurte im nahen „[neighbor_county.GetBaseNameNoTier]“ steht, reitet ungebeten auf mein Weideland – und wie Wölfe die Beute umzingeln meine Reiter [neighbor_ruler.Custom('DE_PRO_POS_S_3P')]en bewaffneten Trupp.\n\n„[Select_CString(ROOT.Char.IsFemale, 'Große', 'Großer')] [ROOT.Char.GetTitleAsNameNoTooltip]!“,"
  mpo_nomad_events.1080.desc_low_intro: "[neighbor_ruler.GetTitledFirstName|U], [Select_CString(neighbor_ruler.IsFemale, 'die', 'der')] im nahen „[neighbor_county.GetBaseNameNoTier]“ herrscht, reitet auf mein Weideland. Mit Alarmrufen sind meine [ROOT.Char.Custom('KnightCulturePluralNoTooltipLowercase')|U] rasch herbei und wir stellen uns [neighbor_ruler.Custom('DE_PRO_POS_S_3P')]em bewaffneten Trupp.\n\n„Ihr – [ROOT.Char.GetTitleAsNameNoTooltip]!“,"
  mpo_nomad_events.1080.desc_1: "grüßt mich [neighbor_ruler.GetFirstNameNoTooltip]. „Wir jagen [Select_CString(escaped_criminal.IsFemale, 'eine', 'einen')]"

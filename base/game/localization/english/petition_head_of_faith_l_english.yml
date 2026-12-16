@@ -29,7 +29,7 @@
  petition_head_of_faith_decision_option_excommunication: "Request Excommunication"
  petition_head_of_faith_decision_option_repentance_desc: "Ask for the lifting of your [excommunication|E]."
  petition_head_of_faith_decision_option_excommunication_desc: "Ask for the [excommunication|E] of another [ruler|E] of your [faith|E]."
- # Auto-referenced by decision_option_list_controller as "<option value>_tooltip"; do not remove.
+ # Looked up as "<option value>_tooltip" by decision_option_list_controller, so do not remove
  petition_head_of_faith_repentance_tooltip: "$petition_head_of_faith_decision_option_repentance_desc$"
  petition_head_of_faith_excommunication_tooltip: "$petition_head_of_faith_decision_option_excommunication_desc$"
  petition_head_of_faith_costs_refunded: "Petition Costs Refunded"

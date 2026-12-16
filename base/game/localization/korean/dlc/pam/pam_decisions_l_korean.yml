@@ -8,22 +8,22 @@
  SELECT_TENET: "원리 선택"
  REPLACE_TENET: "원리 교체"
  SELECT_HOLY_SITE: "성지 선택"
- start_test_select_rite: "#D 교파 선택 테스트#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_rite: "#D 교파 선택 테스트#!"
  start_test_select_rite_tooltip: "#D 교파 선택 테스트#!"
  start_test_select_rite_desc: "#D 교파 선택 테스트 설명#!"
  start_test_select_rite_confirm: "#D 교파 선택 테스트 확인#!"
  start_test_select_rite_no_item_selected: "#D 선택한 교파 없음#!"
- start_test_select_tenet: "#D 원리 선택 테스트#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_tenet: "#D 원리 선택 테스트#!"
  start_test_select_tenet_tooltip: "#D 원리 선택 테스트#!"
  start_test_select_tenet_desc: "#D 원리 선택 테스트 설명#!"
  start_test_select_tenet_confirm: "#D 원리 선택 테스트 확인#!"
  start_test_select_tenet_no_item_selected: "#D 선택한 원리 없음#!"
- start_test_select_character: "#D 인물 선택 테스트#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_character: "#D 인물 선택 테스트#!"
  start_test_select_character_tooltip: "#D 인물 선택 테스트#!"
  start_test_select_character_desc: "#D 인물 선택 테스트 설명#!"
  start_test_select_character_confirm: "#D 인물 선택 테스트 확인#!"
  start_test_select_character_no_item_selected: "#D 선택한 인물 없음#!"
- start_test_select_kingdom: "#D 왕국 선택 테스트#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_kingdom: "#D 왕국 선택 테스트#!"
  start_test_select_kingdom_tooltip: "#D 왕국 선택 테스트#!"
  start_test_select_kingdom_desc: "#D 왕국 선택 테스트 설명#!"
  start_test_select_kingdom_confirm: "#D 왕국 선택 테스트 확인#!"
@@ -209,7 +209,6 @@
  pam_decision_events.0005.no_last_rites_warning: "@warning_icon! #X 임종 예식을 치르지 않는 경우:\n$BULLET_WITH_TAB$[legitimacy_i][EmptyScope.ScriptValue('massive_legitimacy_gain')] 잃음\n$BULLET_WITH_TAB$$every_zealot_vassal$:\n$TAB$$BULLET_WITH_TAB$#V 당신#!을 향한 [opinion|E]을 #N 30#! 잃음#!"
  pam_decision_events.0005.secret_reveal: "@alert_icon! #alert_trial 당신이 [secret|E]을 밝혀야 할 수 있음"
  pam_decision_events.0005.details: "[titles|E]를 [lease|E]할 기회가 생기게 됨. 임차 가능한 작위가 없는 경우 [monastic_holy_orders|E], [holy_orders|E] 또는 [the_christian_church|E]에 [gold|E]를 기부할 수 있음 - 당신의 [player_heir|E]에 이로운 [modifiers|E]가 제공될 것임"
- #TODO_PAM_LK add conditional loc if you're has_trait = incapable
  pam_decision_events.0005.t: "임종 예식: 마지막 시간"
  pam_decision_events.0005.desc.healthtrait: "죄악이 나를 [death_trait.GetName(soon_dead)|l] 사람으로 만들었으며, 내 임박한 죽음의 원인도 죄악일 가능성이 높다."
  pam_decision_events.0005.desc.bad: "나는 [ROOT.Char.GetFaith.HighGodName]께 영광을 드리려 노력했으며, 내 오만함 때문에 모든 것을 보시는 그분의 눈앞에서 내 죄악을 숨기려 했다.\n\n"
@@ -223,8 +222,6 @@
  pam_psalm_51_english: "내가 주께만 범죄하여 주의 목전에 악을 행하였사오니 주께서 말씀하실 때에 의로우시다 하고 판단하실 때에 순전하시다 하리이다."
  SACRAMENTARY_GLOSS: "성사집 또는 #EMP 전례서#!는 기독교 주교 또는 사제가 전례 시 사용하던 서책입니다. 성사에 쓰이는 기도와 함께, 시대와 지역에 따라 낭독 또는 노래로 불리는 기도문을 포함하기도 합니다."
  pam_decision_events.0006.t: "임종 예식: 내 죄가 항상 내 앞에 있나이다"
- #TODO_PAM_LK polish, conditional loc for if purgatory is approved
- #TODO_PAM_LK polish, conditional loc for non-believers or cynics
  pam_decision_events.0006.intro: "\"사람은 실수를 저지르기 마련입니다. 하지만 고해 없이는 사죄도 없지요.\" [confessor.GetTitledFirstName](이)가 말했다."
  #pam_decision_events.0006.intro.purgatory: "Though I shrink from light shone now on my wrongdoings, this short discomfort is better than an eternity trapped in cleansing fire."
  pam_decision_events.0006.desc.bad: "\n\n내 죄악은 크고 빈번했다. 내 영혼의 무게는 무겁고, 사탄은 명백히 자신의 것인 내 영혼을 불타는 손아귀로 움켜쥐고 있다.\n\n"
@@ -240,8 +237,6 @@
  pam_decision_events.0006.b: "무덤까지 품고 가야 하는 죄도 있는 법이다."
  pam_decision_events.0006.b.flavor: "당신이 일부 죄악을 고백하지만, 다른 이가 연루될 수 있는 비밀은 숨김."
  pam_decision_events.0007.t: "임종 예식: 살과 피와 기름"
- #TODO_PAM_LK conditional loc for non-believers or cynics
- #TODO_PAM_LK conditional loc if transubstantiation is approved
  pam_decision_events.0007.intro: "이렇게 내 죄의 계산이 끝났다. 한 푼 빚지는 것과 만 달란트를 빚지는 것은 서로 전혀 다른 문제다.\n\n내 고해 사제가 축성된 빵과 포도주를 가져왔다."
  pam_decision_events.0007.desc.bad: "주님의 살과 피를 보는 지금도 악마들이 내 영혼을 달라고 애원하는 소리가 들린다. 계속 살아가며 세속의 즐거움을 마음껏 즐기라는 것이다.\n\n"
  pam_decision_events.0007.desc.good: "짐을 덜어낸 나는 죽음의 품으로 뛰어들었다. 주님의 살과 피를 먹고 마시며 그분의 곁에 자리하게 되기를 바란다.\n\n"
@@ -324,7 +319,7 @@
  enact_a_bull_decision_option_tenet_stance_permitted_desc: "새로운 [core_tenet|E]를 허용하는 [papal_bull|E] 공표하기"
  enact_a_bull_decision_option_tenet_stance_forbidden: "원리 금지"
  enact_a_bull_decision_option_tenet_stance_forbidden_desc: "[core_tenet|E]를 금지하는 [papal_bull|E] 공표하기"
- # List-iterator header for the character_tenet list (e.g. the Permit/Forbid a Tenet option requirements in the Enact a Bull decision)
+ # Header for character_tenet list requirements, such as in the Enact a Bull decision
  any_character_tenet: "당신이 [tenet_knowledge|E]을 보유한 임의의 [core_tenet|E]"
  enact_a_bull_decision_crusade_trigger_tt: "[church_authority|E]이 [GetLaw('church_authority_1').GetName] 이상이거나 [the_christian_church|E]가 [GetSituationType('the_christian_church').GetPhaseType('crusade_phase').GetName] [the_christian_church_chapter_short|E]여야 함"
  bull_option_crusade_tooltip: "$enact_a_bull_decision_option_crusade_desc$"
@@ -575,8 +570,7 @@
  pam_promulgate_word_of_pious_deeds_decision_desc: "나의 궁정 서기관들은 그리스도를 본받은 나의 업적을 찬양하는 헌사를 작성했다. 스스로의 덕을 칭송하는 것은 마땅치 않지만, 내 곁의 사람들은 나의 경건함을 모든 [ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]에게 알리고자 한다.\n\n그리되면 내가 성 베드로의 교좌에... 어쩌면 그 너머의 자리에 가장 합당한 사람이라는 평판이 퍼질지도 모른다."
  pam_promulgate_word_of_pious_deeds_decision_desc_tooltip: "[Select_CString(ROOT.Char.GetReligiousSuperior.IsValid, ROOT.Char.GetReligiousSuperior.GetPrimaryTitle.GetName, ROOT.Char.GetPrimaryTitle.GetName)]의 #V 선거 점수 증가#!: #P +30#! 또는 [canonization|E] 가능성 증가"
  pam_promulgate_word_of_pious_deeds_decision_tooltip_effect: "다음 중 선택: \n\t$EFFECT_LIST_BULLET$[piety|E]를 지불하여 [praise_worthy_priest_superior_title.GetName] #V 선거 점수 증가#!\n\t$EFFECT_LIST_BULLET$향후 [canonization|E]될 확률 개선"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
- pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!" #TODO_PAM_MA
+ pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!"
  pam_promulgate_word_of_pious_deeds_decision_confirm: "저들의 찬사를 허락한다!"
  cardinal_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "당신이 [cardinal|E]임"
  domicile_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "당신의 [domicile|E]가 [GetDomicileBuilding('chancery_01').GetName] 이상의 [domicile_building|E]을 보유해야 함"
@@ -603,7 +597,6 @@
  pam_decision_events.0015.desc.good: "\n\n참으로 나는 주님의 도구이며, 그 아름다움을 세상에 드러내는 존재다."
  pam_decision_events.0015.desc.neutral: "\n\n찬사에도 불구하고, 내 영혼이 주님 앞에서 올바른지는 죽음을 맞이한 뒤에야 알게 될 것이다."
  pam_decision_events.0015.desc.outro: "\n\n\"...[praise_worthy_priest.GetHerHis] 참으로 의로운 행실은 언젠가 교회를 이끌 자의 모습을 보여준다!\""
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
  pam_decision_events.0015.a: "\"하느님께 불가능한 일이란 없다!\""
  pam_decision_events.0015.a.tt: "$pam_decision_events.0015.b.tt$ 및 $pam_decision_events.0015.c.tt$"
  pam_decision_events.0015.b: "\"내 이름으로 전해지는 기적이 적지 않다.\""
@@ -644,17 +637,17 @@
  pam_persecute_tenet_select_tt: "[core_tenet|E] 선택 필요"
  pam_persecute_tenet_decision_no_item_selected: "선택한 [core_tenet|E] 없음"
  pam_tenet_can_be_persecuted_tt: "#V 당신의#! [personal_tenet|E]임"
- # HoF Tenet Stance — shared selection requirement
+ # Shared selection requirement for the Head of Faith tenet stances
  pam_tenet_stance_select_tt: "[core_tenet|E] 선택 필요"
  pam_tenet_stance_can_be_permitted_tt: "이미 당신의 [faith|E]에서 [permitted_tenet_status|E] 또는 [core_tenet_status|E]임"
  pam_tenet_stance_can_be_prohibited_tt: "이미 당신의 [faith|E]에서 [prohibited_tenet_status|E] 또는 [core_tenet_status|E]임"
- # HoF Tenet Stance — Permit a Tenet decision
+ # Head of Faith tenet stance: Permit a Tenet decision
  pam_permit_tenet_decision: "원리 허용"
  pam_permit_tenet_decision_desc: "오랫동안 우리 신앙의 주변부에서 은밀히 전해져 온 가르침도 이제는 공인받아 빛을 볼 자격이 있다. [core_tenet|E] 하나에 [ROOT.Char.GetFaith.HighGodNamePossessive|U] 축복을 빌어 [permitted_tenet_status|E]으로 승격하라."
  pam_permit_tenet_decision_tooltip: "[ROOT.Char.GetFaith.GetName]에서 [core_tenet|E] 1개를 [permitted_tenet_status|E]으로 인정하고 이를 모든 신앙의 통치자에게 선포함."
  pam_permit_tenet_decision_confirm: "[ROOT.Char.GetFaith.HighGodNamePossessive|U] 축복을 부여한다"
  pam_permit_tenet_decision_no_item_selected: "선택한 [core_tenet|E] 없음"
- # HoF Tenet Stance — Forbid a Tenet decision
+ # Head of Faith tenet stance: Forbid a Tenet decision
  pam_prohibit_tenet_decision: "원리 금지"
  pam_prohibit_tenet_decision_desc: "참된 길에서 벗어난 가르침은 그 본모습대로 규정되어야 한다. [core_tenet|E] 하나를 [prohibited_tenet_status|E]로 지정하여 신자들이 멀리하도록 하라."
  pam_prohibit_tenet_decision_tooltip: "[ROOT.Char.GetFaith.GetName]에서 [core_tenet|E] 1개를 [prohibited_tenet_status|E]로 지정하고 이를 모든 신앙의 통치자에게 선포함"

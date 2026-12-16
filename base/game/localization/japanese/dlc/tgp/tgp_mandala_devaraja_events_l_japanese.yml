@@ -23,7 +23,7 @@
  devaraja.0003.a: "ハハッ、これは見事だ！[guru_or_chaplain.GetHerHim]に献上品を渡してやれ。"
  devaraja.0003.b: "賢いな！だが、私が評価するのは努力のみだ。"
  devaraja.0003.c: "怠慢は認めない！衛兵よ、[guru_or_chaplain.GetHerHim]を捕らえるのだ！"
- devaraja.0003.d: "[guru_or_chaplain.GetFirstNameNoTooltip]をもう一度前に立たせろ。私が#italic [guru_or_priest.GetHerHim]#!に#italic ダルマ#!のことを訊いてやる。"
+ devaraja.0003.d: "[guru_or_chaplain.GetFirstNameNoTooltip]をもう一度前に立たせろ。私が#italic [guru_or_chaplain.GetHerHim]#!に#italic ダルマ#!のことを訊いてやる。"
  devaraja.0003.d.tt.success: "あなたは自身が持つ#italic ダルマ#!の知識で、[guru_or_chaplain.GetFirstNameNoTooltip]と廷臣たちを感心させる"
  devaraja.0003.d.tt.failure: "#italic ダルマ#!に対する理解が欠如していることが露呈し、あなたは[guru_or_chaplain.GetFirstNameNoTooltip]や廷臣たちの前で恥をかく"
  devaraja.0004.title: "愛すべき行進"

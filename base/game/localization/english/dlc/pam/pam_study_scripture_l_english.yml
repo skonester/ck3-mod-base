@@ -1,5 +1,5 @@
 ﻿l_english:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
 
  study_scripture: "Religious Study"
  study_scripture_action: "Religious Study"
@@ -29,7 +29,7 @@
  study_scripture_outcome_mystery: "$study_scripture_title$A Glimpse of the Mysteries"
  study_scripture_outcome_stress: "$study_scripture_title$Wearying Study"
 
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "A lamp to my feet, a light to my path..."
  pam_ss_fragment_psalm_119_165: "Great peace have those who love your law..."
  pam_ss_fragment_proverbs_9_9: "Give instruction to the wise..."

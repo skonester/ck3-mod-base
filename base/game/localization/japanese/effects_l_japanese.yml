@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "$TASK$により、[TARGET_CHARACTER.GetUIName]を[TRADE_ROUTE.GetName]の[trader|E]に任命する"
  ASSIGN_TRADER_EFFECT_FIRST: "$TASK$により、あなたは[TRADE_ROUTE.GetName]の[trader|E]になる"
  ASSIGN_TRADER_EFFECT_THIRD: "$TASK$により、[TARGET_CHARACTER.GetUIName]は[TRADE_ROUTE.GetName]の[trader|E]になる"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U]は[TRADE_MARKET.GetName]で[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#!の[tolls|E]を#V $END_DATE$#!まで認められる"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U]は[TRADE_MARKET.GetName]で[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#!の[tolls|E]を#V $DURATION$#!の間認められる"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "あなたは[TRADE_MARKET.GetName]で[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#!の[tolls|E]を認められる"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "[TRADE_MARKET.GetName|l]での[TARGET_CHARACTER.GetUINamePossessive]の[toll|E]の特例が取り消される"
@@ -1582,7 +1582,7 @@
  DYNASTY_LOST_PRESTIGE_EFFECT: "$DYNAST_LOST_PRESTIGE_EFFECT$"
  DYNAST_GAINED_PRESTIGE_EFFECT: "[dynasty|E][DYNASTY.GetBaseName]が[dynasty_prestige_i]$VALUE|+0$の[dynasty_prestige|E]を得た"
  DYNAST_LOST_PRESTIGE_EFFECT: "[dynasty|E][DYNASTY.GetBaseName]が[dynasty_prestige_i]$VALUE|-0$の[dynasty_prestige|E]を失った"
- DYNASTY_GAINS_PRESTIGE_GLOBAL_EFFECT: "[dynasty_prestige_i]$VALUE|の+0$[dynasty_prestige|E]を得る"
+ DYNASTY_GAINS_PRESTIGE_GLOBAL_EFFECT: "[dynasty_prestige_i]$VALUE|+0$[dynasty_prestige|E]を得る"
  DYNASTY_GAINED_PRESTIGE_GLOBAL_EFFECT: "[dynasty_prestige_i]$VALUE|+0$の[dynasty_prestige|E]を得た"
  DYNASTY_LOSES_PRESTIGE_GLOBAL_EFFECT: "[dynasty_prestige_i]$VALUE|-0$の[dynasty_prestige|E]を失う"
  DYNASTY_LOST_PRESTIGE_GLOBAL_EFFECT: "[dynasty_prestige_i]$VALUE|-0$の[dynasty_prestige|E]を失った"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "[fallback_heir|E]または[fallback_heir_title|E]を持たなくなる"
  clear_fallback_succession_first: "あなたは[fallback_heir|E]または[fallback_heir_title|E]を持たなくなる"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U]は[fallback_heir|E]または[fallback_heir_title|E]を持たなくなる"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "[clergy|E]に加わる"
  join_organization_global_past: "[clergy|E]に加わった"
  join_organization_first: "あなたは[clergy|E]に加わる"

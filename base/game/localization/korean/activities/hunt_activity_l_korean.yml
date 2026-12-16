@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "다른 지역보다 사냥터로서 적합한 곳도 존재하기 마련입니다. 가령 숲이 울창하거나, 외딴곳이거나, 최근 [hunt_sightings_no_prefix|E]이 제보됐거나, 특별한 [buildings|E]이 있는 속주에서는 [hunt_success_chance_no_prefix|E]이 상승합니다."
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt: "[culture|E]로 인해 사냥 불가"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E]로 인해 처치 불가"
  #Province Descs
  activity_hunt_province_desc: "[ROOT.Province.GetName]에서 사냥을 주최합니다.\n각종 요인이 [hunt_success_chance|E]에 영향을 줍니다.\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')|U] 목격담#!\n"

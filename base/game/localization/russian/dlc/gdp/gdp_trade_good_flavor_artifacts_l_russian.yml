@@ -1,6 +1,7 @@
 ﻿l_russian:
  gdp_tgf_coin_artifact: "Первая монета, которую [Select_CString(tgf_market_holder.IsFemale, 'отчеканила', 'отчеканил')] [tgf_market_holder.GetFirstNameNoTooltip]"
- gdp_tgf_coin_artifact_desc: "На её аверсе [Select_CString(tgf_market_holder.IsFemale, 'изображена', 'изображён')] [tgf_market_holder.GetFirstNamePossessive], а по гурту идёт надпись крошечным шрифтом, который могут разобрать только опытные торговцы: [tgf_coin_merchant.GetFirstName], чьё богатство — [tgf_good.Custom('GetTradeGood_RU_Nom')]."
+ gdp_tgf_coin_artifact_desc: "На аверсе красуется узнаваемый профиль — это [tgf_top_liege.GetTitledFirstName]. На обороте кто-то вырезал текст: «Поставщик [tgf_good.Custom('GetTradeGood')] для монетного двора — [tgf_coin_merchant.GetFirstName]»."
+ gdp_tgf_coin_artifact_mint_desc: "Монета в идеальном состоянии. Похоже, ею никогда не расплачивались. На одной стороне кто-то вырезал текст: «Поставщик [tgf_good.Custom('GetTradeGood')] для монетного двора — [tgf_coin_merchant.GetFirstName]»."
  gdp_tgf_smith_weapon_axe: "Топор с клеймом «[tgf_smith_patron.GetFirstNameNoTooltip] и [Select_CString(tgf_smith_patron.IsFemale, 'её', 'его')] [tgf_good.Custom('GetTradeGood_RU_Nom')|l]»"
  gdp_tgf_smith_weapon_dagger: "Кинжал с клеймом «[tgf_smith_patron.GetFirstNameNoTooltip] и [Select_CString(tgf_smith_patron.IsFemale, 'её', 'его')] [tgf_good.Custom('GetTradeGood_RU_Nom')|l]»"
  gdp_tgf_smith_weapon_hammer: "Молот с клеймом «[tgf_smith_patron.GetFirstNameNoTooltip] и [Select_CString(tgf_smith_patron.IsFemale, 'её', 'его')] [tgf_good.Custom('GetTradeGood_RU_Nom')|l]»"
@@ -10,10 +11,9 @@
  gdp_tgf_smith_weapon_desc: "[tgf_smith.GetFirstName] из графства [tgf_source_county.GetNameNoTier] [Select_CString(tgf_smith.IsFemale, 'выковала', 'выковал')] это оружие из лучшего слитка, который [Select_CString(tgf_smith_patron.IsFemale, 'сумела', 'сумел')] купить [tgf_smith_patron.GetFirstName]. Кузнец клянётся, что оно стоит в десять раз дороже металла."
  gdp_tgf_reading_stones_artifact_merchant: "Стёкла для чтения, которые [Select_CString(tgf_lens_merchant.IsFemale, 'заказала', 'заказал')] [tgf_lens_merchant.GetFirstNameNoTooltip]"
  gdp_tgf_reading_stones_artifact_lord: "Стёкла для чтения, которые [Select_CString(tgf_market_holder.IsFemale, 'заказала', 'заказал')] [tgf_market_holder.GetFirstNameNoTooltip]"
- # Seneca, Naturales Quaestiones 1.6.5, on letters enlarged through a glass globe of water - https://en.wikipedia.org/wiki/Magnifying_glass
  gdp_tgf_reading_stones_artifact_desc: "Эти две линзы из прозрачного стекла [Select_CString(tgf_glassmaker.IsFemale, 'выточила', 'выточил')] [tgf_glassmaker.GetFirstName] из графства [tgf_source_county.GetNameNoTier]. Ещё Сенека писал, что буквы разбухают, если смотреть на них сквозь круглый сосуд с водой. Теперь даже самый мелкий шрифт в договоре может стать разборчивым."
  gdp_tgf_showpiece_artifact: "Шкафчик, который [Select_CString(tgf_showpiece_merchant.IsFemale, 'заказала', 'заказал')] [tgf_showpiece_merchant.GetFirstNameNoTooltip]"
- gdp_tgf_showpiece_artifact_desc: "В каждом его ящике, который тщательно [Select_CString(tgf_crafter.IsFemale, 'изготовила', 'изготовил')] [tgf_good.Custom('GetTgfGoodCrafter')] [tgf_crafter.GetFirstName], [tgf_good.Custom('GetTradeGood_RU_Nom')] самого высшего сорта, какой только [Select_CString(tgf_showpiece_merchant.IsFemale, 'смогла', 'смог')] найти [tgf_showpiece_merchant.GetFirstName]. Этот шкафчик открыт для покупателей и заперт для всех остальных."
+ gdp_tgf_showpiece_artifact_desc: "В каждом его ящике, который тщательно [Select_CString(tgf_crafter.IsFemale, 'изготовила', 'изготовил')] [SCOPE.Custom('GetTgfGoodCrafter')] [tgf_crafter.GetFirstName], [tgf_good.Custom('GetTradeGood_RU_Nom')] самого высшего сорта, какой только [Select_CString(tgf_showpiece_merchant.IsFemale, 'смогла', 'смог')] найти [tgf_showpiece_merchant.GetFirstName]. Этот шкафчик открыт для покупателей и заперт для всех остальных."
  gdp_tgf_curio_grain: "Сноп лучшего зерна"
  gdp_tgf_curio_grain_desc: "Это зерно собрано на превосходном поле в очень хороший год."
  gdp_tgf_curio_millet: "Кувшин старого проса"

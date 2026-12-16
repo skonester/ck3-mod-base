@@ -97,7 +97,7 @@
  ACHIEVEMENT_DESC_end_of_an_era_achievement: "玩到1453年"
  ACHIEVEMENT_DESC_turning_to_diamonds_achievement: "达到最高的[stress_level|E]"
  ACHIEVEMENT_DESC_reconquista_achievement: "以一位伊比利亚的基督徒开局，使整个伊比利亚皈依基督教"
- ACHIEVEMENT_DESC_seven_holy_cities_achievement: "以一名印度教统治者，同时拥有全部七处印度教[holy_sites|E]"
+ ACHIEVEMENT_DESC_seven_holy_cities_achievement: "以一名印度教统治者，拥有波罗奈、阿踰陀、秣菟罗、诃梨堕罗、建志补罗、邬阇衍那和堕罗迦"
  ACHIEVEMENT_DESC_frankokratia_achievement: "以一位法兰西天主教徒，拥有并[completely_control|E]$k_thessalonika$[kingdom|E]，同时并不拥有或臣服于拜占庭帝国"
  ACHIEVEMENT_DESC_celebrity_achievement: "[prestige_level|E]达到最高"
  ACHIEVEMENT_DESC_saint_achievement: "[piety_level|E]达到最高"

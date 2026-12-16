@@ -20,7 +20,7 @@
  game_concept_external_ruler_puppets: "世俗统治者傀儡"
  game_concept_external_ruler_puppet_desc: "成为另一[character|E][puppet|E]的非[clergy|E][ruler|E]。通过该傀儡，你可以干预其他[realms|E]的事务，例如使用[schemes|E]或[imprisonment|E]。\n\n获得该类型的傀儡至少需要满足以下条件之一：\n\n$BULLET_WITH_TAB$#indent_newline:6 你是目标角色的[clergy|E][vassal|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('seducer').GetName( GetNullCharacter )]特质，且目标是你的[lover|E]；若目标为[king|E]或更高等级，则须是你的[soulmate|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('torturer').GetName( GetNullCharacter )]特质，且将目标关押在你的[dungeon|E]中#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('family_first').GetName( GetNullCharacter )]特质，且目标是你的[close_family|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('diplomat').GetName( GetNullCharacter )]特质，且目标是[independent_ruler|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('schemer').GetName( GetNullCharacter )]特质，且对目标持有@weak_hook_icon![hook|E]；若目标为[king|E]或更高等级，则须持有@unspent_strong_hook_icon![strong_hook|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你拥有[GetTrait('gallant').GetName( GetNullCharacter )]特质，且目标是你的[spouse|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你在[entrenched_regency|E]中是目标的[diarch|E]#!\n$BULLET_WITH_TAB$#indent_newline:6 你是目标的[head_of_faith|E]、[challenger_hof|E]或[head_of_rite|E]#!"
  game_concept_ecumenical_council: "大公会议"
- # game_concept_ecumenical_council_i: "@ecumenical_council!" #TODO_PAM
+ # game_concept_ecumenical_council_i: "@ecumenical_council!"
  game_concept_ecumenical_council_desc: "$game_concept_ecumenical_council$是一种[activity|E]，全基督教世界的最高[clergy|E]将齐聚一堂，共同决定教会的未来。\n\n在多轮辩论中，与会的教长们将对存在争议的[core_tenets|E]的[tenet_status|E]做出裁决——将其定为[permitted_tenet_status|E]或[prohibited_tenet_status|E]，或是将其提升为[core_tenet_status|E]——并确立[faith|E]的[doctrines|E]。"
  game_concept_ecumenical_councils: "大公会议"
  game_concept_ecumenical_councils_desc: "$game_concept_ecumenical_council_desc$"
@@ -217,7 +217,6 @@
  game_concept_ecclesiastical_domicile_building_desc: "$game_concept_ecclesiastical_estate_building_desc$"
  game_concept_ecclesiastical_estate: "教会庄园"
  game_concept_ecclesiastical_estates: "教会庄园"
- #TODO_PAM_LK
  game_concept_ecclesiastical_estate_desc: "$game_concept_ecclesiastical_estate$——或称$game_concept_cathedral_complex$——是一种隶属于[clerical_title|E]的[domicile|E]，代表[archbishop|E]及其教座内的私人地产。在[GetGovernment('ecclesiastical_government').GetName]中，次级[clergy|E]必须先获得此类[title|E]，才能被授予头衔。\n\n在此处可建造[ecclesiastical_estate_buildings|E]，以扩大持有者的财富、[piety|E]与[spiritual_fulfillment|E]。$game_concept_ecclesiastical_estate$不会更改地点，并将由下一位头衔[holder|E]继承。"
  game_concept_ecclesiastical_estate_building: "教会庄园建筑"
  game_concept_ecclesiastical_estate_buildings: "教会庄园建筑"

@@ -212,35 +212,6 @@ on_trade_route_destroyed = {
 					}
 				}
 				else_if = {
-					# Contract ran its full term: notify without dealbreaker or reimbursement
-					limit = {
-						scope:destroyed_trade_route = {
-							NOT = { commission_route_still_under_contract_trigger = yes }
-						}
-					}
-					send_interface_message = {
-						type = event_generic_neutral
-						title = msg_commission_merchant_route_invalidated.t
-						desc = msg_commission_merchant_route_invalidated.desc
-						left_icon = scope:trade_route_owner
-						show_as_tooltip = {
-							scope:destroyed_trade_route = { destroy_trade_route = yes }
-						}
-					}
-					scope:trade_route_owner ?= {
-						send_interface_message = {
-							type = event_generic_neutral
-							title = msg_commission_merchant_route_invalidated.t
-							desc = msg_commission_merchant_route_invalidated_for_merchant.desc
-							left_icon = this
-							right_icon = scope:commissioner
-							show_as_tooltip = {
-								scope:destroyed_trade_route = { destroy_trade_route = yes }
-							}
-						}
-					}
-				}
-				else_if = {
 					limit = {
 						root = {
 							months_since_last_transaction >= define:NTrade|MAX_COMMISSION_IDLE_TIME
@@ -262,6 +233,35 @@ on_trade_route_destroyed = {
 							type = event_generic_neutral
 							title = msg_commission_merchant_route_invalidated.t
 							desc = msg_commission_merchant_route_obsolete_for_merchant.desc
+							left_icon = this
+							right_icon = scope:commissioner
+							show_as_tooltip = {
+								scope:destroyed_trade_route = { destroy_trade_route = yes }
+							}
+						}
+					}
+				}
+				else_if = {
+					# Penalty period is over: notify without dealbreaker or reimbursement
+					limit = {
+						scope:destroyed_trade_route = {
+							is_commission_within_penalty_period = no
+						}
+					}
+					send_interface_message = {
+						type = event_generic_neutral
+						title = msg_commission_merchant_route_invalidated.t
+						desc = msg_commission_merchant_route_invalidated.desc
+						left_icon = scope:trade_route_owner
+						show_as_tooltip = {
+							scope:destroyed_trade_route = { destroy_trade_route = yes }
+						}
+					}
+					scope:trade_route_owner ?= {
+						send_interface_message = {
+							type = event_generic_neutral
+							title = msg_commission_merchant_route_invalidated.t
+							desc = msg_commission_merchant_route_invalidated_for_merchant.desc
 							left_icon = this
 							right_icon = scope:commissioner
 							show_as_tooltip = {
