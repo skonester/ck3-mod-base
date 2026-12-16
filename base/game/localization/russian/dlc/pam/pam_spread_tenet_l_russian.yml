@@ -1,5 +1,5 @@
 ﻿l_russian:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "Проповедовать догмат"
  spread_personal_tenet_intent_desc: "Вы хотите рассказывать о вашем [Concept('personal_tenet', 'личном принципе')|E] гостям, которые могут тоже принять его, тем самым увеличив [Concept('tenet_popularity', 'популярность догмата')|E]."

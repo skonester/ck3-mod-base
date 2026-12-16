@@ -1135,6 +1135,8 @@
  easteregg_artifact_map_lohmander_description: "Ta niewielka, oprawiona w skórę księga zawiera opowieści skandynawskiego skryby i opis jego podróży z zachodu do Indii. Znajdują się w niej szczegółowe informacje na temat niebezpieczeństw, dróg i niezbędnego ekwipunku, począwszy od miejsc, do których należy zabrać wodę, a skończywszy na miejscach, w których potrzebne będzie odpowiednie obuwie. Można się w niej również natknąć na wiele informacji na temat lokalnej żywności i tańców.\n\nWewnątrz znajduje się też mnóstwo składanych map przedstawiających subkontynent, a także wiele innych miejsc, wraz z notatkami na temat odległych lokalizacji i ich nazw używanych w minionych epokach."
  easteregg_artifact_jason_sword: "Miecz św. Marcina"
  easteregg_artifact_jason_sword_description: "Wzdłuż zbrocza ostrza ktoś niechlujnie wyskrobał słowa „Jestem, który jest”."
+ easteregg_artifact_max_book: "Martwe owady i ich osobliwości"
+ easteregg_artifact_max_book_description: "Księga, która w najdrobniejszych szczegółach opisuje różne rodzaje owadów oraz to, co dzieje się, gdy zdechną. Treść szybko wymyka się spod kontroli i przeradza się w pełen teorii spiskowych traktat podważający samą koncepcję śmiertelności."
  child_toy_template_tt: "Tylko [child|El] może wyposażyć to jako swój [inventory_artifact|El]"
  #Blessed Junk
  fp2_blessed_junk: "[ROOT.Char.Custom('TrinketLookAdjective')|U] ozdoba: błogosławiony artefakt"

@@ -393,6 +393,7 @@
 
 				vbox = {
 					name = "leader_details"
+					visible = "[Not( And( HiredTroopItem.IsAdministrativeArmy, HiredTroopItem.GetTitle.GetHolder.GetGovernment.HasMechanic( 'republic' ) ) )]"
 					layoutpolicy_horizontal = expanding
 
 					margin = { 15 5 }
@@ -553,7 +554,7 @@ types HiredTroopHolyOrderDetails
 
 			text_single = {
 				name = "admin_cost_area"
-				visible = "[And( HiredTroopItem.IsAdministrativeArmy, And( GetPlayer.IsIndependentRuler, Not( HiredTroopItem.IsHiredByPlayer ) ) )]"
+				visible = "[And4( HiredTroopItem.IsAdministrativeArmy, GetPlayer.IsIndependentRuler, Not( HiredTroopItem.IsHiredByPlayer ), Not( HiredTroopItem.GetTitle.GetHolder.GetGovernment.HasMechanic( 'republic' ) ) )]"
 				text = "HIRED_TROOPS_REASSIGN_COST"
 				tooltip = "[HiredTroopItem.GetAdminReassignCostTooltip]"
 			}
@@ -771,6 +772,7 @@ types HiredTroopAdministrativeArmyDetails
 			layoutpolicy_horizontal = expanding
 
 			datacontext = "[HiredTroopItem.GetAdministrativeTitle]"
+			visible = "[Not( Title.GetHolder.GetGovernment.HasMechanic( 'republic' ) )]"
 			text = "TITLE_TROOPS_MAPMODE_TOOLTIP_STATUS"
 			default_format = "#low"
 			autoresize = yes

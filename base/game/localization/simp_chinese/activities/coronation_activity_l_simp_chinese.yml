@@ -353,7 +353,7 @@
  ## Provide for the Poor
  coronation_events.0110.desc.provide_for_the_poor_oath: "#emp “[activity.GetHost.GetPrimaryTitle.GetNameNoTier]的贫民是‘地上的盐，世上的光’。他们默默劳作，惠及众生。我将确保即使是最贫困的人，也能有尊严与希望地活下去。”#!"
  ## Repent
- coronation_events.0110.desc.repent_oath: "#emp “什么能改变一个[activity.GetHost.GetWomanMan]的本性？仅凭我的意志足够吗？我能说服其他[activity.GetHost..GetFaith.GetAdherentNamePlural]，说服[activity.GetHost.GetFaith.HighGodName]，相信我真的在为罪孽忏悔吗？或许这太愚蠢，但若不尝试，才是真正的大罪。”#!"
+ coronation_events.0110.desc.repent_oath: "#emp “什么能改变一个[activity.GetHost.GetWomanMan]的本性？仅凭我的意志足够吗？我能说服其他[activity.GetHost.GetFaith.GetAdherentNamePlural]，说服[activity.GetHost.GetFaith.HighGodName]，相信我真的在为罪孽忏悔吗？或许这太愚蠢，但若不尝试，才是真正的大罪。”#!"
  ## Other
  coronation_events.0110.desc.fallback_compassionate: "#emp “我发誓遵守[activity.GetHost.GetPrimaryTitle.GetAdjective]人民的一切公正律法与习俗；以仁慈睿智治理，以宽厚仁爱裁决。”#!"
  coronation_events.0110.desc.fallback_honorable: "#emp “我发誓维护[activity.GetHost.GetFaith.HighGodNamePossessive]的[activity.GetHost.GetFaith.AltPriestTermPlural]在[activity.GetHost.GetPrimaryTitle.GetNameNoTier]的和平与和睦，并以我的荣誉捍卫我人民的自由与权利。”#!"

@@ -12,6 +12,7 @@
  activity_hunt_destination_selection_regular: "Certaines terres sont plus propices à la chasse que d’autres. La [hunt_success_chance_no_prefix|El] sera plus élevée dans les provinces qui sont sauvages, éloignées, avec du [hunt_sighting_no_prefix|El] récemment aperçu ou des [buildings|El] spéciaux."
  hunt_success_bar: "[hunt_success_chance_no_prefix|E] : [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1] %#!"
  hunt_cannot_hunt_parameter_tt: "Cette [culture|El] ne peut pas chasser"
+ hunt_cannot_hunt_rite_parameter_tt: "Le [rite|El] n’autorise pas le meurtre"
  #Province Descs
  activity_hunt_province_desc: "Vous organisez une chasse en [ROOT.Province.GetName]\nDivers facteurs influencent la [hunt_success_chance|El]\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ Gibier aperçu ([ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')])#!\n"

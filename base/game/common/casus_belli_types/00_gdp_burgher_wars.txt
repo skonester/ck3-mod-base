@@ -91,10 +91,20 @@
 					scope:burgher_county = { save_scope_as = self_rule_county }
 				}
 				every_faction_county_member = {
-					limit = {
-						this != scope:self_rule_county
+					if = {
+						limit = { has_county_modifier = burgher_grievance_county_modifier }
+						remove_all_county_modifier_instances = burgher_grievance_county_modifier
 					}
-					add_to_list = burgher_freed_towns
+					if = {
+						limit = { has_county_modifier = burgher_broken_charter_county_modifier }
+						remove_all_county_modifier_instances = burgher_broken_charter_county_modifier
+					}
+					if = {
+						limit = {
+							this != scope:self_rule_county
+						}
+						add_to_list = burgher_freed_towns
+					}
 				}
 
 				burgher_notify_sponsor_effect = {
@@ -235,9 +245,9 @@
 						add_popular_opinion = scope:crushed_liberties_hit
 					}
 
-					add_county_modifier = {
-						modifier = burgher_grievance_county_modifier
-						years = burgher_grievance_years_value
+					if = {
+						limit = { has_county_modifier = burgher_grievance_county_modifier }
+						remove_all_county_modifier_instances = burgher_grievance_county_modifier
 					}
 
 					set_variable = {
@@ -297,7 +307,7 @@ dissolve_the_hanse_cb = {
 	allowed_against_character = {
 		confederation ?= {
 			has_variable = is_hanseatic_league
-			leading_title = scope:defender.primary_title
+			leading_title.holder ?= scope:defender
 		}
 		NOT = {
 			scope:attacker = { is_member_of_confederation = scope:defender.confederation }

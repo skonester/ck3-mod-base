@@ -1,5 +1,4 @@
 ﻿l_polish:
- # TODO_PAM
  christian_fulfillment_level_0: "Zagłada"
  christian_fulfillment_level_1: "Zapomnienie"
  christian_fulfillment_level_2: "Zatroskanie"
@@ -126,7 +125,7 @@
  pam_khachkar_ancestral_county_custom_desc: "Ku pamięci osoby znanej jako [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetTitledFirstNameNicknamed] – [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom('PL_jego_jej')] [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom2('RelationToMeShort', SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_commissioner').Char)]"
  pam_denied_new_pope_modifier: "Odrzucenie nowego papieża"
  pam_denied_new_pope_modifier_desc: "Ta postać odmówiła uznania nowo wybranego papieża."
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "Uświęcona pozycja"
  pam_dulia_relic_piety_per_dread_modifier: "Aura męczennika"
  pam_dulia_relic_piety_per_knight_modifier: "Błogosławieństwo Hostii"
@@ -139,24 +138,24 @@
  pam_ecumenical_council_creed_arbiter_modifier_desc: "Ta postać rozstrzygnęła spór dotyczący brzmienia wyznania wiary, zanim jeszcze sobór powszechny rozpoczął obrady."
  pam_ecumenical_council_primacy_upheld_modifier: "Podtrzymana wyższość"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "Ta postać została zapytana podczas otwartego soboru, komu podlegają kościoły tej wspólnoty wyznaniowej i rozstrzygnęła tę kwestię nie wstając z miejsca."
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "Nowy orędownik"
  pam_dulia_new_saint_modifier_desc: "Ta postać została zainspirowana niedawnym ogłoszeniem nowego świętego."
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "Pielgrzym obieżyświat"
  pam_pilgrim_of_every_holy_site_modifier_desc: "Ta postać odbyła czuwanie w każdym miejscu świętym swojej wiary."
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "Zachowana więź"
  tenet_harmonious_society_five_bonds_modifier_desc: "Władca i poddany, rodzic i dziecko, mąż i żona, osoba starsza i młodsza, przyjaciel i druh. Ta postać utrzymuje jedną z tych pięciu relacji w dobrej formie."
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "Łańcuch święceń"
  tenet_apostolic_succession_episcopate_modifier_desc: "Wiara tej postaci zakłada wyświęcanie biskupów w ramach nieprzerwanej linii pasterzy – jest to historyczne źródło uznawanej legitymacji."
  modifier_definition_value_per_theocratic_vassal: "\t#weak Przyrost za każdego [Concept('theocratic_vassal', 'wasala teokratycznego')|E] (maks. [EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')])#!"
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "Chóry wiernych"
  tenet_divine_liturgy_choirs_modifier_desc: "W kościołach tej postaci wyśpiewuje się te same słowa o jednakowych porach – niezmiennie od pokoleń."
  modifier_definition_value_per_held_temple: "\t#weak Przyrost za każdą posiadaną [Concept('temple_holding', 'posiadłość świątynną')|E] (maks. [EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')])#!"
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "Godna liturgia"
  tenet_divine_liturgy_officiant_modifier_desc: "Ta postać traktuje Boską Liturgię swojej wiary niezwykle poważnie."
  tenet_divine_liturgy_schola_cantorum_modifier: "Schola cantorum"
@@ -166,12 +165,12 @@
  tenet_polyamory_new_beloved_modifier: "Miłość dodaje skrzydeł"
  tenet_polyamory_new_beloved_modifier_desc: "Nowa miłość sprawia, że ta postać unosi się nad ziemią."
  modifier_definition_value_per_chaplain_learning: "\t#weak Przyrost za każdy punkt [Concept('learning', 'nauki')|E] [Concept('court_chaplain', 'nadwornego kapelana')|E] (maks. [EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')])#!"
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "Ciężar kary"
  tenet_purgatory_sin_penalty_modifier_desc: "Grzech wyznany to grzech wybaczony, ale wynikająca z niego kara nie zostaje przez to darowana. To, czego nie spłaci się w tym życiu, zostanie wyegzekwowane po śmierci, a wierni doskonale widzą, którą z tych dwóch dróg wybrała ta postać."
  tenet_original_sin_sinners_insight_modifier: "Tajemna wiedza grzesznika"
  tenet_original_sin_sinners_insight_modifier_desc: "Każdy, kto dźwiga ciężar grzechu, doskonale wie, gdzie kryje się on w innych."
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "Chrzest bojowy"
  pam_holy_weapon_1_artifact_modifier_desc: "Ta [holy_relic|El] przyniosła zwycięstwo nad wrogami [Concept('faith', 'wiary')|E]. Ludzie pobożni zaczęli dostrzegać ten przedmiot."
  pam_holy_weapon_2_artifact_modifier: "Weryfikacja w boju"

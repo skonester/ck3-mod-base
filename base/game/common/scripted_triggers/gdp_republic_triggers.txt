@@ -522,6 +522,284 @@ gdp_use_patrician_council_trigger = {
 	is_landed = no
 }
 
+# Can the scope character take republic contracts?
+valid_republic_contract_trigger = {
+	has_gdp_dlc_trigger = yes
+	government_has_flag = government_is_republic
+	domicile ?= { is_domicile_type = merchant_company }
+	is_available_quick = {
+		adult = yes
+		alive = yes
+		incapable = no
+		imprisoned = no
+	}
+}
+
+# Can the scope character bid against $CHARACTER$ in a republic auction?
+republic_auction_rival_trigger = {
+	this != $CHARACTER$
+	gdp_is_patrician_trigger = yes
+	gdp_is_in_same_republic_as_trigger = { CHARACTER = $CHARACTER$ }
+	NOT = { house ?= $CHARACTER$.house }
+	is_available_quick = {
+		adult = yes
+		alive = yes
+		incapable = no
+		imprisoned = no
+	}
+}
+
+# $TYPE$ = library, curio or creature
+republic_auction_has_common_in_category_trigger = {
+	any_equipped_character_artifact = {
+		artifact_slot_type = $TYPE$
+		rarity_level < masterwork
+	}
+}
+
+republic_auction_has_any_free_slot_trigger = {
+	OR = {
+		republic_auction_has_free_slot_trigger = { TYPE = library }
+		republic_auction_has_free_slot_trigger = { TYPE = curio }
+		republic_auction_has_free_slot_trigger = { TYPE = creature }
+	}
+}
+
+republic_auction_has_any_common_trigger = {
+	OR = {
+		republic_auction_has_common_in_category_trigger = { TYPE = library }
+		republic_auction_has_common_in_category_trigger = { TYPE = curio }
+		republic_auction_has_common_in_category_trigger = { TYPE = creature }
+	}
+}
+
+# Auctions sell common items while any domicile slot is free, then masterwork upgrades for common items
+# until every slot holds a masterwork or better
+republic_auction_has_artifact_to_offer_trigger = {
+	OR = {
+		republic_auction_has_any_free_slot_trigger = yes
+		republic_auction_has_any_common_trigger = yes
+	}
+}
+
+# Can $TYPE$ be offered at $RARITY$ (1 = common for a free slot, 2 = masterwork upgrade for a common item)?
+republic_auction_category_offered_trigger = {
+	trigger_if = {
+		limit = { $RARITY$ = 1 }
+		republic_auction_has_free_slot_trigger = { TYPE = $TYPE$ }
+	}
+	trigger_else = {
+		republic_auction_has_common_in_category_trigger = { TYPE = $TYPE$ }
+	}
+}
+
+# this = auction contract. Can its lot still be placed (free slot for common, common item to replace for masterwork)?
+republic_auction_contract_still_valid_trigger = {
+	save_temporary_scope_as = auction_contract_temp
+	task_contract_taker ?= {
+		trigger_if = {
+			limit = { scope:auction_contract_temp.var:auction_category ?= flag:library }
+			republic_auction_category_offered_trigger = {
+				TYPE = library
+				RARITY = scope:auction_contract_temp.var:auction_rarity
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:auction_contract_temp.var:auction_category ?= flag:curio }
+			republic_auction_category_offered_trigger = {
+				TYPE = curio
+				RARITY = scope:auction_contract_temp.var:auction_rarity
+			}
+		}
+		trigger_else_if = {
+			limit = { scope:auction_contract_temp.var:auction_category ?= flag:creature }
+			republic_auction_category_offered_trigger = {
+				TYPE = creature
+				RARITY = scope:auction_contract_temp.var:auction_rarity
+			}
+		}
+		trigger_else = { always = no }
+	}
+}
+
+# Province scope. The homeland of a foreign auction trader must have exotic fauna to sell.
+republic_auction_exotic_origin_trigger = {
+	OR = {
+		luxury_contract_dangerous_creature_location_trigger = yes
+		luxury_contract_creature_peacock_trigger = yes
+		luxury_contract_creature_parrot_trigger = yes
+		luxury_contract_creature_cockatoo_trigger = yes
+		luxury_contract_creature_monkey_trigger = yes
+	}
+}
+
+# Slot 1 of each type is always available; company_unlock_$TYPE$_slot_N unlocks slots 2 to N+1.
+republic_auction_has_free_slot_trigger = {
+	exists = domicile
+	OR = {
+		AND = {
+			domicile = { has_domicile_parameter = company_unlock_$TYPE$_slot_3 }
+			NOT = {
+				any_equipped_character_artifact = {
+					count >= 4
+					artifact_slot_type = $TYPE$
+				}
+			}
+		}
+		AND = {
+			domicile = {
+				has_domicile_parameter = company_unlock_$TYPE$_slot_2
+				NOT = { has_domicile_parameter = company_unlock_$TYPE$_slot_3 }
+			}
+			NOT = {
+				any_equipped_character_artifact = {
+					count >= 3
+					artifact_slot_type = $TYPE$
+				}
+			}
+		}
+		AND = {
+			domicile = {
+				has_domicile_parameter = company_unlock_$TYPE$_slot_1
+				NOR = {
+					has_domicile_parameter = company_unlock_$TYPE$_slot_2
+					has_domicile_parameter = company_unlock_$TYPE$_slot_3
+				}
+			}
+			NOT = {
+				any_equipped_character_artifact = {
+					count >= 2
+					artifact_slot_type = $TYPE$
+				}
+			}
+		}
+		AND = {
+			domicile = {
+				is_domicile_type = merchant_company
+				NOR = {
+					has_domicile_parameter = company_unlock_$TYPE$_slot_1
+					has_domicile_parameter = company_unlock_$TYPE$_slot_2
+					has_domicile_parameter = company_unlock_$TYPE$_slot_3
+				}
+			}
+			NOT = {
+				any_equipped_character_artifact = {
+					artifact_slot_type = $TYPE$
+				}
+			}
+		}
+	}
+}
+
+# Artifact scope
+republic_is_domicile_artifact_trigger = {
+	OR = {
+		artifact_slot_type = library
+		artifact_slot_type = curio
+		artifact_slot_type = creature
+	}
+}
+
+republic_has_domicile_artifact_trigger = {
+	any_equipped_character_artifact = { republic_is_domicile_artifact_trigger = yes }
+}
+
+# Is the scope character's domicile collection big enough to show off?
+republic_collection_host_trigger = {
+	any_equipped_character_artifact = {
+		count >= 3
+		republic_is_domicile_artifact_trigger = yes
+	}
+}
+
+# $RARITY$ = common, masterwork, famed or illustrious
+republic_has_domicile_artifact_of_rarity_trigger = {
+	any_equipped_character_artifact = {
+		republic_is_domicile_artifact_trigger = yes
+		rarity = $RARITY$
+	}
+}
+
+# Do the scope character and $CHARACTER$ both have a domicile artifact of $RARITY$?
+republic_collection_shares_rarity_trigger = {
+	republic_has_domicile_artifact_of_rarity_trigger = { RARITY = $RARITY$ }
+	$CHARACTER$ = { republic_has_domicile_artifact_of_rarity_trigger = { RARITY = $RARITY$ } }
+}
+
+# Can the scope character be invited to view $CHARACTER$'s collection?
+republic_collection_guest_trigger = {
+	republic_auction_rival_trigger = { CHARACTER = $CHARACTER$ }
+	any_equipped_character_artifact = {
+		count >= 3
+		republic_is_domicile_artifact_trigger = yes
+	}
+}
+
+# Do the scope character and $CHARACTER$ have domicile artifacts of any shared rarity?
+republic_collection_shares_any_rarity_trigger = {
+	OR = {
+		republic_collection_shares_rarity_trigger = { CHARACTER = $CHARACTER$ RARITY = common }
+		republic_collection_shares_rarity_trigger = { CHARACTER = $CHARACTER$ RARITY = masterwork }
+		republic_collection_shares_rarity_trigger = { CHARACTER = $CHARACTER$ RARITY = famed }
+		republic_collection_shares_rarity_trigger = { CHARACTER = $CHARACTER$ RARITY = illustrious }
+	}
+}
+
+# Can the scope character offer $CHARACTER$ a swap of domicile artifacts of the same rarity?
+republic_collection_swap_guest_trigger = {
+	republic_collection_guest_trigger = { CHARACTER = $CHARACTER$ }
+	republic_collection_shares_any_rarity_trigger = { CHARACTER = $CHARACTER$ }
+}
+
+# Are there two guests in the scope character's republic, at least one of whom can offer a swap?
+republic_collection_has_guests_trigger = {
+	save_temporary_scope_as = collection_host_temp
+	# Guests can only be the liege, the liege's vassals or the host's own vassals
+	OR = {
+		liege ?= {
+			OR = {
+				republic_collection_swap_guest_trigger = { CHARACTER = scope:collection_host_temp }
+				any_vassal = {
+					republic_collection_swap_guest_trigger = { CHARACTER = scope:collection_host_temp }
+				}
+			}
+		}
+		any_vassal = {
+			republic_collection_swap_guest_trigger = { CHARACTER = scope:collection_host_temp }
+		}
+	}
+	OR = {
+		liege ?= {
+			any_vassal = {
+				count >= 2
+				republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+			}
+		}
+		any_vassal = {
+			count >= 2
+			republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+		}
+		AND = {
+			liege ?= {
+				OR = {
+					republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+					any_vassal = {
+						republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+					}
+				}
+			}
+			any_vassal = {
+				republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+			}
+		}
+		liege ?= {
+			republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+			any_vassal = {
+				republic_collection_guest_trigger = { CHARACTER = scope:collection_host_temp }
+			}
+		}
+	}
+}
 gdp_is_in_same_republic_as_trigger = {
 	OR = {
 		liege ?= $CHARACTER$
@@ -1266,6 +1544,39 @@ gdp_can_leverage_trade_posts_in_market_trigger = {
 			has_competitiveness_modifier_for_character = {
 				character = $CHARACTER$
 				modifier = gdp_dominate_market_trade_post_modifier
+			}
+		}
+	}
+}
+
+gdp_break_monopoly_valid_target_trigger = {
+	custom_tooltip = {
+		text = break_trade_monopoly_not_own_monopoly_tt
+		NOR = {
+			character_owner ?= $ACTOR$
+			title_owner.holder ?= $ACTOR$
+			confederation_owner.leading_title.holder ?= $ACTOR$
+			AND = {
+				exists = confederation_owner
+				$ACTOR$.confederation ?= confederation_owner
+			}
+		}
+	}
+	custom_tooltip = {
+		text = break_trade_monopoly_not_market_owner_tt
+		monopoly_trade_market = {
+			trade_market_owner ?= { this != $ACTOR$ }
+		}
+	}
+	# AI is not limited by diplomatic range, so it must trade in the monopoly's market instead
+	trigger_if = {
+		limit = {
+			$ACTOR$ = { is_ai = yes }
+		}
+		monopoly_trade_market = { save_temporary_scope_as = break_monopoly_market_temp }
+		$ACTOR$ = {
+			any_trade_route = {
+				any_trade_market_on_route = { this = scope:break_monopoly_market_temp }
 			}
 		}
 	}

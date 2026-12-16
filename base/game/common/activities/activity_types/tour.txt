@@ -2066,7 +2066,7 @@
 					limit = {
 						scope:activity = { exists = var:months_of_stop }
 					}
-					remove_variable = months_of_stop
+					scope:activity = { remove_variable = months_of_stop }
 				}
 				# Achievements.
 				process_tour_achievement_tallies_effect = yes
@@ -2328,7 +2328,7 @@
 					limit = {
 						scope:activity = { exists = var:months_of_stop }
 					}
-					remove_variable = months_of_stop
+					scope:activity = { remove_variable = months_of_stop }
 				}
 				# Achievements.
 				process_tour_achievement_tallies_effect = yes
@@ -2570,7 +2570,7 @@
 					limit = {
 						scope:activity = { exists = var:months_of_stop }
 					}
-					remove_variable = months_of_stop
+					scope:activity = { remove_variable = months_of_stop }
 				}
 				# Achievements.
 				process_tour_achievement_tallies_effect = yes
@@ -2751,6 +2751,9 @@
 	###################
 
 	max_guests = 100
+
+	# In case of host death, to avoid activity invalidation
+	allow_zero_guest_invites = yes
 
 	host_intents = {
 		intents = {

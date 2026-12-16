@@ -209,6 +209,12 @@ gdp_disrupt_trade_routes_discovered_opinion = {
 	years = 15
 }
 
+gdp_broke_trade_monopoly_opinion = {
+	opinion = -30
+	decaying = yes
+	years = 15
+}
+
 gdp_destroyed_republic_opinion = {
 	opinion = -50
 	decaying = yes

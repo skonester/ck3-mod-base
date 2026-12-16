@@ -1164,7 +1164,7 @@
  THEY_SPAWN_ACTIVITY: "[CHARACTER.GetShortUIName|U] crea una [activity|lE] de tipo $TYPE|V$ en [PROVINCE.GetName|V]"
  GET_TITLE: "Gana el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
  I_GET_TITLE: "Ganas el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
- THEY_GET_TITLE: "[CHARACTER.GetShortUINameU] gana el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
+ THEY_GET_TITLE: "[CHARACTER.GetShortUIName|U] gana el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
  GOT_TITLE: "Ha ganado el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
  I_GOT_TITLE: "Has ganado el [title|lE] de [TARGET_TITLE.GetDefinitiveName]"
  THEY_GOT_TITLE: "[CHARACTER.GetShortUIName|U] ha ganado el [title|lE] de [TARGET_TITLE.GetDefinitiveName|V]"
@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "Asigna a [TARGET_CHARACTER.GetUIName] como [trader|El] de [TRADE_ROUTE.GetName] mediante $TASK$"
  ASSIGN_TRADER_EFFECT_FIRST: "Te conviertes en [trader|El] de [TRADE_ROUTE.GetName] mediante $TASK$"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.GetUIName] se convierte en [trader|El] de [TRADE_ROUTE.GetName] mediante $TASK$"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U] recibirá un nivel [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] en [TRADE_MARKET.GetName] hasta #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[SelectLocalization(TARGET_CHARACTER.IsLocalPlayer, 'Tu personaje', TARGET_CHARACTER.GetUIName)] recibirá un nivel [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] en [TRADE_MARKET.GetName] durante #V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "Recibirás un nivel [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! de [tolls|El] en [TRADE_MARKET.GetName]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "Revoca la excepción de [toll|El] de [TARGET_CHARACTER.GetUIName] en [TRADE_MARKET.GetName|l]"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "No tendrá ya ni [fallback_heir|El] ni [fallback_heir_title|El]"
  clear_fallback_succession_first: "Ya no tendrás ni [fallback_heir|El] ni [fallback_heir_title|El]"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U] ya no tendrá [fallback_heir|El] ni [fallback_heir_title|El]"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "Se une al [clergy|El]"
  join_organization_global_past: "Se ha unido al [clergy|El]"
  join_organization_first: "Te unes al [clergy|El]"

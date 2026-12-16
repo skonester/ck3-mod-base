@@ -29,7 +29,7 @@
  petition_head_of_faith_decision_option_excommunication: "Exkommunikation erbitten"
  petition_head_of_faith_decision_option_repentance_desc: "Um die Aufhebung Eurer [excommunication|E] bitten."
  petition_head_of_faith_decision_option_excommunication_desc: "Um die [excommunication|E] eines anderen [Concept('ruler', 'Herrschers')|E] Eures [Concept('faith', 'Glaubens')|E] bitten."
- # Auto-referenced by decision_option_list_controller as "<option value>_tooltip"; do not remove.
+ # Looked up as "<option value>_tooltip" by decision_option_list_controller, so do not remove
  petition_head_of_faith_repentance_tooltip: "$petition_head_of_faith_decision_option_repentance_desc$"
  petition_head_of_faith_excommunication_tooltip: "$petition_head_of_faith_decision_option_excommunication_desc$"
  petition_head_of_faith_costs_refunded: "Petitionskosten zurückerstattet"

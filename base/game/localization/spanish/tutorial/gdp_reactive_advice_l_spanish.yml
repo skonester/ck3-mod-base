@@ -46,7 +46,7 @@
  reactive_advice_construction_queue_reserve_desc: "Si quieres reservar [gold|El] u otros recursos, puedes hacerlo aquí.\n\nEsta cantidad no se usará para iniciar las construcciones en cola, para que siempre tengas una reserva para gastar en caso de emergencia."
  reactive_advice_construction_queue_summary: "$REACTIVE_ADVICE_CONSTRUCTION_QUEUE$"
  reactive_advice_construction_queue_summary_desc: "¡Eso es todo lo que tienes que saber sobre las construcciones en cola! ¡Que te diviertas construyendo!"
- # Profit Route Planner (auto-opens with the Route Planner, no important_action)
+ # Profit Route Planner advice, opens together with the Route Planner
  REACTIVE_ADVICE_TRADE_ROUTE_PLANNER: "Rutas comerciales"
  reactive_advice_trade_route_planner: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"
  reactive_advice_trade_route_planner_intro: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"

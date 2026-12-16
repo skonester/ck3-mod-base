@@ -2243,6 +2243,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP: "Wybierz towar handlowy"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP: "Wybierz kategorię handlową"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "Wybierz dzielnicę"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "Wybierz monopol handlowy"
  debug_non_market_owners_can_only_commission_players: "Postacie niebędące [Concept('market_owners', 'właścicielami rynków')|E] mogą przydzielać [Concept('commission', 'zlecenia')|E] wyłącznie graczom"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.GetShortUINameNotMe] już handluje tym [Concept('good', 'towarem')|E] na tym [Concept('market', 'rynku')|E]"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.GetShortUINameNotMe] nie będzie handlować tym [Concept('good', 'towarem')|E] na danym [Concept('market', 'rynku')|E]: zapotrzebowanie na niego jest już tam zaspokojone albo żaden [market|El] w zasięgu nie może go dostarczyć"

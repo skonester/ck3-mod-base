@@ -1,5 +1,5 @@
 ﻿l_polish:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "Szerz dogmat"
  spread_personal_tenet_intent_desc: "Chcesz nauczać o swoim [Concept('personal_tenet', 'dogmacie osobistym')|E] chętne do wysłuchania osoby, aby mogły przyjąć go za swój własny, zwiększając [tenet_popularity|El]."

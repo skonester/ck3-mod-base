@@ -1,5 +1,4 @@
 ﻿l_korean:
- # TODO_PAM
  christian_fulfillment_level_0: "파멸에 이른"
  christian_fulfillment_level_1: "버림받은"
  christian_fulfillment_level_2: "고뇌하는"
@@ -126,7 +125,7 @@
  pam_khachkar_ancestral_county_custom_desc: "[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetHerHis] [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom2('RelationToMeShort', SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_commissioner').Char)](이)가 [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetTitledFirstNameNicknamed](을)를 떠올리며 이 룬돌을 세우노라"
  pam_denied_new_pope_modifier: "새 교황을 인정하지 않음"
  pam_denied_new_pope_modifier_desc: "해당 인물은 새로 선출된 교황을 인정하기를 거부했습니다."
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "성화된 위상"
  pam_dulia_relic_piety_per_dread_modifier: "순교자의 기운"
  pam_dulia_relic_piety_per_knight_modifier: "군세의 축복"
@@ -139,24 +138,24 @@
  pam_ecumenical_council_creed_arbiter_modifier_desc: "해당 인물은 보편 공의회가 토론을 시작하기도 전에 신조의 문구를 둘러싼 다툼을 해결했습니다."
  pam_ecumenical_council_primacy_upheld_modifier: "수위권 수호"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "해당 인물은 공개 공의회에서 이 신앙의 교회들이 어느 직위의 권위에 따르는지를 질문받았고, 의장으로서 그 문제에 결론을 내렸습니다."
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "새로운 중보자"
  pam_dulia_new_saint_modifier_desc: "해당 인물은 최근 새로운 성자가 선포된 일에 고무되었습니다."
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "모든 성지의 순례자"
  pam_pilgrim_of_every_holy_site_modifier_desc: "해당 인물은 자신이 믿는 신앙의 모든 성지에서 밤을 지새우며 기도했습니다."
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "지켜진 인륜"
  tenet_harmonious_society_five_bonds_modifier_desc: "군신유의, 부자유친, 부부유별, 장유유서, 붕우유신. 해당 인물은 이러한 오륜 중 하나를 원만하게 유지하고 있습니다."
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "서품의 계보"
  tenet_apostolic_succession_episcopate_modifier_desc: "해당 인물이 따르는 신앙에서는 이전 주교들로부터 끊어지지 않고 이어져 온 서품 계보에 따라 모든 주교를 서품합니다. 이러한 역사적 계승은 주교직이 정통성을 인정받는 근거입니다."
  modifier_definition_value_per_theocratic_vassal: "\t#weak [theocratic_vassal|E] 수에 따라 증가 (최대 [EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')])#!"
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "신자들의 성가대"
  tenet_divine_liturgy_choirs_modifier_desc: "해당 인물이 속한 신앙의 교회들은 여러 세대 동안 변함없이 같은 시간에 같은 가사를 노래해 왔습니다."
  modifier_definition_value_per_held_temple: "\t#weak 보유한 [temple_holding|E]에 따라 증가 (최대 [EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')])#!"
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "합당하게 집전됨"
  tenet_divine_liturgy_officiant_modifier_desc: "해당 인물은 자신의 신앙의 성찬 전례를 매우 중시합니다."
  tenet_divine_liturgy_schola_cantorum_modifier: "성가 학교"
@@ -166,12 +165,12 @@
  tenet_polyamory_new_beloved_modifier: "새 사랑으로 빛남"
  tenet_polyamory_new_beloved_modifier_desc: "해당 인물은 새로운 연인 덕분에 구름 위를 걷는 기분입니다."
  modifier_definition_value_per_chaplain_learning: "\t#weak [court_chaplain|E] [learning|E] 점수에 따라 증가 (최대 [EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')])#!"
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "잠벌의 빚"
  tenet_purgatory_sin_penalty_modifier_desc: "고해한 죄는 용서받지만, 그 죄로 생긴 잠벌의 빚까지 탕감되는 것은 아닙니다. 현세에서 갚지 않은 몫은 내세에서 치러야 하며, 해당 인물이 둘 중 어느 쪽을 택했는지는 신자들의 눈에도 뻔히 보입니다."
  tenet_original_sin_sinners_insight_modifier: "죄인의 통찰"
  tenet_original_sin_sinners_insight_modifier_desc: "죄의 무게를 짊어진 자는 다른 이들 안에서 죄가 어디에 숨는지 정확히 압니다."
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "피를 본"
  pam_holy_weapon_1_artifact_modifier_desc: "그 [faith|E]의 적들을 상대로 승리를 거둘 때 이 [holy_relic|E]도 전장에 함께했습니다. 독실한 신자들이 이 유물을 주목하기 시작했습니다."
  pam_holy_weapon_2_artifact_modifier: "전장에서 입증된"

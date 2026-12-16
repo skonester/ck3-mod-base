@@ -1254,9 +1254,9 @@
  doctrine_parameter_tenet_simony_venal_head_of_faith: "Le [head_of_faith|El] accepte toujours l’[gold|El]@gold_icon! proposé pour lever une [excommunication|El]"
  doctrine_parameter_simony_gold: "La série de [buildings|El] [GetBuildingType('church_treasury_1').GetName] obtient un [building_need|El] en [GetTradeGoodType('trade_good_gold').GetNameWithIcon|l], qui accorde des [religious_taxes|El]@religious_tax_icon! lorsqu’il est satisfait"
  doctrine_parameter_tenet_simony_personal_gifts: "Les cadeaux réduisent le [stress|El], procurent un peu d’[spiritual_fulfillment|El]@spiritual_fulfillment_icon! et offrent #P 25%#! d’[opinion|El]"
- doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D Probabilité annuelle d’obtenir X d’épanouissement par [ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')] d’[gold|El][gold_i] détenu. Cette probabilité est augmentée de la quantité d’[gold|El] détenu#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D Perte d’épanouissement en cas de dette#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D [interaction|E] Vendre des reliques contre de l’[gold|El]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D Probabilité annuelle d’obtenir X d’épanouissement par [ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')] d’[gold|El][gold_i] détenu. Cette probabilité est augmentée de la quantité d’[gold|El] détenu#!"
+ doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D Perte d’épanouissement en cas de dette#!"
+ doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D [interaction|E] Vendre des reliques contre de l’[gold|El]#!"
  pam_simony_tenet_msg_title: "$tenet_simony_default_name$"
  pam_personal_syncretism_county_modifier: "Syncrétisme bien accueilli"
  pam_personal_syncretism_county_modifier_desc: "La population locale respecte les traditions syncrétiques personnelles de son dirigeant et prospère sous son règne."
@@ -1339,7 +1339,7 @@
  tenet_be_fruitful_and_multiply_fruitful_upbringing_devoted_desc: "$tenet_be_fruitful_and_multiply_fruitful_upbringing_desc$"
  tenet_be_fruitful_and_multiply_fruitful_upbringing_desc: "Un enfant né d’une union pleine d’amour ressent la chaleur et l’affection de ses parents et s’épanouit grâce à leurs soins attentionnés."
  doctrine_parameter_tenet_be_fruitful_and_multiply_health_boost_after_child: "À la naissance et à la majorité :\n$BULLET_WITH_TAB$L’#V enfant#! reçoit [GetModifier('tenet_be_fruitful_and_multiply_child_modifier').GetNameWithTooltip] pendant 2 ans.\n$BULLET_WITH_TAB$Les #V parents#! reçoivent [GetModifier('tenet_be_fruitful_and_multiply_parent_modifier').GetNameWithTooltip] pendant 2 ans."
- doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "Les [GetBuildingType('pb_temple_01').GetName|l] du quartier [GetDistrictType('temple_district').GetName] procurent une [settlement_size_baseline|El] supplémentaire et une [settlement_size_growth|El] plus rapide"
+ doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "Les [GetBuildingType('pb_temple_01').GetName|l] de l’[GetDistrictType('temple_district').GetName|l] augmentent la [settlement_size|El]"
  tenet_be_fruitful_and_multiply_child_modifier: "Choyé"
  tenet_be_fruitful_and_multiply_child_modifier_desc: "La vénération fervente de la fertilité se traduit par une attention et un engagement accrus de la part de tous les fidèles envers les jeunes et leurs parents"
  tenet_be_fruitful_and_multiply_parent_modifier: "Fécondité louée"
@@ -1433,7 +1433,7 @@
  doctrine_parameter_tenet_miles_christi_white_peace_defender_bonus: "Terminer une [war|El] défensive par une [white_peace|El] contre la même [faith|El] procure #P 100#! en [piety|El]@piety_icon! et en [legitimacy|El]@legitimacy_icon!, chacun en fonction par le rang du [title|El] de chaque camp, et #P 5#!@spiritual_fulfillment_icon! en [spiritual_fulfillment|El]"
  doctrine_parameter_tenet_miles_christi_combat_fulfillment: "Diriger une [battle|El] victorieuse ou un [siege|El] réussi procure #P 3#!@spiritual_fulfillment_icon! en [spiritual_fulfillment|El]"
  doctrine_parameter_tenet_miles_christi_holy_weapon_blessing: "Les [battles|El] victorieuses contre une autre [religion|El] tout en brandissant une arme qui est une [holy_relic|El] améliore encore davantage cette arme via quatre bénédictions, jusqu’à #P 50#! victoires"
- # Philanthrōpia (Charity) tenet — default on Eastern Orthodox; reuses piety_from_gifts_active parameter
+ # Philanthrōpia (Charity) tenet, the default for Eastern Orthodox
  tenet_philanthropia_latin_name: "Caritas" # DO NOT TRANSLATE
  tenet_philanthropia_greek_name: "Philanthrōpía" # DO NOT TRANSLATE
  tenet_philanthropia_default_name: "Charité"
@@ -1660,10 +1660,10 @@
  doctrine_parameter_tenet_miaphysitism_deceitful_penalty: "[character|E] [GetTrait('deceitful').GetName( GetNullCharacter )|l] : #N -10%#! de gain en [piety|El]@piety_icon!, #N -10#! en [opinion|El] du [clergy|El]"
  doctrine_parameter_tenet_miaphysitism_open_confession: "#P [EmptyScope.ScriptValue('minor_piety_gain')|0]#![piety_i] en [piety|El] chaque année tant que votre [liege|El] n’a pas votre [faith|El]"
  pam_miaphysitism_open_confession_toast_title: "$tenet_miaphysitism_default_name$"
- doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "Le [trait|El] [GetTrait('loyal').GetName( GetNullCharacter )|l] est plus courant" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D Les personnages ayant le [trait|El] [GetTrait('loyal').GetName( GetNullCharacter )] gagnent des bonus supplémentaires#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D Les débats œcuméniques offrent des bonus supplémentaires#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D Les débats œcuméniques offrent des bonus personnels supplémentaires#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "Le [trait|El] [GetTrait('loyal').GetName( GetNullCharacter )|l] est plus courant"
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D Les personnages ayant le [trait|El] [GetTrait('loyal').GetName( GetNullCharacter )] gagnent des bonus supplémentaires#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D Les débats œcuméniques offrent des bonus supplémentaires#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D Les débats œcuméniques offrent des bonus personnels supplémentaires#!"
  # Hesychasm tenet
  tenet_hesychasm_latin_name: "Hesychasmus" # DO NOT TRANSLATE
  tenet_hesychasm_greek_name: "Hēsykhasmós" # DO NOT TRANSLATE
@@ -1698,7 +1698,7 @@
  tenet_anachoresis_default_historical_glossary: "[Glossary('Anachorèse','tenet_anachoresis_historical_desc')]"
  tenet_anachoresis_historical_desc: "L’anachorèse, du grec #italic anakhorēsis#! signifiant « retrait », désigne la pratique des ermites qui se retiraient de la société pour mener une vie solitaire faite de prière, de jeûne et de combat spirituel contre les forces démoniaques. Ce mouvement a vu le jour en Égypte au IIIe siècle avec saint Paul de Thèbes, traditionnellement considéré comme le premier ermite chrétien, qui a fui les persécutions de l’empereur Dèce pour se réfugier dans le désert de Thèbes vers 250 après J.-C.\n\nLes anachorètes restèrent courants tout au long du Moyen Âge ; ils vivaient dans des cellules isolées rattachées à des monastères et recevaient l’Eucharistie par une petite fenêtre appelée « hagioscope ». Des textes d’orientation, tels que l’#italic Ancrene Wisse#! anglais du XIIIe siècle, établissaient des règles pour eux."
  doctrine_parameter_tenet_anachoresis_mystic_trait: "Obtient le [trait|El] [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )]"
- doctrine_parameter_tenet_anachoresis_seclusion: "#D Débloque la décision de rechercher un isolement semi-permanent pour la prière contemplative pour la famille proche#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_anachoresis_seclusion: "#D Débloque la décision de rechercher un isolement semi-permanent pour la prière contemplative pour la famille proche#!"
  doctrine_parameter_tenet_anachoresis_meditation_bonus: "#P Augmentation#! de la [piety|El]@piety_icon! et de l’[spiritual_fulfillment|El]@spiritual_fulfillment_icon! pour prendre la [decision|El] de [GetDecisionWithKey('meditate_in_seclusion_decision').GetName|l] loin de votre [capital|El]"
  religious_decision.0211_anachoresis_tt: "#EMP En raison de votre [personal_tenet|El] [GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )] :#!"
  doctrine_parameter_tenet_anachoresis_always_cave_hermit: "Débloque le [court_position|El] [GetCourtPositionType('cave_hermit_court_position').GetName()]"
@@ -1706,7 +1706,7 @@
  pam_anachoresis_meditation_toast: "De votre [GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )|l] : bonus de méditation en isolement"
  doctrine_parameter_tenet_anachoresis_solitude_stress_reduction: "#D Les personnages perdent du stress et gagnent en épanouissement personnel lorsqu’ils voyagent seuls#!"
  pam_anachoresis_tenet_title: "[core_tenet|E] de l’$tenet_anachoresis_default_name|l$"
- # Mortification of the Flesh tenet #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL#TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ # Mortification of the Flesh tenet
  tenet_mortification_of_the_flesh_latin_name: "Mortificatio carnis" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_greek_name: "Nékrōsis tẽs sarkós" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_default_name: "Mortification de la chair"
@@ -1862,7 +1862,7 @@
  pam_cthonic_redoubts_hike_toast: "La randonnée à travers les montagnes procure de la piété et de l’épanouissement spirituel"
  pam_mystical_birthright_spiritual_leader_toast: "[child.Custom('FR_le_Char_U_Pi')|U][child.GetShortUIName] a un avenir prometteur"
  pam_mystical_birthright_spiritual_leader_toast_tt: "[child.Custom('FR_le_Char_U_Pi')|U][child.GetShortUIName] obtient [GetModifier('pam_mystical_birthright_spiritual_leader_modifier').GetNameWithTooltip]"
- # Output keys of the pam_tenet_popularity_status custom loc: tier badge as shown in the faith view
+ # Tenet popularity badges in the faith view, from the pam_tenet_popularity_status custom loc
  pam_tenet_popularity_status_very_popular: "$tenet_popularity_tier_very_popular$$tenet_popularity_icon_very_popular$"
  pam_tenet_popularity_status_popular: "$tenet_popularity_tier_popular$$tenet_popularity_icon_popular$"
  pam_tenet_popularity_status_neutral: "$tenet_popularity_tier_neutral$$tenet_popularity_icon_neutral$"

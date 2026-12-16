@@ -19,7 +19,7 @@
  bp1_yearly.0100.b.secrets: "[host.GetFirstName]またはその[family|E]について秘密を知る"
  bp1_yearly.0100.b.tt_failure: "衣装室に骸骨はなかった"
  bp1_yearly.0100.b.tt_crit_failure: "あなたは不法侵入で捕まる"
- bp1_yearly.0100.c: "なぜ[befriend.GetFirstName Tooltip]と仲違いするの...？"
+ bp1_yearly.0100.c: "なぜ[befriend.GetFirstNameNoTooltip]と仲違いするの...？"
  bp1_yearly.0100.c.tt: "[befriend.GetTitledFirstName]に元気を与えることができる"
  bp1_yearly.0100.c.tt_success: "あなたは敵の[host.Custom2('RelationToMeShort', SCOPE.sC('befriend'))]との絆を深める"
  bp1_yearly.0100.c.tt_failure: "あなたの魅力が評価される"

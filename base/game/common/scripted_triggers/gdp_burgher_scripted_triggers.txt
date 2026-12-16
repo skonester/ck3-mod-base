@@ -1,12 +1,25 @@
 ﻿burgher_liege_valid_trigger = {
 	has_gdp_dlc_trigger = yes
 
+	is_landed = yes
 	OR = {
 		AND = {
 			highest_held_title_tier >= tier_kingdom
 			is_independent_ruler = yes
 			government_has_flag = government_is_feudal
 		}
+		government_has_flag = government_is_ecclesiastical
+	}
+}
+
+# Agitate Civic Unrest - Validation Trigger - A simple variant of the trigger above
+# This is for the faction's validation and for when the player may take an actions that end up creating the faction
+burgher_liege_valid_base_trigger = {
+	has_gdp_dlc_trigger = yes
+
+	is_landed = yes
+	OR = {
+		government_has_flag = government_is_feudal
 		government_has_flag = government_is_ecclesiastical
 	}
 }
@@ -20,12 +33,17 @@ burgher_liege_can_be_crowned_trigger = {
 }
 
 burgher_county_is_urban_trigger = {
-	prosperity_level >= burgher_faction_min_prosperity_value
 	OR = {
-		any_county_province = {
-			has_holding_type = city_holding
-		}
 		prosperity_level >= burgher_faction_rich_prosperity_value
+		AND = {
+			prosperity_level >= burgher_faction_min_prosperity_value
+			custom_tooltip = {
+				text = county_has_a_city_holding_desc
+				any_county_province = {
+					has_holding_type = city_holding
+				}
+			}
+		}
 	}
 }
 
@@ -240,16 +258,33 @@ burgher_commune_liege_outranks_agitator_trigger = {
 }
 
 gdp_can_agitate_civic_unrest_trigger = {
-	OR = {
-		is_landless_merchant = yes
-		gdp_is_popular_republic_head_trigger = yes
-		AND = {
-			gdp_is_assembly_head_trigger = yes
-			gdp_has_patrician_rating_trigger = { THRESHOLD = gdp_patrician_house_score_threshold_2_value }
+	trigger_if = {
+		limit = { government_has_flag = government_is_merchant }
+		custom_tooltip = {
+			text = agitate_civic_unrest_merchant_with_size_3_or_higher_desc
+			OR = {
+				has_realm_law = company_size_large
+				has_realm_law = company_size_huge
+			}
 		}
-		AND = {
-			gdp_is_republican_house_head_trigger = yes
-			gdp_has_patrician_rating_trigger = { THRESHOLD = gdp_patrician_house_score_threshold_3_value }
+	}
+	trigger_else = {
+		OR = {
+			gdp_is_popular_republic_head_trigger = yes
+			custom_tooltip = {
+				text = agitate_civic_unrest_republic_head_with_rating_desc
+				AND = {
+					gdp_is_assembly_head_trigger = yes
+					gdp_has_patrician_rating_trigger = { THRESHOLD = gdp_can_agitate_civic_unrest_republic_needed_house_score_value }
+				}
+			}
+			custom_tooltip = {
+				text = agitate_civic_unrest_patrician_with_rating_desc
+				AND = {
+					gdp_is_republican_house_head_trigger = yes
+					gdp_has_patrician_rating_trigger = { THRESHOLD = gdp_can_agitate_civic_unrest_patrician_needed_house_score_value }
+				}
+			}
 		}
 	}
 }
@@ -264,11 +299,18 @@ gdp_can_agitate_county_trigger = {
 }
 
 gdp_county_can_be_agitated_trigger = {
-	holder ?= {
-		this != $ACTOR$
-		burgher_liege_valid_trigger = yes
-		is_landed = yes
+	holder ?= { this != $ACTOR$ }
+	trigger_if = {
+		limit = {
+			$ACTOR$ = { is_ai = yes }
+		}
+		this != holder.capital_county
+		holder ?= { burgher_liege_valid_trigger = yes }
 	}
+	trigger_else = {
+		holder ?= { burgher_liege_valid_base_trigger = yes }
+	}
+	popular_opinion < burgher_popular_opinion_limit_value
 	burgher_county_is_urban_trigger = yes
 }
 

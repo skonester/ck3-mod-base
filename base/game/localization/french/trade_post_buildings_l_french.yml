@@ -1,8 +1,4 @@
 ﻿l_french:
- ##### Trade Post District #####
- trade_post_location_district: "Quartier du comptoir"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods|E][trade_goods_i]\n$BULLET_WITH_TAB$[trade_market|E]@trade_market_icon!\n$BULLET_WITH_TAB$[gold|E][gold_i]\n$BULLET_WITH_TAB$[alliance|E][alliance_i]\n\n#low Déverrouille#!\n$BULLET_WITH_TAB$Permet à des [trade_routes|El]@trade_route_icon! de partir depuis ce [trade_market|El]@trade_market_icon!"
- trade_post_location_district_desc_flavor: "Un vaste comptoir commercial servant de lieu d’échange de marchandises et de services aux républiques et aux riches patriciens."
  # Trade Office #
  building_type_pb_trade_office_01: "Bureau commercial"
  building_type_pb_trade_office_01_desc: "Les commis de ce bureau commercial enregistrent chaque cargaison, scellent tous les contrats et envoient des rapports pour chaque navire."

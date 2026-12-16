@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "Ambitni [ec_conservatives|El] (#V [feature_conservatives_size_halved]#!)"
  ecumenical_council_events.0110.innovators_custom: "Ambitni [ec_innovators|El] (#V [feature_innovators_size]#!)"
  ecumenical_council_events.0110.innovators_custom_halved: "Ambitni [ec_innovators|El] (#V [feature_innovators_size_halved]#!)"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "Zrzędliwi starcy"
  ecumenical_council_events.0111.desc: "Siwowłosi starcy krążą, kłócąc się między sobą.\n\n– Byliśmy świadkami wielu soborów, a każdy z nich popełniał błędy. Zamiast jednak naprawiać te wypaczenia, wygląda na to, że wkrótce wprowadzimy ich jeszcze więcej! – narzeka [lead_conservative.GetTitledFirstName].\n\n– Na starość tracisz rozum! Zawsze mówisz to samo i będziesz tak paplać aż do grobowej deski! – odgryza się [lead_innovator.GetTitledFirstName]."
  ecumenical_council_events.0111.support: "Ta zmiana naprawi stare błędy!"

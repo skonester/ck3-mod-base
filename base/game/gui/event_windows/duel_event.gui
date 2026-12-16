@@ -604,6 +604,8 @@ window = {
 			}
 		}
 
+		button_event_option_pick_telemetry_toggle = {}
+
 		button_round = {
 			size = { 40 40 }
 

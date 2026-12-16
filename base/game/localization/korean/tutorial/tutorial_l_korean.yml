@@ -231,7 +231,7 @@
  lesson_basics_interacting_2_desc: "그럼 기초적인 것부터 시작해봅시다. 세상에 금을 싫어하는 사람은 없습니다! 여러분의 [player_heir|E]에게 뇌물을 건네 보십시오.\n\n#TUT 대부분의 경우에는 [interactions|E]을 선택하면 부가 창이 나타나 자세한 내용을 알려줍니다. 해당 창에서는 그러한 행동을 확정하거나 취소할 수 있습니다.#!"
  lesson_basics_send_gift_tt: "$game_concept_heir$를 상대로 #TUT_KW 선물 보내기#! 상호작용을 실행하기"
  lesson_basics_interacting_3: "선물 보내기 ($lesson_basics_interacting$)"
- lesson_basics_interacting_3_desc: "잘하셨습니다! 여러분을 향한 [opinion|E]이 #P 증가#!했군요.\n\n#TUT 화면 상단의 #bold 정보 메시지#!를 확인해보시기 바랍니다. 이곳에서는 #EMP 그렇게 중요한 건 아니지만 그래도 관심은 갈만한#! 정보들이 표시되고, 잠시 후 사라지게 됩니다.#!\n\n가족 간의 유대처럼 특정한 의견 변화 요소는 영원히 영향을 미치기도 하지만, 금전적 선물과 같은 행위는 기억에서 점점 사라지듯, 영향력이 사그라들기 마련입니다.\n\n#TUT 다른 인물의 의견 수치에 마우스 커서를 올리면, 무엇이 수치를 변화시키는지 확인할 수 있습니다. 결혼을 통한 동맹, 금화 선물, 아니면 단순히 여러분의 정직한 성격에 감명을 받아서... 뭐 그런 이유 때문이겠지요?#!"
+ lesson_basics_interacting_3_desc: "잘하셨습니다! 여러분을 향한 [opinion|E]이 #P 증가#!했군요.\n\n#TUT 상단의 #bold 메시지#!를 확인해보시기 바랍니다. #EMP 그렇게 중요한 건 아니지만 그래도 관심은 갈만한#! 정보들이 이곳에 표시되고, 잠시 후 사라지게 됩니다.#!\n\n가족 간의 유대처럼 특정한 의견 변화 요소는 영원히 영향을 미치기도 하지만, 금전적 선물과 같은 행위는 기억에서 점점 사라지듯, 영향력이 사그라들기 마련입니다.\n\n#TUT 다른 인물의 의견 수치에 마우스 커서를 올리면, 무엇이 수치를 변화시키는지 확인할 수 있습니다. 결혼을 통한 동맹, 금화 선물, 아니면 단순히 여러분의 정직한 성격에 감명을 받아서... 뭐 그런 이유 때문이겠지요?#!"
  #Generational Gameplay
  lesson_basics_many_lives_1: "가족 관리 ($lesson_basics_succession$)"
  lesson_basics_many_lives_1_desc: "이번엔 [dynasty|E]에 대해 알아보도록 합시다. 여러분의 [character|E]은 뜻하지 않은 \"사고\"를 당하거나 심각한 질병에 걸리지 않는 한, 점차 나이를 먹게 되고 결국엔 죽음에 이르게 됩니다.\n\n#TUT 그래도 이야기는 멈추지 않습니다. 가문에 후계자가 없어 [game_over|E]에 이르는 경우를 빼면 말입니다!#!"
@@ -283,7 +283,7 @@
  lesson_basics_landed_titles: "토지와 작위 ($lesson_basics_titles$)"
  lesson_basics_landed_titles_desc: "여러분의 [dynasty|E]원들 모두가 영주가 되는 것은 아닙니다. 하지만 지도상에 존재하는 모든 땅에는 소유자가 #EMP 존재#!하죠.\n\n그 주인은 여러분일 수도 있고, 여러분의 [vassals|E] 중 한 명일 수 있습니다. 아니면 완전히 다른 봉역에 속한 인물일 수도 있고요. 이들 역시 $game_concept_vassals$이거나 [realm|E]을 거느리는 인물일 수 있습니다."
  lesson_basics_de_jure_titles: "작위 ($lesson_basics_titles$)"
- lesson_basics_de_jure_titles_desc: "대부분의 [titles|E]는 피라미드식으로 구조화되며, 다음 $game_concept_title$ [title_tier|E]을 따릅니다.\n\n[barony|E] - 남작/여남작이 통치합니다\n[county|E] - 백작/여백작이 통치합니다\n[duchy|E] - 공작/여공작이 통치합니다\n[kingdom|E] - 왕/여왕이 통치합니다\n[empire|E] - 황제/여제가 통치합니다\n[hegemony|E] - 패권자가 통치합니다\n\n모든 $game_concept_title$는 한 $game_concept_title_tier$ 높은 $game_concept_title$의 적법한 일부로 간주됩니다. 예를 들어, 각각의 $game_concept_county$는 $game_concept_duchy$의 일부가 됩니다.\n\n#TUT 주의: 이러한 작위의 이름은 가변적입니다. 당신의 현재 [ruler|E]가 다스리는 곳은 \"소왕국\"이며, [duchy|E] 등급에 해당합니다.#!"
+ lesson_basics_de_jure_titles_desc: "대부분의 [titles|E]는 피라미드식으로 구조화되며, 다음 $game_concept_title$ [title_tier|E]을 따릅니다.\n\n[barony|E] — 남작/여남작이 통치합니다\n[county|E] — 백작/여백작이 통치합니다\n[duchy|E] — 공작/여공작이 통치합니다\n[kingdom|E] — 왕/여왕이 통치합니다\n[empire|E] — 황제/여제가 통치합니다\n[hegemony|E] — 패권자가 통치합니다\n\n모든 $game_concept_title$는 한 $game_concept_title_tier$ 높은 $game_concept_title$의 적법한 일부로 간주됩니다. 예를 들어, 각각의 $game_concept_county$은 $game_concept_duchy$의 일부가 됩니다.\n\n#TUT 주의: 이러한 작위의 이름은 가변적입니다. 당신의 현재 [ruler|E]가 다스리는 곳은 \"소왕국\"이며, [duchy|E] 등급에 해당합니다.#!"
  lesson_basics_de_jure_cbs: "규범 권역 ($lesson_basics_de_jure_titles$)"
  lesson_basics_de_jure_cbs_desc: "우리가 \"규범상\"이라는 표현을 쓰는 이유는 무엇일까요? 크루세이더 킹즈 III가 비록 역사를 기반으로 진행된다고는 하지만, [king|E]이 [kingdom|E]의 경계 내에 마땅히 \"있어야 할\" 모든 [titles|E]들을 #EMP 실제로#! 지배하고 있다 확언할 수 없기 때문입니다.\n\n우리는 이러한 $game_concept_title$ 서열을 [de_jure|E]이라 부릅니다. 이 구조가 붕괴하면 해당하는 영지를 두고 전쟁이 발발할 수도 있죠.\n\n#TUT 지도 모드를 공작령 작위 모드로 변경해보면 $c_desmond$ [county|E]이 규범상 여러분의 봉역에 '속해야' 한다는 사실을 확인하실 수 있을 것입니다. 여러분은 $d_munster$ [duchy|E]의 영주니까요.#!"
  lesson_basics_de_jure_cbs_complete_1: "$lesson_basics_de_jure_cbs$"

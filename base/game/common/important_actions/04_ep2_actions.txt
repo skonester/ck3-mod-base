@@ -6,9 +6,7 @@
 		if = {
 			limit = {
 				is_available_healthy_adult = yes
-				NOT = {
-					culture = { has_cultural_parameter = cannot_hunt }
-				}
+				can_hunt_trigger = yes
 				NOT = { has_character_flag = disabled_hunt_sightings_flag }
 				has_character_flag = recent_hunt_sighting
 			}

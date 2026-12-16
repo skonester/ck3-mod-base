@@ -1254,9 +1254,9 @@
  doctrine_parameter_tenet_simony_venal_head_of_faith: "[head_of_faith|E]は、[excommunication|E]の解除のために捧げられた@gold_icon! [gold|E]をいつでも受け入れる"
  doctrine_parameter_simony_gold: "[GetBuildingType('church_treasury_1').GetName]の[building|E]系統が[GetTradeGoodType('trade_good_gold').GetNameWithIcon]の[building_need|E]を得る。これが満たされると@religious_tax_icon! [religious_tax|E]を獲得する"
  doctrine_parameter_tenet_simony_personal_gifts: "贈り物は[stress|E]を減らし、わずかな@spiritual_fulfillment_icon! [spiritual_fulfillment|E]を付与し、獲得する[opinion|E]を#P +25%#!増加させる"
- doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D 保持する[ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')][gold_i] [gold|e]ごとに、毎年Xの充足度を獲得する確率。確率は保持する[gold|E]の量に応じて上昇する#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 借金がある場合は充足度を失う#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 遺物の宝物を売却して[gold|E]を得る[interaction|E]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D 保持する[ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')][gold_i] [gold|e]ごとに、毎年Xの充足度を獲得する確率。確率は保持する[gold|E]の量に応じて上昇する#!"
+ doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 借金がある場合は充足度を失う#!"
+ doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 遺物の宝物を売却して[gold|E]を得る[interaction|E]#!"
  pam_simony_tenet_msg_title: "$tenet_simony_default_name$"
  pam_personal_syncretism_county_modifier: "習合主義の歓迎"
  pam_personal_syncretism_county_modifier_desc: "住民は君主個人の諸教習合の伝統を尊重し、その統治のもとで繁栄を享受している。"
@@ -1339,7 +1339,7 @@
  tenet_be_fruitful_and_multiply_fruitful_upbringing_devoted_desc: "$tenet_be_fruitful_and_multiply_fruitful_upbringing_desc$"
  tenet_be_fruitful_and_multiply_fruitful_upbringing_desc: "愛情に満ちた結びつきから生まれた子供は、両親の温もりと愛情を知り、優しく育てられることで健やかに成長する"
  doctrine_parameter_tenet_be_fruitful_and_multiply_health_boost_after_child: "誕生時と成人時：\n$BULLET_WITH_TAB$#V 子供#!に[GetModifier('tenet_be_fruitful_and_multiply_child_modifier').GetNameWithTooltip]が2年間付与される。\n$BULLET_WITH_TAB$#V 両親#!に[GetModifier('tenet_be_fruitful_and_multiply_parent_modifier').GetNameWithTooltip]が2年間付与される。"
- doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]の[GetBuildingType('pb_temple_01').GetName]は[settlement_size_baseline|E]を上昇させ、これを下回っている場合は[settlement_size_growth|E]を加速する"
+ doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]の[GetBuildingType('pb_temple_01').GetName]により[settlement_size|E]が拡大する"
  tenet_be_fruitful_and_multiply_child_modifier: "溺愛"
  tenet_be_fruitful_and_multiply_child_modifier_desc: "出産や繁栄に対する熱烈な崇敬により、信徒は皆、子どもやその親により配慮し、関心を持つようになる"
  tenet_be_fruitful_and_multiply_parent_modifier: "多産の賛辞"
@@ -1433,7 +1433,7 @@
  doctrine_parameter_tenet_miles_christi_white_peace_defender_bonus: "防衛側として、同じ[faith|E]間の[war|E]で[white_peace|E]を結ぶと、@piety_icon! [piety|E]および@legitimacy_icon! [legitimacy|E]をそれぞれ両軍の[title|E]ランクに応じて#P 100#!獲得し、@spiritual_fulfillment_icon! [spiritual_fulfillment|E]を#P 5#!得る"
  doctrine_parameter_tenet_miles_christi_combat_fulfillment: "自ら指揮して[battle|E]または[siege|E]に勝利すると、@spiritual_fulfillment_icon! [spiritual_fulfillment|E]を#P 3#!得る"
  doctrine_parameter_tenet_miles_christi_holy_weapon_blessing: "[holy_relic|E]である武器を携えて、別の[religion|E]との[battle|E]に勝利すると、最大#P 50#!勝まで、4回の祝福を通じてそれが強化される"
- # Philanthrōpia (Charity) tenet — default on Eastern Orthodox; reuses piety_from_gifts_active parameter
+ # Philanthrōpia (Charity) tenet, the default for Eastern Orthodox
  tenet_philanthropia_latin_name: "カリタス" # DO NOT TRANSLATE
  tenet_philanthropia_greek_name: "フィランスローピア" # DO NOT TRANSLATE
  tenet_philanthropia_default_name: "慈善活動"
@@ -1660,10 +1660,10 @@
  doctrine_parameter_tenet_miaphysitism_deceitful_penalty: "[GetTrait('deceitful').GetName( GetNullCharacter )]の[characters|E]：@piety_icon! [piety|E]獲得量が#N -10%#!、[clergy|E]の[opinion|E]が#N -10#!"
  doctrine_parameter_tenet_miaphysitism_open_confession: "あなたの[liege|E]があなたと同じ[faith|E]を信仰していない間、[piety_i]#P [EmptyScope.ScriptValue('minor_piety_gain')|0]#!の[piety|E]を毎年獲得する。"
  pam_miaphysitism_open_confession_toast_title: "$tenet_miaphysitism_default_name$"
- doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]の頻度が高まる" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [trait|E]「[GetTrait('loyal').GetName( GetNullCharacter )]」を持つ人物は追加のボーナスを得る#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 公会議での討論により追加のボーナスが付与される#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 公会議での討論により追加の個人ボーナスが付与される#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]の頻度が高まる"
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [trait|E]「[GetTrait('loyal').GetName( GetNullCharacter )]」を持つ人物は追加のボーナスを得る#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 公会議での討論により追加のボーナスが付与される#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 公会議での討論により追加の個人ボーナスが付与される#!"
  # Hesychasm tenet
  tenet_hesychasm_latin_name: "ヘシュカスムス" # DO NOT TRANSLATE
  tenet_hesychasm_greek_name: "ヘーシュカスモス" # DO NOT TRANSLATE
@@ -1698,7 +1698,7 @@
  tenet_anachoresis_default_historical_glossary: "[Glossary('アナコレシス','tenet_anachoresis_historical_desc')]"
  tenet_anachoresis_historical_desc: "アナコレシスは、ギリシャ語で「離脱」を意味する「#weak アナコレーシス#!」に由来し、社会を離れて荒野へ赴き、祈りと断食、そして悪魔の力との霊的な戦いに身を捧げる隠者たちの実践を意味する。この運動は3世紀のエジプトに始まり、伝統的には最初のキリスト教隠修士とみなされているテーベの聖パウロスが、250年頃、デキウス帝による迫害から逃れ、テーベ砂漠の洞窟へ退いたのを嚆矢とする。\n\n中世を通じて隠遁生活は広く行われた。彼らは修道院に付属する孤立した小部屋で暮らし、ハギオスコープと呼ばれる小窓から聖体を受けた。13世紀イングランドの『Ancrene Wisse』（アンクレン・ウィッセ）などの指導書には、男女双方の隠修士のための規則が定められていた。"
  doctrine_parameter_tenet_anachoresis_mystic_trait: "[trait|E]「[GetTrait('lifestyle_mystic').GetName( GetNullCharacter )]」を得る"
- doctrine_parameter_tenet_anachoresis_seclusion: "#D 近親者を観想の祈りのために半永久的な隠遁生活に入らせる決断をアンロックする#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_anachoresis_seclusion: "#D 近親者を観想の祈りのために半永久的な隠遁生活に入らせる決断をアンロックする#!"
  doctrine_parameter_tenet_anachoresis_meditation_bonus: "あなたの[capital|E]外で[decision|E]「[GetDecisionWithKey('meditate_in_seclusion_decision').GetName]」を選択することで@piety_icon! [piety|E]と@spiritual_fulfillment_icon! [spiritual_fulfillment|E]が#P 増加した#!"
  religious_decision.0211_anachoresis_tt: "#EMP あなたの[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]の[personal_tenet|E]のため：#!"
  doctrine_parameter_tenet_anachoresis_always_cave_hermit: "[GetCourtPositionType('cave_hermit_court_position').GetName()]の[court_position|E]をアンロックする"
@@ -1706,7 +1706,7 @@
  pam_anachoresis_meditation_toast: "あなたの[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]による効果：隠遁生活の中で瞑想することによるボーナス"
  doctrine_parameter_tenet_anachoresis_solitude_stress_reduction: "#D 一人で旅をする人物は、ストレスが減り、充足度を得る#!"
  pam_anachoresis_tenet_title: "$tenet_anachoresis_default_name$の[core_tenet|E]"
- # Mortification of the Flesh tenet #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL#TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ # Mortification of the Flesh tenet
  tenet_mortification_of_the_flesh_latin_name: "モルティフィカツィオ・カルニス" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_greek_name: "ネクローシス・テース・サルコス" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_default_name: "肉体の苦行"
@@ -1862,7 +1862,7 @@
  pam_cthonic_redoubts_hike_toast: "山岳のハイキングで敬虔点と霊的充足度を得る"
  pam_mystical_birthright_spiritual_leader_toast: "[child.GetShortUIName]は生まれながらに吉兆を宿す"
  pam_mystical_birthright_spiritual_leader_toast_tt: "[child.GetShortUIName]が[GetModifier('pam_mystical_birthright_spiritual_leader_modifier').GetNameWithTooltip]を得る"
- # Output keys of the pam_tenet_popularity_status custom loc: tier badge as shown in the faith view
+ # Tenet popularity badges in the faith view, from the pam_tenet_popularity_status custom loc
  pam_tenet_popularity_status_very_popular: "$tenet_popularity_tier_very_popular$$tenet_popularity_icon_very_popular$"
  pam_tenet_popularity_status_popular: "$tenet_popularity_tier_popular$$tenet_popularity_icon_popular$"
  pam_tenet_popularity_status_neutral: "$tenet_popularity_tier_neutral$$tenet_popularity_icon_neutral$"

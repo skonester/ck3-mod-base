@@ -1,5 +1,4 @@
 ﻿l_simp_chinese:
-
  TRADE_ROUTE_PROFIT_HISTORY_MONTH_TT: "#T $DATE$#!\n[gold_i]$GOLD|+=2$/月$CHANGE$$REASONS$"
  TRADE_ROUTE_PROFIT_HISTORY_CHANGE: "\n\n收入$INCOME_CHANGE$"
  TRADE_ROUTE_PROFIT_HISTORY_AXIS_ZERO: "0"
@@ -9,10 +8,9 @@
  TRADE_ROUTE_PROFIT_HISTORY_OWNER_CHANGED: "[Character.GetUIName]接管了这条路线"
  TRADE_ROUTE_PROFIT_HISTORY_TRADER_JOINED: "[Character.GetUIName]成为了这条路线的[trader|E]"
  TRADE_ROUTE_PROFIT_HISTORY_TRADER_LEFT: "[Character.GetUIName]不再是这条路线的[trader|E]"
- TRADE_ROUTE_PROFIT_HISTORY_SUSPENDED: "这条路线已暂停"
+ TRADE_ROUTE_PROFIT_HISTORY_SUSPENDED: "这条路线暂停了运营"
  TRADE_ROUTE_PROFIT_HISTORY_STOPPED_TRADING: "这条路线停止了贸易"
  TRADE_ROUTE_PROFIT_HISTORY_TRADING_AGAIN: "这条路线恢复了贸易"
-
  MSG_TRADE_ROUTE_INCOME_UP: "提高@gold_icon!#P $DELTA|3$#!"
  MSG_TRADE_ROUTE_INCOME_DOWN: "降低@gold_icon!#N $DELTA|3$#!"
  MSG_TRADE_ROUTE_CAUSE_ENTRY: "#indent_newline:4 $EFFECT_LIST_BULLET$$LINE$#!"
@@ -36,7 +34,10 @@
  MSG_TRADE_ROUTE_CAUSE_MONOPOLY_FAVORS_COMPLETE: "[TradeMarket.GetShortName|V]的[complete_monopoly|E]现在将你的竞争对手拒之门外"
  MSG_TRADE_ROUTE_CAUSE_MONOPOLY_FAVORS_CATEGORY: "对[TradeMarket.GetShortName|V]的[TradeGoodCategory.GetName|V]建立起[monopoly|E]后，你的竞争对手将被排挤出市场"
  MSG_TRADE_ROUTE_CAUSE_MONOPOLY_ENDED: "[TradeMarket.GetShortName|V]的[monopoly|E]已结束"
+ MSG_TRADE_ROUTE_CAUSE_MONOPOLY_DORMANT: "[TradeMarket.GetShortName|V]的[monopoly|E]进入休眠状态"
+ MSG_TRADE_ROUTE_CAUSE_MONOPOLY_REACTIVATED_FAVORS: "[TradeMarket.GetShortName|V]此前休眠的影响你的[monopoly|E]现在激活"
+ MSG_TRADE_ROUTE_CAUSE_MONOPOLY_REACTIVATED_EXCLUDES: "[TradeMarket.GetShortName|V]此前休眠的影响你的[monopoly|E]现在激活，阻止你获取其商品。"
  MSG_TRADE_ROUTE_CAUSE_LOCAL_PRODUCTION_ADDED: "[Title.GetDefinitiveName]的[BuildingType.GetName]提高了[TradeMarket.GetShortName|V]本地[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]的[production|E]"
  MSG_TRADE_ROUTE_CAUSE_LOCAL_PRODUCTION_REMOVED: "[Title.GetDefinitiveName]的[BuildingType.GetName]不再提高[TradeMarket.GetShortName|V]本地[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]的[production|E]"
- MSG_TRADE_ROUTE_CAUSE_LOCAL_NEED_ADDED: "[Title.GetDefinitiveName]的[BuildingType.GetName]现在消耗[TradeMarket.GetShortName|V]本地的[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]，可购买的数量减少"
- MSG_TRADE_ROUTE_CAUSE_LOCAL_NEED_REMOVED: "[Title.GetDefinitiveName]的[BuildingType.GetName]不再消耗[TradeMarket.GetShortName|V]本地的[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]，可购买的数量增加"
+ MSG_TRADE_ROUTE_CAUSE_LOCAL_NEED_ADDED: "[Title.GetDefinitiveName]的[BuildingType.GetName]现在消费[TradeMarket.GetShortName|V]本地的[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]，可购买的数量减少"
+ MSG_TRADE_ROUTE_CAUSE_LOCAL_NEED_REMOVED: "[Title.GetDefinitiveName]的[BuildingType.GetName]不再消费[TradeMarket.GetShortName|V]本地的[TradeGoodType.GetTextIcon][TradeGoodType.GetName|V]，可购买的数量增加"

@@ -970,7 +970,7 @@
  assimilate_local_traditions_decision: "让领地接纳当地传统"
  assimilate_local_traditions_decision_desc: "虽然冒险精神永远流淌在我们的血液中，我们也承认自己远离了寒冷的斯堪的纳维亚家园。本地传统很合适当地人，他们是自己土地的主人，他们的神明也很强大——我们尊重这一点。随着时间的推移，我们会成为他们。"
  assimilate_local_traditions_decision_confirm: "我们要适应"
- assimilate_local_traditions_decision_tooltip: "你自己和你的诺斯[vassals|E]转变为你[capital|E]的[culture|E]和[faith|E]"
+ assimilate_local_traditions_decision_tooltip: "你自己和你的诺斯[vassals|E]转变为你[capital|E]的[culture|E]和[rite|E]"
  every_norse_vassal: "所有与你同[culture|E]的[vassal|E]以及你的[close_family|E]"
  non_zealous_convert: "改信[new_faith.GetName]#weak （若非）#!"
  secede_from_empire_decision: "脱离[ROOT.Char.GetLiege.GetPrimaryTitle.GetNameNoTierNoTooltip]"

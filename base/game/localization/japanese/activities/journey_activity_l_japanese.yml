@@ -194,7 +194,7 @@
  increase_skill_chance_2: "終了時に一定確率で追加で[skill|E]ポイントが1増加：#P +2%#!"
  suggestive_alterations: "もう少し…際どいものを注文する。"
  suggestive_miniature_monument: "際どい雰囲気の[location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.CalcTriggeredNameNoTooltip(location.Self)]のミニチュア"
- suggestive_miniature_monument.desc: "[location.GetName]で購入したこの粘土のミニチュアは、[location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.CalcTriggeredName(location.Self)]を描いている。\n\n[location.GetHolding.GetSpecialBuildingType.GetDescription]男根のような塔と胸をあらわにしたミニチュアの人々は、おそらく元々の構図にはなかったものだろう。"
+ suggestive_miniature_monument.desc: "[location.GetName]で購入したこの粘土のミニチュアは、[location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.CalcTriggeredName(location.Self)]を描いている。\n\n[location.GetHolding.GetSpecialDistrictType.GetPrimaryBuildingType.GetDescription]男根のような塔と胸をあらわにしたミニチュアの人々は、おそらく元々の構図にはなかったものだろう。"
  bp3_journey.1100.t: "永遠の名"
  bp3_journey.1100.desc_intro: "歩き回っていると、[location.Custom('GetSpecialBuildingSurface')]にある印が刻まれていることに気付いた。\n\n"
  bp3_journey.1100.desc_name: "近くで見てみると、こう書いてある。#EMP 「[ancient_vandal.GetFullName]、ここにあり。私の名を見よ、そして私こそが[ancient_vandal.Custom('FormalComplimentAdjective')]であると知れ！」#!。ふむ、ここに刻んだ名前は、未来永劫、通りかかった人が興味本位で見ることができる。それならば…"

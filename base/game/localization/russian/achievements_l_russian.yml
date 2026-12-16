@@ -97,7 +97,7 @@
  ACHIEVEMENT_DESC_end_of_an_era_achievement: "Доиграйте до 1453 года"
  ACHIEVEMENT_DESC_turning_to_diamonds_achievement: "Достигните максимально возможного [Concept('stress_level', 'уровня стресса' )|E]"
  ACHIEVEMENT_DESC_reconquista_achievement: "Начав игру за иберийского христианина, обратите весь Пиренейский полуостров в христианство"
- ACHIEVEMENT_DESC_seven_holy_cities_achievement: "Играя за правителя-индуиста, одновременно владейте семью [Concept('holy_sites', 'святыми местами' )|E] индуизма"
+ ACHIEVEMENT_DESC_seven_holy_cities_achievement: "Играя за правителя-индуиста, одновременно владейте Варанаси, Айодхьей, Матхурой, Хардваром, Канчипурамом, Удджайини и Дваркой."
  ACHIEVEMENT_DESC_frankokratia_achievement: "Играя за француза-католика, [Concept( 'completely_control', 'полностью контролируйте' )|E] и владейте [Concept( 'kingdom', 'королевством' )|E] Фессалоники, не являясь Византией или её вассалом"
  ACHIEVEMENT_DESC_celebrity_achievement: "Достигните максимально возможного [Concept('prestige_level', 'уровня репутации' )|E]"
  ACHIEVEMENT_DESC_saint_achievement: "Достигните максимально возможного [Concept('piety_level', 'уровня набожности' )|E]"

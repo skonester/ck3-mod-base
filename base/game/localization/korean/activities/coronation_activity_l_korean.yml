@@ -353,7 +353,7 @@
  ## Provide for the Poor
  coronation_events.0110.desc.provide_for_the_poor_oath: "#emp \"[activity.GetHost.GetPrimaryTitle.GetNameNoTier]의 가난한 자들은 대지의 소금이며 세상의 빛이다. 그들은 모두의 이익을 위해 묵묵히 땀 흘린다. 나는 내 봉역의 가장 가난한 이들조차 존엄과 희망을 품을 수 있도록 보장할 것이다.\"#!"
  ## Repent
- coronation_events.0110.desc.repent_oath: "#emp \"무엇이 인간의 본성을 바꿀 수 있는가? 나의 의지만으로 충분할까? 다른 [activity.GetHost..GetFaith.GetAdherentNamePlural] 신자들, 그리고 [activity.GetHost.GetFaith.HighGodName](을)를 설득해 내가 진정 죄악을 뉘우친다는 것을 믿게 할 수 있을까? 어리석은 시도일지라도, 시도하지 않는 것이야말로 가장 큰 죄악일 것이다.\"#!"
+ coronation_events.0110.desc.repent_oath: "#emp \"무엇이 인간의 본성을 바꿀 수 있는가? 나의 의지만으로 충분할까? 다른 [activity.GetHost.GetFaith.GetAdherentNamePlural] 신자들, 그리고 [activity.GetHost.GetFaith.HighGodName](을)를 설득해 내가 진정 죄악을 뉘우친다는 것을 믿게 할 수 있을까? 어리석은 시도일지라도, 시도하지 않는 것이야말로 가장 큰 죄악일 것이다.\"#!"
  ## Other
  coronation_events.0110.desc.fallback_compassionate: "#emp \"나는 [activity.GetHost.GetPrimaryTitle.GetAdjective] 백성의 모든 정당한 법과 관습을 준수할 것을 맹세한다. 온화한 지혜로 다스리고, 자비로운 은총으로 판결할 것이다.\"#!"
  coronation_events.0110.desc.fallback_honorable: "#emp \"나는 [activity.GetHost.GetFaith.HighGodNamePossessive] [activity.GetHost.GetFaith.AltPriestTermPlural]들이 [activity.GetHost.GetPrimaryTitle.GetNameNoTier]에서 이루는 평화와 화합을 수호하고, 나의 명예를 걸고 백성의 자유와 권리를 지킬 것을 맹세한다.\"#!"

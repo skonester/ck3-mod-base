@@ -1,8 +1,8 @@
 ﻿l_english:
 
- # Secular Faith & Rite — ambient (yearly pool) events
+ # Secular Faith and Rite yearly events
 
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "A practice beyond your own [faith|E] has lodged itself in your thoughts, and you have gained [agnostic_knowledge|E] of the [pam_sf_seeded_tenet.GetBaseName] [core_tenet|E]."
 
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
@@ -26,7 +26,7 @@
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUIName|U] forced [CHARACTER.GetShortUIName] into a cloister, forcing [CHARACTER.GetHerHim] to take holy vows."
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUIName|U] forced [TARGET_CHARACTER.GetShortUIName] into a cloister, forcing [TARGET_CHARACTER.GetHerHim] to take holy vows."
 
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "reverend father"
  pam_my_liege_reverend_mother: "reverend mother"
  pam_my_liege_captain: "captain"
@@ -304,13 +304,13 @@
  pam_sf_carnal_art_2: "the Ascending River"
  pam_sf_carnal_art_3: "the Twining Vines"
  pam_sf_carnal_art_4: "the Pressed Embrace"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "the Splitting of the Bamboo"
  pam_sf_carnal_art_6: "the Mare's Trick"
  pam_sf_carnal_art_7: "the Lotus Unfolding"
  pam_sf_carnal_art_8: "the Wife of Indra"
  pam_sf_carnal_art_9: "the Rising Cobra"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "the Lovers' Knot"
  pam_sf_carnal_art_11: "the Rose and the Thorn"
  pam_sf_carnal_art_12: "the Troubadour's Secret"

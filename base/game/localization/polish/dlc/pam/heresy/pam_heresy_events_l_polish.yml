@@ -99,8 +99,7 @@
  ###################################################
  # Component 3 - Historical heresy outbreak        #
  ###################################################
- # First-fire titles for the named historical heresies use the iconic founder.
- # Resurgences and the always-anonymous heresies fall back on a generic title.
+ # A named heresy's first outbreak is titled after its founder, later ones get a generic title
  heresy_historical.0050.t.lollard.first: "Herezja Wycliffe’a"
  heresy_historical.0050.t.hussite.first: "Herezja Husa"
  heresy_historical.0050.t.joachimite.first: "Herezja Joachima"

@@ -111,7 +111,7 @@
  recipient_secondary_request_realm_priest_replacement_interaction: "候选人"
  request_realm_priest_replacement_ai_different_rite: "我的[Concept( 'realm_priest', actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName )|E]遵循不同的[rite|E]：$VALUE|=+0$"
  new_realm_priest_toast_title: "新[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]任命"
- # Toast for replacing the seat yourself instead of petitioning the Church (councillor_court_chaplain's on_fired_from_position)
+ # Toast when you replace your realm priest yourself instead of petitioning the Church
  pam_replaced_own_realm_priest_toast: "未经教会同意更换司铎"
  pam_replaced_own_realm_priest_catalyst_tt: "触发[the_christian_church|E]中的#italic “$catalyst_the_christian_church_requested_realm_priest_replacement_desc$'#![situation_catalyst|E]：\n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('major_plus_situation_catalyst_gain')|+0=]趋向[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]\n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('medium_situation_catalyst_gain')|+0=]趋向[GetSituationType('the_christian_church').GetPhaseType('reform_phase').GetName]"
  REQUEST_REALM_PRIEST_REPLACEMENT_NOTIFICATION: "我实在受够了我的宫廷司祭[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName]。为了[actor.GetPrimaryTitle.GetNameNoTier]的福祉，以及信仰，必须换了这个[actor.GetCouncillor( 'councillor_court_chaplain' ).GetWomanMan]！"
@@ -226,7 +226,7 @@
  appoint_cardinal_interaction_max_cardinals_tt: "你的[faith|E]必须少于70位[cardinals|E]"
  pam_interaction_clerical_gender_tt: "必须符合该[rite|E]的神职性别[doctrine|E]"
  request_court_chaplain_cardinalate_interaction: "为[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]请求枢机圣职"
- request_court_chaplain_cardinalate_interaction_desc: "向你的[GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]请愿，将[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V]擢升入[college_of_cardinals|E]。\n\n#help 仅有[cardinal|E]才有资格被选为下一任$game_concept_head_of_faith$，而一位因你而获得红帽的$game_concept_cardinal$，便是值得留住的枢机。#!\n\n#weak [actor.GetCouncillor( 'councillor_court_chaplain' ).GetSheHe|U]将拥有自己的$game_concept_cardinalate$，放弃在[council|E]中的席位，若你没有其他神职统治者傀儡，将成为你的[external_clerical_puppet|E]。#!"
+ request_court_chaplain_cardinalate_interaction_desc: "向你的[GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]请愿，将[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V]擢升入[college_of_cardinals|E]，使[actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]离开你的[court|E]，并成为你的[external_clerical_puppet|E]（若你尚未拥有的话）"
  request_court_chaplain_cardinalate_interaction_notification: "我的宫廷司祭，[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName]，以智慧和不懈的奉献照料着我领地上的灵魂。将[actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]擢升为枢机团一员——信仰再找不到更忠实的仆人了。"
  request_court_chaplain_cardinalate_interaction_toast: "枢机职已授予"
  request_court_chaplain_cardinalate_interaction_decline_toast: "[recipient.GetShortUINameNoTooltip]拒绝将你的[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]擢升入[college_of_cardinals|E]"
@@ -931,9 +931,7 @@
  demand_child_as_monk_ai_rival: "你是我的[rival|E]：$VALUE|=+0$"
  demand_child_as_monk_ai_priest_cloister: "你的[ecclesiastical_domicile_building|E]拥有[GetDomicileBuilding('cloister_01').GetName]：$VALUE|=+0$"
  INVITE_DEVOTED_TO_CLERICAL_LIEGE: "向[recipient.GetHerHis]的圣职[liege|E]宣誓：$VALUE|=+0$"
- # Hook extra-icon tooltips for interactions that show the hook icon. The base
- # game uses <key>_extra_icon: $hook_extra_icon$ for every hook-bearing send
- # option; the following keys were missing in vanilla loc.
+ # Interactions that show the hook icon need a <key>_extra_icon tooltip
  appoint_cardinal_interaction_extra_icon: "$hook_extra_icon$"
  demand_child_as_monk_interaction_extra_icon: "$hook_extra_icon$"
  ecclesiastic_grant_claim_interaction_extra_icon: "$hook_extra_icon$"

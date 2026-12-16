@@ -353,7 +353,7 @@
  ## Provide for the Poor
  coronation_events.0110.desc.provide_for_the_poor_oath: "#emp – Biedota zamieszkująca miejsce znane jako [activity.GetHost.GetPrimaryTitle.GetNameNoTier] jest solą tej ziemi, światłością świata. Haruje w ciszy dla dobra ogółu. Zadbam o to, by nawet najbiedniejsi w moim państwie mogli żyć z godnością i nadzieją.#!"
  ## Repent
- coronation_events.0110.desc.repent_oath: "#emp – Co może zmienić naturę człowieka? Czy wystarczy do tego siła woli? Czy [activity.GetHost..GetFaith.GetAdherentNamePlural|l] mi uwierzą? Czy mogę liczyć na zaufanie ze strony [activity.GetHost.GetFaith.HighGodNamePossessive], że naprawdę żałuję swoich grzechów? Być może głupotą jest próbować, ale najcięższym grzechem byłoby tego nie zrobić.#!"
+ coronation_events.0110.desc.repent_oath: "#emp – Co może zmienić naturę człowieka? Czy wystarczy do tego siła woli? Czy [activity.GetHost.GetFaith.GetAdherentNamePlural|l] mi uwierzą? Czy mogę liczyć na zaufanie ze strony [activity.GetHost.GetFaith.HighGodNamePossessive], że naprawdę żałuję swoich grzechów? Być może głupotą jest próbować, ale najcięższym grzechem byłoby tego nie zrobić.#!"
  ## Other
  coronation_events.0110.desc.fallback_compassionate: "#emp – Przysięgam, że będę przestrzegać wszystkich sprawiedliwych praw i obyczajów ludu miejsca znanego jako [activity.GetHost.GetPrimaryTitle.GetName], aby móc władać mądrze i sądzić litościwie.#!"
  coronation_events.0110.desc.fallback_honorable: "#emp – Przysięgam, że zachowam pokój i porządek, jaki wprowadzili w miejscu znanym jako [activity.GetHost.GetPrimaryTitle.GetNameNoTier] [activity.GetHost.GetFaith.AltPriestTermPlural|l] [activity.GetHost.GetFaith.HighGodNamePossessive], a honorem swym bronić będę praw i wolności mojego ludu.#!"

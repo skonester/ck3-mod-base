@@ -616,5 +616,6 @@
  gdp_republic_plaza_has_free_building_slot_desc: "[GetDistrictType('republic_great_plaza_district').GetName] – jest tu co najmniej #V 1#! wolne miejsce na budowę"
  gdp_is_planning_great_plaza_project_trigger_desc: "[great_project|E] w miejscu o nazwie [GetDistrictType('republic_great_plaza_district').GetName|l] #bold nie#! został jeszcze zaplanowany ani nie jest realizowany"
  great_plaza_contribution_desc: "[GetDistrictType('republic_great_plaza_district').GetName] – wkład"
- gdp_great_plaza_no_great_district_or_cathedral_tt: "Wybrana [barony|El] nie ma [Concept('great_district', 'wielkiej dzielnicy')|E] lub ma [Concept('grand_cathedral', 'wielką katedrę')|E] lub $building_type_mandala_capital_01$"
+ gdp_great_plaza_no_great_district_or_cathedral_tt: "Wybrana [barony|El] nie ma [Concept('great_district', 'wielkiej dzielnicy')|E] albo ma [Concept('grand_cathedral', 'wielką katedrę')|E] lub stołeczny kompleks świątynny"
  gdp_great_plaza_replaces_cathedral_warning_tt: "@warning_icon! #X [grand_cathedral|E] wybranej [Concept('barony', 'baronii')|E] zostaje zniszczona; zastępuje ją [GetDistrictType('republic_great_plaza_district').GetName|l]#!"
+ gdp_great_plaza_replaces_mandala_warning_tt: "@warning_icon! #X $building_type_mandala_capital_01$ w wybranej [Concept('barony', 'baronii')|E] zostaje zniszczony i zastępuje go [GetDistrictType('republic_great_plaza_district').GetName|l]#!"

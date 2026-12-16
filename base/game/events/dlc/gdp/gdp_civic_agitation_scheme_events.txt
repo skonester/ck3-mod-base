@@ -78,6 +78,14 @@ gdp_civic_agitation.0001 = {
 		exists = scope:target
 	}
 
+	immediate = {
+		# Set a temporary variable for players, to ensure we can create the faction correctly.
+		if = {
+			limit = { is_ai = no }
+			scope:target = { set_variable = gdp_civic_agitation_player_creation }
+		}
+	}
+
 	option = {
 		name = gdp_civic_agitation.0001.a
 
@@ -174,6 +182,10 @@ gdp_civic_agitation.0001 = {
 				}
 			}
 		}
+	}
+
+	after = {
+		scope:target ?= { remove_variable = gdp_civic_agitation_player_creation }
 	}
 }
 

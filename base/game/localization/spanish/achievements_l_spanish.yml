@@ -97,7 +97,7 @@
  ACHIEVEMENT_DESC_end_of_an_era_achievement: "Juega hasta 1453."
  ACHIEVEMENT_DESC_turning_to_diamonds_achievement: "Alcanza el máximo [stress_level|lE] posible."
  ACHIEVEMENT_DESC_reconquista_achievement: "Empieza como cristiano ibérico y convierte toda Iberia al cristianismo."
- ACHIEVEMENT_DESC_seven_holy_cities_achievement: "Como gobernante hindú, controla los siete [holy_sites|lE] hindúes a la vez."
+ ACHIEVEMENT_DESC_seven_holy_cities_achievement: "Como gobernante hindú, ten Varanasi, Ayodhya, Mathura, Haridwar, Kanchipuram, Ujjayini y Dwarka"
  ACHIEVEMENT_DESC_frankokratia_achievement: "Como francés católico, posee y [completely_controls|lE] el [kingdom|lE] de $k_thessalonika$ sin poseer ni ser vasallo del Imperio bizantino."
  ACHIEVEMENT_DESC_celebrity_achievement: "Alcanza el máximo [prestige_level|lE] posible."
  ACHIEVEMENT_DESC_saint_achievement: "Alcanza el máximo [piety_level|lE] posible."

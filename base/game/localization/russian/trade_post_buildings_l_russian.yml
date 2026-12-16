@@ -1,8 +1,4 @@
 ﻿l_russian:
- ##### Trade Post District #####
- trade_post_location_district: "Район торгового поста"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods_i][Concept('trade_goods', 'Товары')|E]\n$BULLET_WITH_TAB$@trade_market_icon![Concept('trade_market', 'Торговый рынок')|E]\n$BULLET_WITH_TAB$[gold_i][Concept('gold', 'Золото')|E]\n$BULLET_WITH_TAB$[alliance_i][Concept('alliance', 'Союз')|E]\n\n#low Открывает#!\n$BULLET_WITH_TAB$Позволяет @trade_route_icon!начинать [Concept('trade_routes', 'торговые пути')|E] с этого @trade_market_icon![Concept('trade_market', 'рынка')|E]"
- trade_post_location_district_desc_flavor: "Крупный торговый центр, где республики и состоятельные патриции предлагают и покупают товары и услуги."
  # Trade Office #
  building_type_pb_trade_office_01: "Торговая контора"
  building_type_pb_trade_office_01_desc: "Служащие торговой конторы регистрируют каждый груз, скрепляют печатями каждый договор и отправляют отчёты на родину с каждым отплывающим судном."

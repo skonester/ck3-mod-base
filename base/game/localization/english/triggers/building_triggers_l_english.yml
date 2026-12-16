@@ -25,6 +25,11 @@
  HAS_HOLDING_TYPE_TRIGGER_THIRD: "[PROVINCE.GetName] is a [HOLDING_TYPE.GetName] [holding|E]"
  NOT_HAS_HOLDING_TYPE_TRIGGER_THIRD: "[PROVINCE.GetName] is #bold not#! a [HOLDING_TYPE.GetName] [holding|E]"
 
+ can_hold_holding_type_first: "You can hold a [HOLDING_TYPE.GetName] [holding|E]"
+ not_can_hold_holding_type_first: "You can #bold not#! hold a [HOLDING_TYPE.GetName] [holding|E]"
+ can_hold_holding_type_third: "[CHARACTER.GetName] can hold a [HOLDING_TYPE.GetName] [holding|E]"
+ not_can_hold_holding_type_third: "[CHARACTER.GetName] can #bold not#! hold a [HOLDING_TYPE.GetName] [holding|E]"
+
  BUILDING_SLOTS_TRIGGER_GLOBAL:0 "Has $NUM|V$ building slots"
  NOT_BUILDING_SLOTS_TRIGGER_GLOBAL:0 "Does #bold not#! have $NUM|V$ building slots"
  BUILDING_SLOTS_TRIGGER_THIRD:0 "[PROVINCE.GetName] has $NUM|V$ building slots"

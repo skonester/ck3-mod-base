@@ -711,7 +711,7 @@
  ep2_wedding.1300.desc_dark_past: "„Rzeczy, które uczynił[Select_CString( spouse_2.IsFemale, 'a', 'e' )]m… Nikt nie pozwoli mi o nich zapomnieć."
  ep2_wedding.1300.desc_voice: "„Ja…” – robi pauzę, aby zebrać myśli. „Wszyscy mają mnie za pośmiewisko, śmieją mi się prosto w twarz, gdy tylko otwieram usta."
  ep2_wedding.1300.desc_lowborn: "„Jestem nisko urodzonym nikim. Nie pasuję do dworu. Czuję, że wszyscy się ze mnie śmieją."
- ep2_wedding.1300.desc_outro: "Dlaczego tak[Select_CString( ROOT.Char.IsFemale, 'a' wspaniała, 'i wspaniały' )] [ROOT.Char.GetTitleAsNameNoTooltip|l] jak ty, chciałby poślubić kogoś takiego jak ja?”"
+ ep2_wedding.1300.desc_outro: "Dlaczego tak[Select_CString( ROOT.Char.IsFemale, 'a wspaniała', 'i wspaniały' )] [ROOT.Char.GetTitleAsNameNoTooltip|l] jak ty, chciałby poślubić kogoś takiego jak ja?”"
  ep2_wedding.1300.followup.tt: "[spouse_2.GetShortUINameNotMe|U] zareaguje zgodnie ze swoją osobowością i może poczuć się uspokojon[Select_CString( spouse_2.IsFemale, 'a lub urażona', 'y lub urażony' )]"
  ep2_wedding.1300.followup.a: "[spouse_2.GetShortUINameNotMeNoTooltip|U] zostaje uspokojon[Select_CString( spouse_2.IsFemale, 'a', 'y' )], a [spouse_2.GetHerHis] troski zażegnane"
  ep2_wedding.1300.followup.b: "[spouse_2.GetShortUINameNotMeNoTooltip|U] akceptuje pragmatyzm zawarcia małżeństwa"

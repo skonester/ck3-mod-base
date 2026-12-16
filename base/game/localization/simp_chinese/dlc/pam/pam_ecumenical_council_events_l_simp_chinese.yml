@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "野心勃勃的[ec_conservatives|E]（#V [feature_conservatives_size_halved]#!）"
  ecumenical_council_events.0110.innovators_custom: "野心勃勃的[ec_innovators|E]（#V [feature_innovators_size]#!）"
  ecumenical_council_events.0110.innovators_custom_halved: "野心勃勃的[ec_innovators|E]（#V [feature_innovators_size_halved]#!）"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "牢骚满腹的灰发"
  ecumenical_council_events.0111.desc: "那些头发灰白的老者们转来转去，互相争吵。\n\n“我们看着会议一次次来了又走，每一次都出了错。相比于纠正那些歪路，看样子我们更想要变本加厉！”[lead_conservative.GetTitledFirstName]抱怨说。\n\n“你这老[lead_conservative.Custom('RegionalFarmAnimal')]！上次你也是这么说的，你就一直这么嚷嚷到进坟墓吧！”[lead_innovator.GetTitledFirstName]吼了回去。"
  ecumenical_council_events.0111.support: "这些变革将纠正历史遗留的错误！"

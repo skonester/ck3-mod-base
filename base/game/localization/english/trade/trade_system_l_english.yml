@@ -218,6 +218,9 @@
  trade_monopoly_created_against_you_toast_title: "Trade Monopoly Established"
  trade_monopoly_created_against_you_complete_toast_desc: "[monopoly_creator.GetShortUIName] has established a complete [trade_monopoly|E] over [monopolized_market.GetName]. Your trade routes can no longer trade there."
  trade_monopoly_created_against_you_category_toast_desc: "[monopoly_creator.GetShortUIName] has established a [trade_monopoly|E] on [monopolized_category.GetName] in [monopolized_market.GetName]. Your trade routes can no longer trade those goods there."
+ trade_monopoly_reactivated_against_you_toast_title: "Trade Monopoly Reactivated"
+ trade_monopoly_reactivated_against_you_complete_toast_desc: "[monopoly_holder.GetShortUINamePossessive|U] complete [trade_monopoly|E] over [monopolized_market.GetName] is no longer dormant. Your trade routes can no longer trade there."
+ trade_monopoly_reactivated_against_you_category_toast_desc: "[monopoly_holder.GetShortUINamePossessive|U] [trade_monopoly|E] on [monopolized_category.GetName] in [monopolized_market.GetName] is no longer dormant. Your trade routes can no longer trade those goods there."
  
  trade_good_alum_name: "alum"
  trade_good_amber_name: "amber"

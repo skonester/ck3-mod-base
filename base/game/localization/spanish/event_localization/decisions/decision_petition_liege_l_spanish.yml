@@ -114,7 +114,7 @@
  petition_liege_house_fief_desc: "Solicitar [ROOT.Char.GetLiege.Custom('ES_AlAla')] [ROOT.Char.GetLiege.GetTitledFirstName|l] que acepte que tu paso a [soryo|lE] no sea un [crime|lE]"
  petition_liege_house_fief_tooltip: "$petition_liege_decision_second_tooltip$"
  petition_liege_house_fief_tt: "Ya se te ha concedido este privilegio"
- petition_liege_decision_effects_house_fief: "[THIS.Char.GetLiege.GetFirstNameNotooltip] puede legalizar la [decision|lE] #TUT_KW Fundar feudo de la casa#!"
+ petition_liege_decision_effects_house_fief: "[THIS.Char.GetLiege.GetFirstNameNoTooltip] puede legalizar la [decision|lE] #TUT_KW Fundar feudo de la casa#!"
  petition_liege_house_fief_allowed: "La [decision|El] [GetDecisionWithKey('tgp_japan_establish_house_fief_decision').GetName|V] ya no se considera un [crime|El] [crime_i] durante #V 10 años#!\n[petition_liege.Custom('ES_ElLa')|U] [petition_liege.GetLiege.GetTitledFirstName|l] no podrá revocar tu nuevo feudo durante #V 10 años#!, a menos que seas [criminal|El]"
  #Wedding
  petition_liege_decision_option_wedding: "Matrimonio real\n#low Casarse con alguien de una [ceremonial_house|lEl]"

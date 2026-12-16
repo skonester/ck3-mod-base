@@ -1,6 +1,6 @@
 ﻿l_german:
  # Canonizing Saints
- # Christian faiths use Saint/Canonize wording; religions with an attested term for the venerated dead use it (Wali, Divus, Siddha, Kami - see pam_saint_custom_loc.txt); everything else uses Venerated Ancestor/Venerate (matches the vanilla saint trait and 20_pam_flavorization.txt). Three mechanisms: (1) scopeless keys pick the _saint/_va variant via SelectLocalization on the local player's religion, and the _va branch pulls its per-religion noun from a custom loc on GetPlayer; (2) scope-bearing keys whose only divergence is a single word/phrase swap just that fragment via a custom loc, keeping the sentence one key so its saved scopes stay live (called on the saint's scope where one exists, so gendered terms resolve); (3) clause-level scope-bearing keys (petition_sent, 0001.a.tt, 0002.desc, 0003.desc) keep the _saint/_va split and branch in script (triggered_desc), because their wording diverges across several phrases and they lean on multiple saved scopes a custom loc can't carry.
+ # Christian faiths canonize Saints, other faiths venerate their dead under their own term or as Venerated Ancestors
  # Canonize decision
  pam_canonize_saint_decision: "[GetPlayer.Custom('PamVenerateObjectTitle')|U] [GetPlayer.Custom('PamCanonizeVenerateVerb')|l]"
  pam_canonize_saint_decision_desc: "[SelectLocalization(ObjectsEqual(GetPlayer.GetFaith.GetReligion.GetName, GetReligionByKey('christianity_religion').GetName), 'pam_canonize_saint_decision_desc_saint', 'pam_canonize_saint_decision_desc_va')]"
@@ -16,14 +16,14 @@
  pam_canonize_saint_decision_canonize_tt: "Das ausgewählte dahingeschiedene Dynastieoberhaupt [GetPlayer.Custom('PamCanonizeVenerateVerb')|l], indem seine sterblichen Überreste [GetPlayer.Custom('PamConsecratedEnshrined')|l] werden"
  pam_canonize_saint_decision_choose_1_tt: "Die [Concept('ecclesiastical_domicile_building','Kathedrale')|E] in Eurem [realm|E] auswählen, wo die Weihe stattfinden soll"
  pam_canonize_saint_decision_choose_1_holy_site_tt: "Die [Concept('holy_site','heilige Stätte')|E] Eures [Concept('faith', 'Glaubens')|E] in Eurem [realm|EU], wo die Weihe stattfinden soll"
- # Clause-level split kept in script (triggered_desc): three phrases diverge and the sentence needs saint_candidate / consecration_province / petition_recipient, which a custom loc can't all carry.
+ # Split in script with triggered_desc, since a custom loc cannot carry all the saved scopes these need
  pam_canonize_saint_petition_sent_tt_saint: "Eine Petition, [saint_candidate.GetFirstName] als [Concept('canonized','Heiligen')|E], der in [consecration_province.GetName] geweiht werden soll, wird zwecks einer Genehmigung an [petition_recipient.GetTitledFirstName] geschickt"
  pam_canonize_saint_petition_sent_tt_va: "Eine Petition, [saint_candidate.GetFirstName] im Stand als [saint_candidate.Custom('PamVeneratedSaintOrAncestor')] zu ehren, auf dass seine Person in [consecration_province.GetName] [GetPlayer.Custom('PamConsecratedEnshrined')|l] werden möge, wird zwecks einer Genehmigung an [petition_recipient.GetTitledFirstName] geschickt"
- # Sentence stays a single key (saint_candidate / canonizer saved scopes stay live via custom_tooltip); only the canonize/venerate verb swaps, via the PamCanonizeVenerateVerb custom loc.
+ # Only the verb changes, through the PamCanonizeVenerateVerb custom loc
  pam_canonize_saint_hof_chance_tt: "Ausgehend von der Zahl tugendhafter [Concept('trait','traits')|E] von [saint_candidate.GetShortUIName] liegt die Wahrscheinlichkeit, dass [canonizer.GetFaith.GetReligiousHead.GetTitledFirstName] [saint_candidate.Custom('DE_PRO_PER_S_3P_A')] [GetPlayer.Custom('PamCanonizeVenerateVerb')], wie es die Petition erbittet, bei etwa #EMP [saint_candidate.MakeScope.ScriptValue('pam_hof_canonization_accept_chance')|0%]#!"
  pam_canonize_saint_hof_chance_cynical_tt: "Ausgehend von der Zahl tugendhafter [Concept('trait','traits')|E] von [saint_candidate.GetShortUIName], aber auch unter der Berücksichtigung des zynischen Wesens von [canonizer.GetFaith.GetReligiousHead.GetTitledFirstName], liegt die Wahrscheinlichkeit, dass [canonizer.Custom('DE_PRO_PER_S_3P_N')] [saint_candidate.Custom('DE_PRO_PER_S_3P_A')] [GetPlayer.Custom('PamCanonizeVenerateVerb')], wie es die Petition erbittet, bei etwa #EMP [saint_candidate.MakeScope.ScriptValue('pam_hof_canonization_accept_chance_cynical')|0%]#!"
  pam_canonize_saint_hof_chance_puppet_tt: "Da [canonizer.GetFaith.GetReligiousHead.GetTitledFirstName] Euch Rechenschaft schuldig ist, wird die Petition zur Heiligsprechung von [saint_candidate.GetShortUIName] #EMP sicher#! gewährt werden"
- # Custom-loc vocabulary fragments (Christian / per-religion / fallback), referenced only by pam_saint_custom_loc.txt. The surrounding sentences stay full keys so their saved scopes stay live. Terms match the saint flavorization (20_pam_flavorization.txt) and trait names.
+ # Word fragments for pam_saint_custom_loc.txt, matching the saint trait names
  pam_canonize_verb_christian: "heiligspricht"
  pam_canonize_verb_hellenism: "vergöttlichen"
  pam_canonize_verb_confucianism: "ehren"
@@ -41,7 +41,7 @@
  pam_saint_noun_taoism: "[Concept('canonized','Zhenren')|E]"
  pam_saint_noun_judaism: "[Concept('canonized','Zaddik')|E]"
  pam_saint_noun_other: "geehrter Ahn"
- # Every branch carries its own article (a/an varies per term) - the calling sentence must not add one.
+ # Each term has its own article, so the calling sentence must not add one
  pam_venerated_saint_christian: "ein Heiliger"
  pam_venerated_saint_christian_capitalized: "ein Heiliger"
  pam_venerated_saint_islam: "ein Wali"
@@ -66,7 +66,7 @@
  pam_blessed_ones_taoism: "die Zhenren"
  pam_blessed_ones_judaism: "die Zaddikim"
  pam_blessed_ones_other: "die geehrten Ahnen"
- # Plain bare noun for names/titles/possessives (no concept link, capitalized fallback), via PamSaintOrAncestorTitleNoun.
+ # Plain noun without a concept link for names and titles, used by PamSaintOrAncestorTitleNoun
  pam_saint_title_noun_christian: "Heiliger"
  pam_saint_title_noun_islam: "Wali"
  pam_saint_title_noun_hellenism: "Divus"
@@ -87,7 +87,7 @@
  pam_saint_title_noun_plural_taoism: "Zhenren"
  pam_saint_title_noun_plural_judaism: "Zaddikim"
  pam_saint_title_noun_plural_other: "Geehrte Ahnen"
- # Title-cased fallbacks for the name-context commands; the bespoke branches reuse the pam_venerated_saint_* fragments above.
+ # Title case fallbacks for names, the other branches reuse the pam_venerated_saint_* fragments above
  pam_venerated_saint_other_title: "ein Geehrter Ahn"
  pam_venerate_object_other: "ein Ahn"
  pam_consecrate_christian: "weihen"
@@ -109,7 +109,7 @@
  pam_choose_consecration_site_decision_tooltip: "Wählt aus, wo der ausgewählte besondere Mensch ([GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]) geweiht werden soll."
  pam_choose_consecration_site_decision_confirm: "Weihen"
  pam_choose_consecration_site_decision_select_tt: "Wählt eine Stätte aus, wo der besondere Mensch ([GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]) geweiht werden soll."
- # Shown on already-occupied sites in the picker (greyed) - one saint rests per site.
+ # Shown greyed out on sites that already hold a saint
  pam_choose_consecration_site_occupied_tt: "Kein anderer besonderer Mensch ([GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]) ruht an diesem Ort"
  # Extract relic decision
  pam_extract_relic_decision: "Eine Reliquie gewinnen"
@@ -187,13 +187,13 @@
  pam_saint_events.0006.a_va: "Wir danken."
  pam_saint_events.0006.a.tt: "[relic_artifact.GetName|U] wurde gewonnen und befindet sich nun in Eurer Obhut."
  pam_dulia_relic_dynasty_prestige_tt: "Durch den [tenet|E] [GetTenetType('tenet_dulia').GetName(GetPlayer.GetRite)]:"
- # Dulia: the faith-wide reward for a canonization, and the message that carries the news to every other ruler of the faith.
+ # Dulia reward for the whole faith after a canonization, and the message telling its other rulers
  pam_dulia_canonization_faith_bonus_tt: "Durch den [tenet|E] [GetTenetType('tenet_dulia').GetName(GetPlayer.GetRite)]: Jeder [ruler|E] Eures [Concept('faith', 'Glaubens')|E] erhält für #EMP 5#! Jahre: $pam_dulia_new_saint_modifier$"
  pam_dulia_new_saint_message_t: "[Select_CString(pam_new_saint.IsFemale, 'Eine neue Fürsprecherin', 'Ein neuer Fürsprecher')]"
  pam_dulia_new_saint_message_desc: "[pam_new_saint.GetTitledFirstName|U] wurde zu den Altären erhoben und die Gläubigen von [pam_new_saint.GetFaith.GetName] gewannen [Select_CString(pam_new_saint.IsFemale, 'eine Fürsprecherin', 'ein Fürsprecher')] vor Gott."
  # Relic benefit requirement (can_benefit on pam_saint_relic_template).
  pam_saint_relic_benefit_faith_tt: "Träger hat dieselbe [religion|E] wie [CHARACTER.GetShortUIName]"
- # Drawn-relic names (one relic type is never repeated per saint - see pam_name_saint_relic_effect) - Relic names and descriptions are faith-neutral ("Holy X of <name>"), so no Saint/Venerated-Ancestor split is needed here.
+ # Relic names suit every faith, so they need no Saint or Venerated Ancestor split
  pam_saint_relic_finger_name: "Heiliger Finger von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
  pam_saint_relic_tooth_name: "Heiliger Zahn von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
  pam_saint_relic_rib_name: "Heilige Rippe von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
@@ -229,7 +229,7 @@
  pam_saint_relic_commentary_name: "Erläuterung von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
  pam_saint_relic_tzitzit_name: "Zizit von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
  pam_saint_relic_relic_name: "Sakralreliquie von [relic_creator_saint.GetTitledFirstNameNoTooltip]"
- # Drawn-relic descriptions - one per type so the description always matches the name
+ # Relic descriptions, one for each relic type
  pam_saint_relic_finger_desc: "Ein elegantes Reliquiar verwahrt einen heiligen Finger, den man aus den gesegneten sterblichen Überresten von [relic_creator_saint.GetShortUINameNotMe] gewann."
  pam_saint_relic_tooth_desc: "Ein elegantes Reliquiar verwahrt einen heiligen Zahn, den man aus den gesegneten sterblichen Überresten von [relic_creator_saint.GetShortUINameNotMe] gewann."
  pam_saint_relic_rib_desc: "Ein elegantes Reliquiar verwahrt eine heilige Rippe, die man aus den gesegneten sterblichen Überresten von [relic_creator_saint.GetShortUINameNotMe] gewann."

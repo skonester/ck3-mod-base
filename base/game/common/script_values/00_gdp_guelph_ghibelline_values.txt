@@ -672,7 +672,7 @@ gg_precursor_phase_negative_score_factor = {
 			situation:guelph_ghibelline ?= { 
 				OR = {
 					situation_current_phase = in_nomine_domini
-					situation_current_phase = investiture_controversy
+					situation_current_phase = dictatus_papae
 				}
 			}
 		}

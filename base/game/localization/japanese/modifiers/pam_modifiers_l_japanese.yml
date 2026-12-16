@@ -1,5 +1,4 @@
 ﻿l_japanese:
- # TODO_PAM
  christian_fulfillment_level_0: "絶望"
  christian_fulfillment_level_1: "孤絶"
  christian_fulfillment_level_2: "苦悩"
@@ -126,7 +125,7 @@
  pam_khachkar_ancestral_county_custom_desc: "[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetTitledFirstNameNicknamed]のために、[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetHerHis]の[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom2('RelationToMeShort', SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_commissioner').Char)]によって建立された"
  pam_denied_new_pope_modifier: "新教皇を拒否"
  pam_denied_new_pope_modifier_desc: "この人物は新たに選出された教皇の承認を拒否した。"
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "聖別された名声"
  pam_dulia_relic_piety_per_dread_modifier: "殉教者の威光"
  pam_dulia_relic_piety_per_knight_modifier: "軍隊への祝福"
@@ -139,24 +138,24 @@
  pam_ecumenical_council_creed_arbiter_modifier_desc: "この人物は、公会議での議論が始まるよりも前に、信条の文言をめぐる論争を解決に導いた。"
  pam_ecumenical_council_primacy_upheld_modifier: "優位性の維持"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "この人物は公会議の席で、信仰の諸教会がどの権威の管轄下にあるのかと問われ、議長の座からその問いに決着をつけた。"
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "新たな仲介者"
  pam_dulia_new_saint_modifier_desc: "この人物は、最近の新たな聖人の宣言に触発されている。"
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "すべての総主教座を巡った者"
  pam_pilgrim_of_every_holy_site_modifier_desc: "この人物は、所属する宗派のすべての聖地を夜を徹して見守った。"
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "守られし絆"
  tenet_harmonious_society_five_bonds_modifier_desc: "君臣、父子、夫婦、長幼、朋友。この人物は、この五倫のうちの一つを正しく保っている。"
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "叙階の系譜"
  tenet_apostolic_succession_episcopate_modifier_desc: "この人物の宗派では、各司教は途切れることなく連なる歴代の司教たちによって叙任され、それが歴史に裏打ちされた正統性の源となっている。"
  modifier_definition_value_per_theocratic_vassal: "\t#weak [theocratic_vassal|E]1人につき増加（最大[EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')]）#!"
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "信徒の聖歌"
  tenet_divine_liturgy_choirs_modifier_desc: "この人物の教会では、何世代にもわたって変わることなく、同じ時刻に同じ言葉を歌っている。"
  modifier_definition_value_per_held_temple: "\t#weak 領有する[temple_holding|E]1つにつき増加（最大[EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')]）#!"
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "見事な司式"
  tenet_divine_liturgy_officiant_modifier_desc: "この人物は、自身の信仰における聖体礼儀を極めて真剣に受け止めている。"
  tenet_divine_liturgy_schola_cantorum_modifier: "スコラ・カントルム"
@@ -166,12 +165,12 @@
  tenet_polyamory_new_beloved_modifier: "新しい愛の輝き"
  tenet_polyamory_new_beloved_modifier_desc: "新たに意中の人ができ、この人物は天にも昇る心地でいる。"
  modifier_definition_value_per_chaplain_learning: "\t#weak [court_chaplain|E]の[learning|E]1ポイントにつき増加（最大[EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')]）#!"
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "残された償い"
  tenet_purgatory_sin_penalty_modifier_desc: "告解した罪は赦される。だが、その罪が招いた罰まで免れるわけではない。この世で果たさなかった償いは、来世で求められる。この人物がどちらを選んだのかは、信徒の目にも明らかである。"
  tenet_original_sin_sinners_insight_modifier: "罪人の知見"
  tenet_original_sin_sinners_insight_modifier_desc: "罪の重みを背負う者は、他人が隠す罪のありかをよく理解している。"
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "血を浴びしもの"
  pam_holy_weapon_1_artifact_modifier_desc: "この[holy_relic|E]は、その[faith|E]の敵との戦いに携えられ、勝利をもたらしてきた。今では、敬虔な者たちのあいだでも、その評判が広まりはじめている。"
  pam_holy_weapon_2_artifact_modifier: "戦で証されしもの"

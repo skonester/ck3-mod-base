@@ -128,7 +128,7 @@
  MOD_ARMY_TOUGHNESS_MULT: "부대 [toughness|E] "
  MOD_ARMY_PURSUIT_MULT: "부대 [pursuit|E] "
  MOD_ARMY_SCREEN_MULT: "부대 [screen|E] "
- MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "[district|E] [building|E] 공간"
+ MOD_BUILDING_SLOTS_FOR_HOST_DISTRICT_ADD: "이 [district|E]의 [building|E] 공간"
  MOD_MERCENARY_HIRE_COST_ADD: "[mercenary|E] 고용 비용"
  MOD_MERCENARY_HIRE_COST_MULT: "$MOD_MERCENARY_HIRE_COST_ADD$"
  MOD_MERCENARY_HIRE_TIME_MULT: "[mercenary|E] 고용 기간"

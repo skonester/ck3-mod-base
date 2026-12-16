@@ -1,5 +1,5 @@
 ﻿l_japanese:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
  study_scripture: "信仰の探究"
  study_scripture_action: "信仰の探究"
  study_scripture_desc: "[GetPlayer.GetFaith.ReligiousText]、我が宗派の教義、そしてその先にある神秘を学び究めよう。"
@@ -25,7 +25,7 @@
  study_scripture_outcome_scholarship: "$study_scripture_title$聖典への理解"
  study_scripture_outcome_mystery: "$study_scripture_title$神秘の片鱗"
  study_scripture_outcome_stress: "$study_scripture_title$骨の折れる学び"
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "我が足のともしび、我が道の光…"
  pam_ss_fragment_psalm_119_165: "御身の律法を愛する者に、大いなる平安あり…"
  pam_ss_fragment_proverbs_9_9: "知恵ある者に教えを授けよ…"

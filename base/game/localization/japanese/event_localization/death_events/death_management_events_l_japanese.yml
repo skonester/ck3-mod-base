@@ -255,7 +255,7 @@
  #Intro 1
  death_management.intro.witnessed: "[battle_death_location.GetNameNoTooltip]の[battle_death_location.GetTerrain.GetNameNoTooltip|l]を飲み込む混乱の真っ只中で、私は自分がどこにいるかを理解しようとする。"
  death_management.intro.war: "[battle_death_location.GetNameNoTooltip]の[battle_death_location.GetTerrain.GetNameNoTooltip|l]からのニュースが、ついに疲労困ぱいした使者の手に届く。"
- death_management.intro: "[battle_death_enemene.GetPrimaryTitle.GetNameNoTierNoTooltip]と[battle_death_leader.GetPrimaryTitle.GetNameNoTierNoTooltip]の対立には、評議会による[battle_death_location.GetNameNoTooltip]の戦況が知らされるまで、私はあまり興味を持っていなかった。"
+ death_management.intro: "[battle_death_enemy.GetPrimaryTitle.GetNameNoTierNoTooltip]と[battle_death_leader.GetPrimaryTitle.GetNameNoTierNoTooltip]の対立には、評議会による[battle_death_location.GetNameNoTooltip]の戦況が知らされるまで、私はあまり興味を持っていなかった。"
  #Intro 2
  death_management.intro.enemy: "私の前方で、[dead_character.GetFirstName]が敵に向かって突進する。\n\n"
  death_management.intro.friendly: "戦場の向こう側で、[dead_character.GetFirstName]が必死に戦っているのを見る。\n\n"
@@ -268,9 +268,9 @@
  death_management.intro.letter: "記事の中に、こういう内容があった。\n"
  #Death flavor
  death_management.death.witnessed.enemy: "私たちの[battle_death_leader.Custom('GetRandomEmployedMAA')]は、[dead_character.GetHerHim]を容赦なく追い詰めているが、[dead_character.GetSheHe]は、ほかの[dead_character.GetWomenMen]が[dead_character.GetHerHim]の周りでハエのように落ちていく中で、かなり消耗していることは明らかだ。"
- death_management.death.witnessed.friendly: "[battle_death_emone.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_emone.Custom('GetRandomEmployedMAA')]がゆっくりと[dead_character.GetHerHim]を包囲し、[dead_character.GetHerHis]の疲労は明らかだ。"
+ death_management.death.witnessed.friendly: "[battle_death_enemy.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_enemy.Custom('GetRandomEmployedMAA')]がゆっくりと[dead_character.GetHerHim]を包囲し、[dead_character.GetHerHis]の疲労は明らかだ。"
  death_management.death.war.enemy: "「#EMP [dead_character.GetTitledFirstName]は、[battle_death_leader.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_leader.Custom('GetRandomEmployedMAA')]に断固として抵抗し、殺されたことを確認する。"
- death_management.death.war.friendly: "「#EMP 私たちの勇敢な[dead_character.GetTitledFirstName]は、[battle_death_emone.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_emone.Custom('GetRandomEmployedMAA')]に対する攻撃を率いて殺された。"
+ death_management.death.war.friendly: "「#EMP 私たちの勇敢な[dead_character.GetTitledFirstName]は、[battle_death_enemy.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_enemy.Custom('GetRandomEmployedMAA')]に対する攻撃を率いて殺された。"
  death_management.death.uninvolved: "「#EMP [dead_character.GetTitledFirstName]は、[battle_death_leader.GetPrimaryTitle.GetAdjectiveNoTooltip] [battle_death_leader.Custom('GetRandomEmployedMAA')]に断固として抵抗し、殺されたことを確認する。"
  #Killer
  death_management.killer.witnessed.enemy: "一瞬のうちに、[battle_death_killer.GetLiege.GetTitledFirstName]の [battle_death_killer.GetTitledFirstName]、[battle_death_killer.GetLiege.Custom2('RelationToMe', SCOPE.sC('battle_death_killer'))]が、[battle_death_killer.GetHerHis] [battle_death_killer.Custom('signature_weapon')]を高く保持しながら突進し、[dead_character.GetFirstNameNoTooltip]の残った力を簡単に抑え、一撃で倒す。"

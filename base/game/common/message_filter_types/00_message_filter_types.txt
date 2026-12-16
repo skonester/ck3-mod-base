@@ -943,6 +943,14 @@ army_affects_trade = {
 	display = feed
 	group = war
 }
+merchant_company_looted = {
+	display = feed
+	group = battle
+}
+merchant_company_loot = {
+	display = feed
+	group = battle
+}
 
 voting_session = {
 	display = toast

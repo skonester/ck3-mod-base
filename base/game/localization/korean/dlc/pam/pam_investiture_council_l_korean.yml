@@ -5,13 +5,13 @@
  activity_investiture_council_province_desc: "이곳에서 서임권 공의회를 개최합니다."
  activity_investiture_council_host_desc: "성직자 서임 문제를 해결하기 위해 서임권 공의회를 소집합니다."
  activity_investiture_council_guest_desc: "서임권 공의회에 참석하여 성직자 서임 문제에 목소리를 보탭니다."
- # Travel plan name (engine looks up TRAVEL_NAME_FOR_<activity key>); without it the raw key showed on travellers.
+ # Travel plan name, looked up as TRAVEL_NAME_FOR_<activity key>
  TRAVEL_NAME_FOR_activity_investiture_council: "서임권 공의회를 향한 [Character.GetFirstNamePossessiveNoTooltip] 여정"
  # Reason shown on the guest invite-acceptance for the clergy summoned to the council.
  pam_investiture_council_summons_clergy_value: "서임권 공의회에 소환됨"
  pam_investiture_council_start_log_title: "서임권 공의회 개최"
  pam_investiture_council_start_log: "[CHARACTER.GetTitledFirstName](은)는 성직자 서임 문제에 결론을 내리기 위해 공의회를 개최함."
- # Conclusion-page log entries; their nested effect renders as the activity's "Effects from ..." section
+ # Conclusion page log entries, their effects show in the "Effects from ..." section
  pam_investiture_council_concluded_spiritual_log_title: "교회의 승리"
  pam_investiture_council_concluded_spiritual_log: "[CHARACTER.GetTitledFirstName](이)가 공의회의 결정을 선포: 오직 교회만이 성직자를 서임하며, 어떤 왕권도 그들을 해임할 수 없음."
  pam_investiture_council_concluded_temporal_log_title: "왕실의 승리"
@@ -24,7 +24,7 @@
  activity_window_character_secular_guest_arrived: "[activity_guest_short|E]\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_church_rep: "보수주의자\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_crown_rep: "혁신주의자\n[Character.GetShortUINameNoTooltip|U]"
- # The ruling as a single line under the conclusion page's "Effects from ..." readout
+ # The ruling as one line under "Effects from ..." on the conclusion page
  pam_investiture_resolution_spiritual_tt: "[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName] 성직 임명 [doctrine|E]를 [GetDoctrineType('doctrine_clerical_succession_spiritual_fixed_appointment').GetBaseName](으)로 교체함"
  pam_investiture_resolution_temporal_tt: "[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName] 성직 임명 [doctrine|E]를 [GetDoctrineType('doctrine_clerical_succession_spiritual_appointment').GetBaseName](으)로 교체함"
  # Activity phase names + descriptions
@@ -58,15 +58,15 @@
  pam_investiture_council_events.0033.c: "왕실 측에 표를 던지도록 매수해 보자."
  pam_investiture_council_events.0033.d: "왕실 측에 표를 던지도록 설득해 보자."
  pam_investiture_council_events.0033.e: "이 일에는 관여하지 말자."
- # Persuasion feedback toast: simple header, outcome in the tooltip (numbers coloured)
+ # Persuasion feedback toast, with the outcome in its tooltip
  pam_investiture_persuade_toast_title: "좌중의 반응"
  pam_investiture_persuade_toast_swayed_tt: "투표자 #P [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!명을 끌어들였음."
  pam_investiture_persuade_toast_backfired_tt: "설득 과정의 실책으로 투표자 #N [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!명이 돌아섰음."
- # Secular sway per-side availability (grays the option when there is no one left to win to that side)
+ # Greys out a sway option when nobody is left to win over to that side
  pam_investiture_persuade_target_spiritual_tt: "아직 교회 측을 지지하도록 설득할 수 있는 투표자가 있음"
  pam_investiture_persuade_target_temporal_tt: "아직 왕실 측을 지지하도록 설득할 수 있는 투표자가 있음"
- # Persuasion duel outcome tooltips (shared by 0032 clergy / 0033 secular). Side-specific (the key names the
- # destination camp) so both perspectives read naturally; only numbers coloured; counts must match the duel tiers.
+ # Persuasion duel outcome tooltips, shared by the clergy and secular events
+ # Vote counts must match the duel tiers
  pam_investiture_persuade_tt_great_innovator: "최대 #P 10#!명의 투표자를 설득해 교회 측으로 끌어들임"
  pam_investiture_persuade_tt_great_conservative: "최대 #P 10#!명의 투표자를 설득해 왕실 측으로 끌어들임"
  pam_investiture_persuade_tt_good_innovator: "최대 #P 5#!명의 투표자를 설득해 교회 측으로 끌어들임"
@@ -106,6 +106,6 @@
  pam_investiture_council_events.0050.desc.named: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName](은)는 막바지에 이르렀고, 공의회가 성직 임명 문제에 결론을 내릴 것이다.\n\n[investiture_nominee_host.GetTitledFirstName](이)가 공의회 개최를 맡는다. 교계 지도자로서 공의회에 참석해 결정 과정에서 의견을 밝혀야 하지만, 불참하더라도 결과는 전달받게 된다."
  pam_investiture_council_events.0050.desc: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName](은)는 막바지에 이르렀고, 공의회가 성직 임명 문제에 결론을 내려야 한다. 직접 주최하지 않으므로 교회의 고위 대주교가 대신 개최를 맡는다. 그래도 참석해 내 의견을 보탤 수 있다."
  pam_investiture_council_events.0050.a: "알겠다."
- # Deterministic backstop: the crisis lapses in the Church's favour if no council convenes
+ # If no council convenes, the crisis ends in the Church's favour
  pam_investiture_crisis_lapsed_toast: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetNameNoTooltip]의 종결"
  pam_investiture_crisis_lapsed_tt: "공의회가 소집되지 않아 [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName](은)는 교회 측에 유리하게 종결됨. 이제부터 성직자는 교회가 임명하며, 각자의 직위를 종신으로 유지함"

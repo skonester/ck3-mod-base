@@ -1,6 +1,5 @@
 ﻿l_japanese:
- # Character memories raised by the secular-faith flavor events.
- # Owner = the ruler who remembers; participant role names match the type definitions.
+ # Memories from the secular faith flavor events, owned by the ruler who remembers
  pam_sf_kings_touch_healing_memory: "触れただけで病人を癒した"
  pam_sf_kings_touch_healing_memory_desc: "重病を患っていた[healed_subject.GetTitledFirstName]に私が手を触れると、[healed_subject.GetSheHe]は回復した。"
  pam_sf_kings_touch_healing_memory_desc_second_perspective: "重病を患っていた[healed_subject.GetTitledFirstName]にあなたが手を触れると、[healed_subject.GetSheHe]は回復した。"

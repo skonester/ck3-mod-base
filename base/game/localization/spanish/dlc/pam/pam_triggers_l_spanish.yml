@@ -47,7 +47,7 @@
  uses_tenet_first_not: "El [Faith.GetName|l] #bold no#! sigue el [core_tenet|El] [TenetType.GetName( Rite.Self )]"
  uses_tenet_third_not: "$uses_tenet_first_not$"
  uses_tenet_global_not: "La [faith|El] #bold no#! sigue el [core_tenet|El] [TenetType.GetName( GetPlayer.GetRite )]"
- uses_doctrine_first: "El [Faith.GetName|l] sigue la [doctrine|El] [Faith_DOCTRINE.GetName(Faith.Self)|l]"
+ uses_doctrine_first: "El [Faith.GetName|l] sigue la [doctrine|El] [DoctrineType.GetDescriptiveName( Faith.Self )|l]"
  uses_doctrine_third: "$uses_doctrine_first$"
  uses_doctrine_global: "La [faith|El] sigue la [doctrine|El] [DoctrineType.GetDescriptiveName( GetPlayer.GetFaith )|l]"
  uses_doctrine_first_not: "El [Faith.GetName|l] #bold no#! sigue la [doctrine|El] [DoctrineType.GetDescriptiveName( Faith.Self )|l]"

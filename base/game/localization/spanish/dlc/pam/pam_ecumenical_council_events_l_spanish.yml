@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "[ec_conservatives|E] ambiciosos (#V [feature_conservatives_size_halved]#!)"
  ecumenical_council_events.0110.innovators_custom: "[ec_innovators|E] ambiciosos (#V [feature_innovators_size]#!)"
  ecumenical_council_events.0110.innovators_custom_halved: "[ec_innovators|E] ambiciosos (#V [feature_innovators_size_halved]#!)"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "Canosos gruñones"
  ecumenical_council_events.0111.desc: "[Select_CString(And(lead_conservative.IsFemale, lead_innovator.IsFemale), 'Ancianas canosas', 'Ancianos canosos')] les siguen dando vueltas a las discusiones.\n\n«Hemos visto concilios empezar y terminar y en todos se han cometido errores. En lugar de corregir esas tergiversaciones, ¡parece que queramos aprobar más!», refunfuña [lead_conservative.Custom('ES_ElLa')] [lead_conservative.GetTitledFirstName|l].\n\n«¡[lead_conservative.Custom('RegionalFarmAnimal')|U] fósil! ¡Ya dijiste lo mismo la última vez y seguirás refunfuñando igual cuando estés en la tumba!», vocifera a su vez [lead_innovator.Custom('ES_ElLa')] [lead_innovator.GetTitledFirstName|l]."
  ecumenical_council_events.0111.support: "¡Este cambio arreglará los errores antiguos!"

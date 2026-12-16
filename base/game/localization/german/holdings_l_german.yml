@@ -66,7 +66,7 @@
  HOLDING_CLICK_TOOLTIP: "#I Zum Auswählen klicken#!"
  HOLDING_TT_BARTER_GOODS: "#T Tauschwaren#!\nMeine Einnahmen: $VALUE|1V$"
  PROVINCE_SIZE_TOOLTIP_HEADER: "#T [Province.GetProvinceSizeName]#! #weak ([Province.GetProvinceSizeLevel]/[Province.GetMaxProvinceSize])#!\n#TS [settlement_size|E]: [Province.GetProvinceSizeValue|V0]/[Province.GetMaxProvinceSizeValue|V0]#!"
- PROVINCE_SIZE_TOOLTIP_VALUE: "Derzeitige [settlement_size|E]: [Province.GetProvinceSizeValue|0V]"
+ PROVINCE_SIZE_TOOLTIP_VALUE: "[Concept('settlement_size', 'Siedlungsgrößen')|E]-Fortschritt: [Province.GetProvinceSizeValue|0V]"
  PROVINCE_SIZE_BASELINE_HEADER: "Neigt zu: [ValueBreakdown.GetValue|L]"
  PROVINCE_SIZE_CHANGE_HEADER: "Monatliche Entwicklung: [ValueBreakdown.GetValue|L]"
  PROVINCE_SIZE_BASELINE_NAME: "[settlement_size_baseline|E]"

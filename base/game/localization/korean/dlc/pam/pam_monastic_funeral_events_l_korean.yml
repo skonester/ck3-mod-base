@@ -1,5 +1,5 @@
 ﻿l_korean:
- # Monastic funeral — the order's care when a funeral is held at one of its houses
+ # Monastic funeral held at one of the order's houses
  # Funeral planner province line (activity_funeral province_description / ai_will_select_province)
  activity_funeral_monastic: "#P +++ 수도원#!\n"
  pam_monastic_funeral.0001.t: "끝없는 기도"

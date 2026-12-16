@@ -705,6 +705,7 @@
  charter_revocation_refused: "Charter Revocation Refused"
  charter_destroyed_upon_imprisonment_tt: "[charter|E] will be destroyed upon [imprisonment|E]"
  granted_charter_reason: "[actor.GetShortUINamePossessive|U] valid [charter|E]: $VALUE|+=0$"
+ request_monopoly_outside_home_market_acceptance: "Outside [actor.GetShortUINamePossessive] home [trade_market|E]: $VALUE|=+0$"
  merchant_charter_abuse_forgery_detected: "@warning_icon! #X Your forgery is revealed#!"
  forgery_detected_title: "Forgery Detected"
  merchant_charter_forgeries_destroyed_tt: "Any forged [charter|E] [artifacts|E] from this [merchant_patron|E] are destroyed"
@@ -727,12 +728,12 @@
  commission_trade_route_interaction_extra_icon: "$strong_hook_extra_icon$"
  commission_trade_route_interaction_notification: "[actor.GetTitledFirstName] proposes a trade commission."
  commission_trade_route_interaction_notification_message: "I require goods for my realm and they say you are the right [recipient.GetWomanMan] for the job. Do this for me and you will be rewarded."
- commission_merchant_interaction_tt: "[commissioned_merchant.GetShortUIName|U] will create a [commission_route|E] bringing [target.GetNameWithIcon] to [trade_market.GetName] for #V 10 years#!"
- commission_merchant_cancel_warning_tt: "@alert_icon! #M If the [route|E] is cancelled, [merchant.GetShortUIName] will gain a [GetTrait('dealbreaker').GetName( GetNullCharacter )] [secret|E]#!"
+ commission_merchant_interaction_tt: "[commissioned_merchant.GetShortUIName|U] will create a [commission_route|E] bringing [target.GetNameWithIcon] to [trade_market.GetName]"
+ commission_merchant_cancel_warning_tt: "@alert_icon! #M If the [route|E] is cancelled within #V 10 years#!, [merchant.GetShortUIName] will gain a [GetTrait('dealbreaker').GetName( GetNullCharacter )] [secret|E]#!"
  commission_merchant_interaction_recipient_not_contracted_tt: "[recipient.GetTitledFirstName] does not already hold a [commission_route|E] from [actor.GetTitledFirstName]"
 
  msg_commission_merchant_signed.t: "Trade Commission Signed"
- msg_commission_merchant_signed.desc: "[merchant.GetTitledFirstName] will deliver the agreed-upon good to [commissioner.GetCapitalLocation.GetName] for the next #V 10 years#!"
+ msg_commission_merchant_signed.desc: "[merchant.GetTitledFirstName] will deliver the agreed-upon good to [commissioner.GetCapitalLocation.GetName]"
 
  gdp_commission_merchant_route_modifier: "Commission Trade Route"
  gdp_commission_merchant_route_modifier_desc: "A patron-funded commission route. While active, the route gains competitiveness, the merchant cannot move their domicile, and the route cannot be edited."

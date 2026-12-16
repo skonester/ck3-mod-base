@@ -654,21 +654,15 @@
 	}
 	1178.1.1 = {
 		province_size = 4
-		holding = tribal_holding
+		holding = castle_holding
 		districts = {
 			district = {
-				type = tribal_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {
 				type = millet_district
 				level = 3
-				buildings = {
-				}
-			}
-			district = {
-				type = tribal_economy_prestige_district
-				level = 2
 				buildings = {
 				}
 			}
@@ -737,17 +731,11 @@
 
 	}
 	1178.1.1 = {
-		holding = tribal_holding
+		holding = castle_holding
 		districts = {
 			district = {
-				type = tribal_holding_district
+				type = castle_holding_district
 				level = 2
-			}
-			district = {
-				type = tribal_military_district
-				level = 1
-				buildings = {
-				}
 			}
 		}
 
@@ -1390,10 +1378,10 @@
 
 	}
 	1178.1.1 = {
-		holding = tribal_holding
+		holding = castle_holding
 		districts = {
 			district = {
-				type = tribal_holding_district
+				type = castle_holding_district
 				level = 2
 			}
 			district = {

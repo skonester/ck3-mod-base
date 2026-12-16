@@ -1,5 +1,4 @@
 ﻿l_russian:
- # TODO_PAM
  christian_fulfillment_level_0: "Обречённость"
  christian_fulfillment_level_1: "Забвение"
  christian_fulfillment_level_2: "Тревоги"
@@ -126,7 +125,7 @@
  pam_khachkar_ancestral_county_custom_desc: "Воздвигнуто для правителя по имени [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetTitledFirstNameNicknamed], заказчик — [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetHerHis] [SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom2('RelationToMeShort', SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_commissioner').Char)]"
  pam_denied_new_pope_modifier: "Непризнание нового папы"
  pam_denied_new_pope_modifier_desc: "Этот персонаж отказался признать недавно избранного папу."
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "Освященное положение"
  pam_dulia_relic_piety_per_dread_modifier: "Аура мученика"
  pam_dulia_relic_piety_per_knight_modifier: "Благословение войска"
@@ -139,24 +138,24 @@
  pam_ecumenical_council_creed_arbiter_modifier_desc: "Этот персонаж разрешил спор о формулировке символа веры ещё до того, как Вселенский собор начал её обсуждение."
  pam_ecumenical_council_primacy_upheld_modifier: "Поддержание верховенства"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "Этого персонажа спросили на совете, кому должна подчиняться церковь, на что он дал свой чёткий и исчерпывающий ответ."
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "Новый посредник"
  pam_dulia_new_saint_modifier_desc: "Этот персонаж вдохновлён причислением другого человека к лику святых."
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "Паломник всех святынь"
  pam_pilgrim_of_every_holy_site_modifier_desc: "Этот персонаж посетил каждую святыню своей конфессии."
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "Сохранённые узы"
  tenet_harmonious_society_five_bonds_modifier_desc: "Правитель и подданный, родитель и дитя, муж и жена, старший и младший, друг и друг. Этот персонаж поддерживает одно из этих взаимоотношений в гармонии."
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "Апостольское преемство"
  tenet_apostolic_succession_episcopate_modifier_desc: "В конфессии этого персонажа епископы посвящаются в сан на основе непрерывной цепи прошлых епископов — древнего источника признанной власти."
  modifier_definition_value_per_theocratic_vassal: "\t#weak Увеличивается с каждым [Concept('theocratic_vassal', 'теократическим вассалом')|E] (максимум [EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')])#!"
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "Хоры верных"
  tenet_divine_liturgy_choirs_modifier_desc: "В церквях этого персонажа из поколения в поколение поют одни и те же слова в одно и то же время."
  modifier_definition_value_per_held_temple: "\t#weak Увеличивается с каждым [Concept('temple_holding', 'храмовым владением')|E] (максимум [EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')])#!"
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "Должные церемонии"
  tenet_divine_liturgy_officiant_modifier_desc: "Этот персонаж крайне серьёзно относится к божественной литургии своей конфессии."
  tenet_divine_liturgy_schola_cantorum_modifier: "Schola Cantorum"
@@ -166,12 +165,12 @@
  tenet_polyamory_new_beloved_modifier: "Светится от новой любви"
  tenet_polyamory_new_beloved_modifier_desc: "Этот персонаж витает в облаках от новой любви."
  modifier_definition_value_per_chaplain_learning: "\t#weak Увеличивается в зависимости от [Concept('learning', 'учености')|E] [Concept('court_chaplain', 'придворного капеллана')|E] (максимум [EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')])#!"
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "Долг наказания"
  tenet_purgatory_sin_penalty_modifier_desc: "Грех, в котором покаялись — это прощённый грех, но это не отменяет положенного наказания. То, что не уплачено в этой жизни, переходит в следующую, и верующие прекрасно видят, какой путь избрал этот персонаж."
  tenet_original_sin_sinners_insight_modifier: "Понимание греха"
  tenet_original_sin_sinners_insight_modifier_desc: "Тот, кто несёт в себе тяжесть греха, знает, где именно он скрывается в других."
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "Окропленная кровью"
  pam_holy_weapon_1_artifact_modifier_desc: "Эта [Concept('holy_relic', 'реликвия')|E] принесла победу в бою с врагами [Concept('faith', 'веры')|E]. Верующие начали подмечать это."
  pam_holy_weapon_2_artifact_modifier: "Прошедшая войну"

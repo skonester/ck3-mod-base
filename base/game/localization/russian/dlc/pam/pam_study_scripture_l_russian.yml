@@ -1,5 +1,5 @@
 ﻿l_russian:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
  study_scripture: "Религиозные штудии"
  study_scripture_action: "Религиозные изыскания"
  study_scripture_desc: "Я углублюсь в изучение священных текстов — чему учат [GetPlayer.GetFaith.ReligiousText] и доктрины моей веры, и какие тайны лежат за их пределами."
@@ -25,7 +25,7 @@
  study_scripture_outcome_scholarship: "$study_scripture_title$постижение текстов"
  study_scripture_outcome_mystery: "$study_scripture_title$взгляд за завесу тайн"
  study_scripture_outcome_stress: "$study_scripture_title$утомительная учёба"
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "Светильник ноге моей и свет стезе моей…"
  pam_ss_fragment_psalm_119_165: "Велик мир у любящих закон Твой…"
  pam_ss_fragment_proverbs_9_9: "Дай наставление мудрому…"

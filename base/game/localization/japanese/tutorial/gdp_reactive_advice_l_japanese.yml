@@ -46,7 +46,7 @@
  reactive_advice_construction_queue_reserve_desc: "[gold|E]やその他の資源を取っておきたい場合は、ここで保管できます。\n\n予備分は予約中の建設の開始には使われないため、緊急時のために備えておくことができます。"
  reactive_advice_construction_queue_summary: "$REACTIVE_ADVICE_CONSTRUCTION_QUEUE$"
  reactive_advice_construction_queue_summary_desc: "建設の予約について知っておくべきことは以上です。それでは、建設をお楽しみください！"
- # Profit Route Planner (auto-opens with the Route Planner, no important_action)
+ # Profit Route Planner advice, opens together with the Route Planner
  REACTIVE_ADVICE_TRADE_ROUTE_PLANNER: "交易路"
  reactive_advice_trade_route_planner: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"
  reactive_advice_trade_route_planner_intro: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"

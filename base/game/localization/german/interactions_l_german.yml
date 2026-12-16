@@ -2243,6 +2243,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP: "Handelsware auswählen"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP: "Handelskategorie auswählen"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "Bezirk auswählen"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "Handelsmonopol auswählen"
  debug_non_market_owners_can_only_commission_players: "Nicht-[market_owners|E] können nur Spieler [Concept('commission', 'beauftragen')|E]"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.GetShortUIName|U] handelt bereits mit dieser [good|E] auf diesem [market|E]"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.GetShortUIName|U] würde diese [good|E] nicht auf diesem [market|E] handeln: Entweder ist der Bedarf dort bereits gedeckt oder es gibt keinen [market|E] in Reichweite, der diese Ware liefern könnte"

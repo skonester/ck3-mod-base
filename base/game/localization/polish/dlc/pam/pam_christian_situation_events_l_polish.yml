@@ -132,6 +132,6 @@
  pam_the_christian_church.0064.desc.opening.self_mainline: "[schism_competitor_head.GetTitledFirstName] i ja ścieramy się w rozmowie."
  pam_the_christian_church.0064.desc.opening.self_competitor: "[schism_mainline_head.GetTitledFirstName] i ja ścieramy się w rozmowie."
  pam_the_christian_church.0064.desc.opening: "[schism_mainline_head.GetTitledFirstName] i [schism_competitor_head.GetTitledFirstName] ścierają się w rozmowie."
- pam_the_christian_church.0064.desc: "[schism_mainline_rite.GetAdherentNamePlural] i [schism_competitor_rite.GetAdherentNamePluralGetName|l] nie dojdą do porozumienia. Nie widzę na to żadnych szans.\n\n„[Glossary( 'Omne regnum divisum contra se desolabitur', 'MATTHEW_12_25_LATIN_GLOSS' )]” – ostrzeżenie z Pisma Świętego stało się wyrokiem. Komunia [christianity.GetAdjective|l] jeszcze nie została zerwana, ale rana się otworzy. Jej czas jest policzony."
+ pam_the_christian_church.0064.desc: "[schism_mainline_rite.GetAdherentNamePlural] i [schism_competitor_rite.GetAdherentNamePlural|l] nie dojdą do porozumienia. Nie widzę na to żadnych szans.\n\n„[Glossary( 'Omne regnum divisum contra se desolabitur', 'MATTHEW_12_25_LATIN_GLOSS' )]” – ostrzeżenie z Pisma Świętego stało się wyrokiem. Komunia [christianity.GetAdjective|l] jeszcze nie została zerwana, ale rana się otworzy. Jej czas jest policzony."
  pam_the_christian_church.0064.a: "Boże, nie opuszczaj nas."
  pam_the_christian_church.0064.a.tt: "Postęp wielkiej schizmy osiągnął swój próg"

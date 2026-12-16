@@ -385,7 +385,7 @@
  crime_indef_unmarried_illegitimate_child_desc: "a $crime_deceiver_desc$"
  crime_indef_disguised_usury_desc: "a $crime_deceiver_desc$"
 
-# Fragments for GetSecretCrimeConfessionIndef; each must read naturally after "confessed to".
+# Fragments for GetSecretCrimeConfessionIndef, each must read naturally after "confessed to"
  crime_confession_murder: "committing [GetSecretType('secret_murder').GetName|l]"
  crime_confession_murder_attempt: "an [GetSecretType('secret_murder_attempt').GetName|l]"
  crime_confession_deviant: "being a [GetSecretType('secret_deviant').GetName|l]"

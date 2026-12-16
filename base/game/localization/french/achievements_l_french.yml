@@ -97,7 +97,7 @@
  ACHIEVEMENT_DESC_end_of_an_era_achievement: "Jouez jusqu’en 1453"
  ACHIEVEMENT_DESC_turning_to_diamonds_achievement: "Atteignez le [stress_level|El] le plus élevé possible"
  ACHIEVEMENT_DESC_reconquista_achievement: "En commençant comme chrétien ibérique, convertissez toute la péninsule ibérique au christianisme"
- ACHIEVEMENT_DESC_seven_holy_cities_achievement: "En tant que dirigeant hindou, détenez les sept [holy_sites|El] hindous en même temps"
+ ACHIEVEMENT_DESC_seven_holy_cities_achievement: "En tant que dirigeant hindou, détenez Varanasi, Ayodhya, Mathura, Haridwar, Kanchipuram, Ujjayini et Dwarka"
  ACHIEVEMENT_DESC_frankokratia_achievement: "En tant que catholique français, détenez et [Concept( 'completely_control', 'contrôlez complètement' )|E] le [kingdom|El] de $k_thessalonika$ sans détenir ou être vassal de l’Empire byzantin"
  ACHIEVEMENT_DESC_celebrity_achievement: "Atteignez le [prestige_level|El] le plus élevé possible"
  ACHIEVEMENT_DESC_saint_achievement: "Atteignez le [piety_level|El] le plus élevé possible"

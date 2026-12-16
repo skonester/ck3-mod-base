@@ -110,7 +110,7 @@
  denga_plural: "Dengi"
  denga_gloss: "[Glossary('Denga', 'DENGA_GLOSS')]"
  denga_gloss_plural: "[Glossary('Dengi', 'DENGA_GLOSS')]"
- DENGA_GLOSS: "#bold Dengi#! waren die wichtigsten Münzen des späten 14. Jahrhunderts in Nordrussland und Moskau. Der Name ist wahrscheinlich mit dem türkischen [Glossar('Tanga', 'TANGA_GLOSS')] verwandt, hatte aber selten den gleichen hohen und beständigen Wert.\n\n#bold Denga#! oder #bold Dengi#! lebt im russischen Wort für „Geld“ auch heute noch weiter."
+ DENGA_GLOSS: "#bold Dengi#! waren die wichtigsten Münzen des späten 14. Jahrhunderts in Nordrussland und Moskau. Der Name ist wahrscheinlich mit dem türkischen [Glossary('Tanga', 'TANGA_GLOSS')] verwandt, hatte aber selten den gleichen hohen und beständigen Wert.\n\n#bold Denga#! oder #bold Dengi#! lebt im russischen Wort für „Geld“ auch heute noch weiter."
  maravedi: "Maravedí"
  maravedi_plural: "Maravedí"
  maravedi_gloss: "[Glossary('Maravedí', 'MARAVEDI_GLOSS')]"

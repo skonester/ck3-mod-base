@@ -71,7 +71,7 @@
  bp2_yearly.0601.desc.learning.shy: "スコラ学と神学に関するものだった。 話し方が穏やかで、何を言っているかほとんど聞き取れないほどだが、それでも[regent.GetSheHe]、偉人たちの作品の中に見出すことができる掟について、長々と講じた。"
  bp2_yearly.0601.desc.learning.gregarious: "スコラ学と神学に関するものだった。[regent.GetSheHe]は自分の好きな歴史家や哲学者、学問における新進気鋭の期待の星や話題の学説を列挙し、学問が支配者と被支配者にどのような利益をもたらすかを、熱く朗々と語った。"
  bp2_yearly.0601.desc.learning.fallback: "スコラ学と神学に関するものだった。無味乾燥な長談義で、歴史や哲学、遠く離れた国から来た妙なにおいのする学者たちについて話していたが、つまりは教養ある支配者が民を幸福にすることができるということを主張しているようだ。"
- bp2_yearly.0601.desc.child_reaction.disgust: "\n\n間違っていると思えてならない。[regentGetFirstNameNoTooltip]が目下の者をこんな風に扱うこと、そしてそれが#EMP 良い#!ことだと想像するのは、どこか恐ろしく感じる。"
+ bp2_yearly.0601.desc.child_reaction.disgust: "\n\n間違っていると思えてならない。[regent.GetFirstNameNoTooltip]が目下の者をこんな風に扱うこと、そしてそれが#EMP 良い#!ことだと想像するのは、どこか恐ろしく感じる。"
  bp2_yearly.0601.desc.child_reaction.admiration: "\n\n何か根本的に正しいと思わせられるところがある。[regent.GetFirstNameNoTooltip]は物事の真の秩序と、真に高貴なる者がいかに#EMP 振舞うべきか#!を理解している。"
  bp2_yearly.0601.desc.child_reaction.boredom: "\n\nこれについての[regent.GetFirstNamePossessiveNoTooltip]の見解には#EMP 全く#!興味がないというのに、長々と付き合わされている。私がひとりで[ROOT.Char.GetTitleAsNameNoTooltip]になったら、学ぶ時間は充分あるはずだ。"
  bp2_yearly.0601.option.skill: "専門的な詳細に注意を払う。"

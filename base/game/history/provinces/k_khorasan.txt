@@ -1037,7 +1037,7 @@
 ####b_biyar
 4024 = { #BIYAR
 
-	holding = castle_holding
+	holding = city_holding
 
 	867.1.1 = {
 		districts = {
@@ -1050,7 +1050,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 2
 			}
 			district = {
@@ -1066,10 +1066,10 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = city_holding_district
 				level = 3
 				buildings = {
-					castle_great_hall_2
+					city_town_watch_2
 				}
 			}
 			district = {
@@ -1086,7 +1086,7 @@
 ####b_bistum
 4025 = { #BISTUM
 
-	holding = castle_holding
+	holding = church_holding
 
 	867.1.1 = {
 		districts = {
@@ -1103,7 +1103,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 2
 			}
 			district = {
@@ -1123,10 +1123,10 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = castle_holding_district
+				type = temple_holding_district
 				level = 3
 				buildings = {
-					castle_larder_2
+					temple_hospices_2
 				}
 			}
 			district = {

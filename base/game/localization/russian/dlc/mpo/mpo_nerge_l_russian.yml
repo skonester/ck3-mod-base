@@ -1,6 +1,6 @@
 ﻿l_russian:
  hunt_type_nerge: "Нэргэ"
- hunt_type_nerge_desc: "$BULLET$ Охота на сотни животных с целью показать доблесть и силу\n$BULLET$ Прирост [legitimacy_i][Concept('legitimacy', 'легитимности')|E], [gold_i][Concept('gold', 'золота')|E], [dread_i][Concept('dread', 'ужаса')|E] и [prestige_i][Concept('prestige', 'престижа')|E] в зависимости от исхода\n$BULLET$ Можно получить [martial_i][Concept('martial', 'навык военного дела')|E], [command_modifier_i][Concept('command_traits', 'свойства командира')|E] или [Concept('trait_level_track_xp', 'опыт свойства')|E]\n$hunt_type_nerge_flavor$"
+ hunt_type_nerge_desc: "$BULLET$ Охота на сотни животных с целью показать доблесть и силу\n$BULLET$ Прирост [legitimacy_i][Concept('legitimacy', 'легитимности')|E], [gold_i][Concept('gold', 'золота')|E], [dread_i][Concept('dread', 'ужаса')|E] и [prestige_i][Concept('prestige', 'престижа')|E] в зависимости от исхода\n$BULLET$ Можно получить [martial_i][Concept('martial', 'навык военного дела')|E], [command_modifier_i][Concept('commander_traits', 'свойства командира')|E] или [Concept('trait_level_track_xp', 'опыт свойства')|E]\n$hunt_type_nerge_flavor$"
  hunt_type_nerge_flavor: "#weak Нэргэ — это большая охота, в ходе которой убивают сотни, а то и тысячи зверей. [GetPlayer.GetTitleAsNameNoTooltip] может воспользоваться случаем и впечатлить вассалов и данников свой силой#!"
  activity_window_character_master_of_chase: "Главный загонщик"
  activity_hunt_conclusion_nerge_desc_failed: "Провальная охота — позор для всех причастных."

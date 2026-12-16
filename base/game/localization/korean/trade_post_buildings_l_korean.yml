@@ -1,8 +1,4 @@
 ﻿l_korean:
- ##### Trade Post District #####
- trade_post_location_district: "무역 거점 지구"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods_i][trade_goods|E]\n$BULLET_WITH_TAB$@trade_market_icon![trade_market|E]\n$BULLET_WITH_TAB$[gold_i][gold|E]\n$BULLET_WITH_TAB$[alliance_i][alliance|E]\n\n#low 잠금 해제#!\n$BULLET_WITH_TAB$이 @trade_market_icon![trade_market|E]을 출발지로 하는 @trade_route_icon![trade_routes|E] 허용"
- trade_post_location_district_desc_flavor: "공화국과 부유한 도시 파트리키들이 상품과 서비스를 거래하는 대규모 교역 시설입니다."
  # Trade Office #
  building_type_pb_trade_office_01: "무역 사무소"
  building_type_pb_trade_office_01_desc: "서기들은 드나드는 화물을 빠짐없이 기록하고 계약서마다 인장을 찍습니다. 배가 출항할 때마다 본거지로 보고서도 보냅니다."

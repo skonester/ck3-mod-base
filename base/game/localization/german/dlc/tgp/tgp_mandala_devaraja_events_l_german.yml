@@ -23,7 +23,7 @@
  devaraja.0003.a: "Ha, gut gemacht! Gebt [guru_or_chaplain.Custom('DE_PRO_PER_S_3P_D')] [guru_or_chaplain.Custom('DE_PRO_POS_S_3P')]e Opfergabe."
  devaraja.0003.b: "Schlau! Aber ich belohne nur Einsatz."
  devaraja.0003.c: "Ich belohne keine Faulheit! Wachen, ergreift [guru_or_chaplain.Custom('DE_PRO_PER_S_3P_A')]!"
- devaraja.0003.d: "Ruft [guru_or_priest.GetFirstNameNoTooltip] wieder nach vorn: Ich werde #italic [guru_or_priest.Custom('DE_PRO_PER_S_3P_A')]#! nach dem #italic Dharma#! fragen."
+ devaraja.0003.d: "Ruft [guru_or_chaplain.GetFirstNameNoTooltip] wieder nach vorn: Ich werde #italic [guru_or_chaplain.Custom('DE_PRO_PER_S_3P_A')]#! nach dem #italic Dharma#! fragen."
  devaraja.0003.d.tt.success: "Ihr beeindruckt [guru_or_chaplain.GetFirstNameNoTooltip] und Eure Höflinge mit Eurem Wissen über das #italic Dharma#!"
  devaraja.0003.d.tt.failure: "Ihr blamiert Euch vor [guru_or_chaplain.GetFirstNameNoTooltip] und Euren Höflingen, weil Ihr kein Verständnis des #italic Dharma#! zeigen könnt"
  devaraja.0004.title: "Ich liebe Prozessionen"

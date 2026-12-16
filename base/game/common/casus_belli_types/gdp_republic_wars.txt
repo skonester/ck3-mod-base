@@ -852,10 +852,7 @@ trade_county_conquest_cb = {
 
 	allowed_against_character = {
 		scope:attacker = {
-			ALL_FALSE = {
-				top_liege = scope:defender.top_liege
-				liege = scope:defender
-			}
+			liege != scope:defender
 		}
 		scope:defender = {
 			any_sub_realm_county = {

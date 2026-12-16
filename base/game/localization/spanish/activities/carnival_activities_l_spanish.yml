@@ -22,7 +22,7 @@
  carnival_entertainment_extravagant: "Entretenimiento extravagante"
  carnival_entertainment_extravagant_desc: "$EFFECT_LIST_BULLET$ Gran ganancia de [popular_opinion|El]\n\n#weak Llena las plazas con artistas de todo el mundo para que la población quede entusiasmada con actuaciones exóticas de todo tipo.#!"
  go_incognito_intent: "Ir de incógnito"
- go_incognito_intent_desc: "Participa en el carnaval ocult[ROOT.Char.Custom('ES_XA')] con una máscara para mezclarte de forma anónima con la muchedumbre.\n#EMP #low Descubre [secrets|El] [secrets_i] y actúa bajo el velo del anonimato."
+ go_incognito_intent_desc: "Participa en el carnaval ocult[ROOT.Char.Custom('ES_XA')] con una máscara para mezclarte de forma anónima con la muchedumbre.\n#EMP #low Descubre [secrets|El] [secret_i] y actúa bajo el velo del anonimato."
  flaunt_wealth_intent: "Alarde de riqueza"
  flaunt_wealth_intent_desc: "Viste un disfraz llamativo y busca oportunidades para gastar dinero generosamente.\n#EMP #low Gana [prestige|El] [prestige_i] y [popular_opinion|El] [popular_opinion_i]."
  activity_carnival_host_an_a: "$host_activity_a$"

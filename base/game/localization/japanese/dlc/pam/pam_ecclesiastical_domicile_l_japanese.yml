@@ -178,7 +178,7 @@
  chancery_visitation_04_domicile_building: "$chancery_visitation_01_domicile_building$"
  cathedral_royal_nave_01_domicile_building: "王室の身廊"
  cathedral_royal_nave_02_domicile_building: "$cathedral_royal_nave_01_domicile_building$"
- cathedral_royal_nave_03_domicile_building: "$cathedral_royal_nave_01_domicilebuilding$"
+ cathedral_royal_nave_03_domicile_building: "$cathedral_royal_nave_01_domicile_building$"
  cathedral_royal_nave_04_domicile_building: "$cathedral_royal_nave_01_domicile_building$"
  guard_tower_provosts_hall_01_domicile_building: "衛兵隊長の広間"
  guard_tower_provosts_hall_02_domicile_building: "$guard_tower_provosts_hall_01_domicile_building$"

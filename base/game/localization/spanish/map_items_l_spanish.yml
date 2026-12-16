@@ -193,6 +193,7 @@
  sea_palk_bay: "Bahía de Palk"
  sea_gulf_martaban: "Golfo de Martaban"
  sea_andaman: "Mar de Andamán"
+ sea_indian_ocean_zone: "Océano Índico"
  #SEA ZONES EAST ASIA
  sea_pacific_ocean: "Océano Pacífico"
  sea_tungur_bay: "Bahía de Tungur"
@@ -222,7 +223,7 @@
  sea_kagoshima_bay: "Bahía de Kagoshima"
  sea_hyuga: "Mar de Hyuga"
  sea_tosa_bay: "Bahía de Tosa"
- sea_kumano: "Mar de Mumamo"
+ sea_kumano: "Mar de Kumano"
  sea_enshu: "Mar de Enshu"
  sea_suruga_bay: "Bahía de Suruga"
  sea_sendai_bay: "Bahía de Sendai"

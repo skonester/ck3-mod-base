@@ -449,7 +449,7 @@ farming_fields_2 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_2
 		inverted_prosperity_per_province_size_level = 0.005
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_rice
@@ -538,7 +538,7 @@ farming_fields_3 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_3
 		inverted_prosperity_per_province_size_level = 0.0075
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_rice
@@ -627,7 +627,7 @@ farming_fields_4 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_4
 		inverted_prosperity_per_province_size_level = 0.01
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_rice
@@ -715,7 +715,7 @@ farming_fields_5 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_5
 		inverted_prosperity_per_province_size_level = 0.0125
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_rice
@@ -893,7 +893,7 @@ communal_plantations_2 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_2
 		inverted_prosperity_per_province_size_level = 0.005
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_sugar
@@ -984,7 +984,7 @@ communal_plantations_3 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_3
 		inverted_prosperity_per_province_size_level = 0.0075
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_sugar
@@ -1075,7 +1075,7 @@ communal_plantations_4 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_4
 		inverted_prosperity_per_province_size_level = 0.01
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_sugar
@@ -1165,7 +1165,7 @@ communal_plantations_5 = {
 	province_modifier = {
 		monthly_agricultural_tax = poor_building_tax_tier_5
 		inverted_prosperity_per_province_size_level = 0.0125
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_sugar
@@ -1310,7 +1310,7 @@ communal_woodland_2 = {
 	province_modifier = {
 		monthly_woodland_tax = poor_building_tax_tier_2
 		inverted_prosperity_per_province_size_level = 0.005
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_wood
@@ -1370,7 +1370,7 @@ communal_woodland_3 = {
 	province_modifier = {
 		monthly_woodland_tax = poor_building_tax_tier_3
 		inverted_prosperity_per_province_size_level = 0.0075
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_wood
@@ -1430,7 +1430,7 @@ communal_woodland_4 = {
 	province_modifier = {
 		monthly_woodland_tax = poor_building_tax_tier_4
 		inverted_prosperity_per_province_size_level = 0.01
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_wood
@@ -1489,7 +1489,7 @@ communal_woodland_5 = {
 	province_modifier = {
 		monthly_woodland_tax = poor_building_tax_tier_5
 		inverted_prosperity_per_province_size_level = 0.0125
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_wood
@@ -1658,7 +1658,7 @@ pit_mining_2 = {
 	province_modifier = {
 		monthly_mining_tax = poor_building_tax_tier_2
 		inverted_prosperity_per_province_size_level = 0.005
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_iron
@@ -1762,7 +1762,7 @@ pit_mining_3 = {
 	province_modifier = {
 		monthly_mining_tax = poor_building_tax_tier_3
 		inverted_prosperity_per_province_size_level = 0.0075
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_iron
@@ -1866,7 +1866,7 @@ pit_mining_4 = {
 	province_modifier = {
 		monthly_mining_tax = poor_building_tax_tier_4
 		inverted_prosperity_per_province_size_level = 0.01
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_iron
@@ -1969,7 +1969,7 @@ pit_mining_5 = {
 	province_modifier = {
 		monthly_mining_tax = poor_building_tax_tier_5
 		inverted_prosperity_per_province_size_level = 0.0125
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_iron
@@ -3569,7 +3569,7 @@ blacksmiths_forge_5 = {
 
 # Communal Mill
 communal_mill_1 = {
-	type_icon = old_buildings/watermills.dds
+	type_icon = regular_buildings/communal_mill.dds
 	next_building = communal_mill_2
 	cost_gold = regular_building_cost_tier_1
 	construction_time = construction_time_6_months
@@ -4038,7 +4038,7 @@ roadside_inns_2 = {
 	}
 	show_disabled = yes
 	province_modifier = {
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 		monthly_civic_tax = normal_building_tax_tier_2
 		travel_danger = -4
 	}
@@ -4102,7 +4102,7 @@ roadside_inns_3 = {
 	}
 	show_disabled = yes
 	province_modifier = {
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 		monthly_civic_tax = normal_building_tax_tier_3
 		travel_danger = -6
 	}
@@ -4166,7 +4166,7 @@ roadside_inns_4 = {
 	}
 	show_disabled = yes
 	province_modifier = {
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 		monthly_civic_tax = normal_building_tax_tier_4
 		travel_danger = -8
 	}
@@ -4229,7 +4229,7 @@ roadside_inns_5 = {
 	}
 	show_disabled = yes
 	province_modifier = {
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 		monthly_civic_tax = normal_building_tax_tier_5
 		travel_danger = -10
 	}
@@ -4281,7 +4281,7 @@ roadside_inns_5 = {
 
 # Local Bailiff
 local_bailiffs_1 = {
-	type_icon = "regular_buildings/guild_halls.dds"
+	type_icon = "regular_buildings/baliffs_house.dds"
 	next_building = local_bailiffs_2
 	cost_gold = regular_building_cost_tier_1
 	construction_time = construction_time_6_months
@@ -4514,7 +4514,7 @@ local_bailiffs_5 = {
 
 # Village Granaries
 village_granaries_1 = {
-	type_icon = "resource_buildings/grain_buildings.dds"
+	type_icon = "regular_buildings/village_granaries.dds"
 	next_building = village_granaries_2
 	cost_gold = regular_building_cost_tier_1
 	construction_time = construction_time_6_months
@@ -4574,7 +4574,7 @@ village_granaries_2 = {
 	show_disabled = yes
 	province_modifier = {
 		agricultural_tax_mult = normal_building_tax_mult_tier_2
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_2
 	}
 	market_modifier = {
 		trade_category_cereals_sell_price_mult = price_village_building_need
@@ -4621,7 +4621,7 @@ village_granaries_3 = {
 	show_disabled = yes
 	province_modifier = {
 		agricultural_tax_mult = normal_building_tax_mult_tier_3
-		province_size_baseline_add = province_size_penalty_tier_1
+		province_size_baseline_add = province_size_penalty_tier_3
 	}
 	market_modifier = {
 		trade_category_cereals_sell_price_mult = price_village_building_need
@@ -4668,7 +4668,7 @@ village_granaries_4 = {
 	show_disabled = yes
 	province_modifier = {
 		agricultural_tax_mult = normal_building_tax_mult_tier_4
-		province_size_baseline_add = province_size_penalty_tier_2
+		province_size_baseline_add = province_size_penalty_tier_4
 	}
 	market_modifier = {
 		trade_category_cereals_sell_price_mult = price_village_building_need
@@ -4714,7 +4714,7 @@ village_granaries_5 = {
 	show_disabled = yes
 	province_modifier = {
 		agricultural_tax_mult = normal_building_tax_mult_tier_5
-		province_size_baseline_add = province_size_penalty_tier_3
+		province_size_baseline_add = province_size_penalty_tier_5
 	}
 	market_modifier = {
 		trade_category_cereals_sell_price_mult = price_village_building_need
@@ -5737,7 +5737,7 @@ caravanserai_1 = {
 	cost_gold = regular_building_cost_tier_1
 	construction_time = construction_time_6_months
 	can_construct_potential = {
-		culture = { has_cultural_parameter = caravaneers_caravanserai }
+		building_caravanserai_requirement_trigger = yes
 		barony.trade_market.trade_market_capital = barony
 	}
 	can_construct = {
@@ -5774,7 +5774,10 @@ caravanserai_1 = {
 		directive_to_build_economy_modifier = yes
 		ai_economical_building_preference_modifier = yes
 		ai_capital_preference_modifier = yes
-		ai_cultural_unlock_building_modifier = { PARAMETER = caravaneers_caravanserai }
+		modifier = {
+			add = ai_building_priority_medium
+			building_caravanserai_requirement_trigger = yes
+		}
 		ai_regular_new_building_modifier = yes
 	}
 }
@@ -5786,7 +5789,7 @@ caravanserai_2 = {
 	construction_time = construction_time_9_months
 	district_level_requirement = 2
 	can_construct_potential = {
-		culture = { has_cultural_parameter = caravaneers_caravanserai }
+		building_caravanserai_requirement_trigger = yes
 	}
 	can_construct = {
 	}
@@ -5824,7 +5827,10 @@ caravanserai_2 = {
 		directive_to_build_economy_modifier = yes
 		ai_economical_building_preference_modifier = yes
 		ai_capital_preference_modifier = yes
-		ai_cultural_unlock_building_modifier = { PARAMETER = caravaneers_caravanserai }
+		modifier = {
+			add = ai_building_priority_medium
+			building_caravanserai_requirement_trigger = yes
+		}
 		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
 	}
 }
@@ -5836,7 +5842,7 @@ caravanserai_3 = {
 	construction_time = construction_time_1_year
 	district_level_requirement = 3
 	can_construct_potential = {
-		culture = { has_cultural_parameter = caravaneers_caravanserai }
+		building_caravanserai_requirement_trigger = yes
 	}
 	can_construct = {
 	}
@@ -5874,7 +5880,10 @@ caravanserai_3 = {
 		directive_to_build_economy_modifier = yes
 		ai_economical_building_preference_modifier = yes
 		ai_capital_preference_modifier = yes
-		ai_cultural_unlock_building_modifier = { PARAMETER = caravaneers_caravanserai }
+		modifier = {
+			add = ai_building_priority_medium
+			building_caravanserai_requirement_trigger = yes
+		}
 		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
 	}
 }
@@ -5886,7 +5895,7 @@ caravanserai_4 = {
 	construction_time = construction_time_3_years
 	district_level_requirement = 4
 	can_construct_potential = {
-		culture = { has_cultural_parameter = caravaneers_caravanserai }
+		building_caravanserai_requirement_trigger = yes
 	}
 	can_construct = {
 	}
@@ -5924,7 +5933,10 @@ caravanserai_4 = {
 		directive_to_build_economy_modifier = yes
 		ai_economical_building_preference_modifier = yes
 		ai_capital_preference_modifier = yes
-		ai_cultural_unlock_building_modifier = { PARAMETER = caravaneers_caravanserai }
+		modifier = {
+			add = ai_building_priority_medium
+			building_caravanserai_requirement_trigger = yes
+		}
 		ai_regular_building_upgrade_modifier = { LEVEL = 4 }
 	}
 }
@@ -5935,7 +5947,7 @@ caravanserai_5 = {
 	construction_time = construction_time_5_years
 	district_level_requirement = 4
 	can_construct_potential = {
-		culture = { has_cultural_parameter = caravaneers_caravanserai }
+		building_caravanserai_requirement_trigger = yes
 	}
 	can_construct = {
 	}
@@ -5973,7 +5985,10 @@ caravanserai_5 = {
 		directive_to_build_economy_modifier = yes
 		ai_economical_building_preference_modifier = yes
 		ai_capital_preference_modifier = yes
-		ai_cultural_unlock_building_modifier = { PARAMETER = caravaneers_caravanserai }
+		modifier = {
+			add = ai_building_priority_medium
+			building_caravanserai_requirement_trigger = yes
+		}
 		ai_regular_building_upgrade_modifier = { LEVEL = 5 }
 	}
 }
@@ -6607,7 +6622,7 @@ village_militia_1 = {
 		}
 		reference = "village_militia_fyrdhouse_1"
 	}
-	type_icon = old_buildings/military_camps.dds
+	type_icon = regular_buildings/militia.dds
 	next_building = village_militia_2
 	cost_gold = regular_building_cost_tier_1
 	construction_time = construction_time_6_months

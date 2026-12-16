@@ -54,7 +54,7 @@ slay_beast_intent = {
 		}
 		if = {
 			limit = {
-				culture = { has_cultural_parameter = cannot_hunt }
+				allowed_to_hunt_trigger = no
 			}
 			add = -1000
 		}

@@ -43,7 +43,7 @@
  bp1_yearly.5602.a: "一度くらいあなたを役に立たせてやろう。"
  bp1_yearly.5602.b: "[ROOT.Char.GetFaith.HighGodName]はあなたの魂を、豚はあなたの頭を持つ！"
  bp1_yearly.5701.t: "遊びに行かない？"
- bp1_yearly.5701.desc: "[marriage_friend.GetFirstNamePossessive]と[marriage_friend.GetHerHis]の配偶者[friend_spouse.GetFirstName]の仲はとても良く、実りあるものだと確信しているが、仲が深まるにつれて、[marriage_friend.GetSheHe]は親友の私と過ごす時間が減ってきている。私が散歩など、ちょっとしたことで、[married_friend.GetHerHim]を外に連れ出そうとするたびに、[married_friend.GetSheHe]は夫婦の義務に縛られているのが見え隠れする。\n\n昔が懐かしい。"
+ bp1_yearly.5701.desc: "[married_friend.GetFirstNamePossessive]と[married_friend.GetHerHis]の配偶者[friend_spouse.GetFirstName]の仲はとても良く、実りあるものだと確信しているが、仲が深まるにつれて、[married_friend.GetSheHe]は親友の私と過ごす時間が減ってきている。私が散歩など、ちょっとしたことで、[married_friend.GetHerHim]を外に連れ出そうとするたびに、[married_friend.GetSheHe]は夫婦の義務に縛られているのが見え隠れする。\n\n昔が懐かしい。"
  bp1_yearly.5701.desc.ladsladslads: "2人であちこちを遊び回り、最高級の[ROOT.Char.Custom('RegionalDrink')]を吐くまで飲み、次の夜にまた同じように遊ぶ！"
  bp1_yearly.5701.desc.nodrinky: "地元の酔っぱらいが転んで恥をかいているのを眺めながら、楽しい夜を過ごした！"
  bp1_yearly.5701.desc.ending: "\n\n良い時代だった！あの不快な[friend_spouse.Custom2('InsultAdjective', ROOT.Char)][friend_spouse.GetFirstNameNoTooltip]が、昔のように遊ばせてくれない…"

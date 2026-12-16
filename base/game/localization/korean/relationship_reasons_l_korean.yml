@@ -411,7 +411,7 @@
  lover_random_9_corresponding: "[TARGET_CHARACTER.GetShortUIName|U](이)가 [CHARACTER.GetShortUINamePossessive] 도발적으로 드러난 발목에 저항하지 못함"
  lover_random_10: "[CHARACTER.GetShortUIName|U](이)가 [TARGET_CHARACTER.GetShortUINamePossessive] 우아한 머릿결에 푹 빠짐"
  lover_random_10_corresponding: "[TARGET_CHARACTER.GetShortUIName|U](이)가 [CHARACTER.GetShortUINamePossessive] 우아한 머릿결에 푹 빠짐"
- lover_feast_tumble: "[PROVINCE.GetName]에서 열린 [TARGET_CHARACTER_2.GetShortUINamePossessive] 연회에서 [CHARACTER.GetShortUIName|U](와)과 [TARGET_CHARACTER.GetShortUINamePossessive] 벌거벗고 뒹구는 열정이 공감대를 찾음"
+ lover_feast_tumble: "[PROVINCE.GetName]에서 열린 [TARGET_CHARACTER_2.GetShortUINamePossessive] 연회에서 [CHARACTER.GetShortUIName|U](와)과 [TARGET_CHARACTER.GetShortUIName](이)가 알몸으로 열정적인 순간을 함께 나눔"
  lover_feast_homosexual: "[PROVINCE.GetName]에서 열린 [CHARACTER.GetShortUINamePossessiveNoTooltip] 연회에서 [CHARACTER.GetShortUIName|U](와)과 [TARGET_CHARACTER.GetShortUINamePossessive] 시선이 서로 맞아 달콤한 순간을 보냄"
  lover_hunt_peasant: "[PROVINCE.GetName]에서 [CHARACTER.GetShortUIName|U](와)과 [TARGET_CHARACTER.GetShortUINamePossessive] 격정의 순간이 [CHARACTER.GetShortUINamePossessiveNoTooltip] 사냥 동료들의 눈을 피해 이루어짐"
  lover_hunters_tumble: "[PROVINCE.GetName]의 [PROVINCE.Custom('TerrainTypeProvince')]에서 벌어진 [TARGET_CHARACTER_2.GetShortUINamePossessive] 사냥에서 [CHARACTER.GetShortUIName|U](와)과 [TARGET_CHARACTER.GetShortUIName](이)가 열정적인 순간을 함께 나눔"

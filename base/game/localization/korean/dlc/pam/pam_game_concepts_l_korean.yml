@@ -20,7 +20,7 @@
  game_concept_external_ruler_puppets: "세속 영주 꼭두각시"
  game_concept_external_ruler_puppet_desc: "다른 [character|E]의 [puppet|E]면서, [clergy|E]가 아닌 [ruler|E]입니다. 이 꼭두각시를 통하면 [schemes|E] 또는 [imprisonment|E] 등을 활용해 다른 [realms|E]의 사안에 간섭할 수 있습니다.\n\n이 유형의 꼭두각시를 획득하려면 다음 조건 중 하나를 충족해야 합니다.\n\n$BULLET_WITH_TAB$#indent_newline:6 당신이 대상의 [clergy|E] [vassal|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('seducer').GetName( GetNullCharacter )] 특성 보유자이며 대상이 당신의 [lover|E]이거나, 대상의 지위가 [king|E] 이상인 경우 당신의 [soulmate|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('torturer').GetName( GetNullCharacter )] 특성 보유자이며 대상을 [dungeon|E]에 가둠#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('family_first').GetName( GetNullCharacter )] 특성 보유자이며 대상이 당신의 [close_family|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('diplomat').GetName( GetNullCharacter )] 특성 보유자이며 대상이 [independent_ruler|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('schemer').GetName( GetNullCharacter )] 특성 보유자이며 대상에 대한 @weak_hook_icon![hook|E]을 보유하거나, 대상의 지위가 [king|E] 이상인 경우 @unspent_strong_hook_icon![strong_hook|E]을 보유함#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [GetTrait('gallant').GetName( GetNullCharacter )] 특성 보유자이며 대상이 당신의 [spouse|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 [entrenched_regency|E]에서 대상의 [diarch|E]임#!\n$BULLET_WITH_TAB$#indent_newline:6 당신이 대상의 [head_of_faith|E], [challenger_hof|E] 또는 [head_of_rite|E]임#!"
  game_concept_ecumenical_council: "보편 공의회"
- # game_concept_ecumenical_council_i: "@ecumenical_council!" #TODO_PAM
+ # game_concept_ecumenical_council_i: "@ecumenical_council!"
  game_concept_ecumenical_council_desc: "$game_concept_ecumenical_council$는 기독교 세계 전역의 고위 [clergy|E]들이 교회의 미래를 정하고자 모이는 [activity|E]입니다.\n\n자리에 모인 고위 성직자들은 연이은 논쟁을 통해 분쟁의 대상인 [core_tenets|E]의 [tenet_status|E]를 정합니다. 해당 원리를 [permitted_tenet_status|E] 또는 [prohibited_tenet_status|E] 상태로 만들거나, [core_tenet_status|E]으로 승격시키기도 하며, [faith|E]의 [doctrines|E]를 정리합니다."
  game_concept_ecumenical_councils: "보편 공의회"
  game_concept_ecumenical_councils_desc: "$game_concept_ecumenical_council_desc$"
@@ -217,7 +217,6 @@
  game_concept_ecclesiastical_domicile_building_desc: "$game_concept_ecclesiastical_estate_building_desc$"
  game_concept_ecclesiastical_estate: "교회 장원"
  game_concept_ecclesiastical_estates: "교회 장원"
- #TODO_PAM_LK
  game_concept_ecclesiastical_estate_desc: "$game_concept_ecclesiastical_estate$ 또는 $game_concept_cathedral_complex$는 [clerical_title|E]에 딸린 [domicile|E]의 한 유형으로, [archbishop|E] 및 그 교구에서 사적으로 보유한 토지를 나타냅니다. [GetGovernment('ecclesiastical_government').GetName] 내 하위 [clergy|E]가 이러한 토지를 부여받으려면 거기에 해당하는 [title|E]를 획득해야 합니다.\n\n이곳에 [ecclesiastical_estate_buildings|E]을 건설해 소유주의 재산, [piety|E], [spiritual_fulfillment|E]을 확장할 수 있습니다. $game_concept_ecclesiastical_estate$의 위치는 변하지 않으며, 작위의 다음 [holder|E]에게 상속됩니다."
  game_concept_ecclesiastical_estate_building: "교회 장원 건물"
  game_concept_ecclesiastical_estate_buildings: "교회 장원 건물"

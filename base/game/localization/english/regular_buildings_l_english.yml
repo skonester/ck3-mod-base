@@ -38,7 +38,7 @@
  pb_entrepot_04: "$pb_entrepot$ IV"
 
  ### Fortification
- # Border Forts
+ # Forts
  building_type_pb_border_forts_01: "$border_forts_district$"
  building_type_pb_border_forts_01_desc: "$border_forts_district_desc_flavor$"
  pb_border_forts: "Forts"
@@ -261,7 +261,7 @@
  landing_sites_4: "$building_type_landing_sites$ IV"
  landing_sites_5: "$building_type_landing_sites$ V"
 
- ##### Border Forts Buildings #####
+ ##### Forts Buildings #####
  building_type_local_patrols: "Local Patrols"
  local_patrols_1: "$building_type_local_patrols$"
  local_patrols_2: "$building_type_local_patrols$ II"
@@ -307,7 +307,7 @@
 
  ##### Patrician District Buildings #####
  building_type_reception_suites: "Reception Suites"
- building_type_reception_suites_desc: "A patrician family's reception suites are the most costly rooms in the house, and the least lived in. They exist to be seen."
+ building_type_reception_suites_desc: "The reception suites consist of long halls and antechambers, richly decorated with colorful tapestries and glazed earthenware."
  building_type_reception_suites_1: "$building_type_reception_suites$"
  reception_suites_1: "$building_type_reception_suites$"
  reception_suites_1_desc: "$building_type_reception_suites_desc$"
@@ -335,7 +335,7 @@
  confectionaries_5_desc: "$building_type_confectionaries_desc$"
 
  building_type_wine_cellars: "Wine Cellars"
- building_type_wine_cellars_desc: "The deepest cellars in town lie beneath these patrician houses, stocked with wines from distant hills. A host's standing is judged by what is poured at their table."
+ building_type_wine_cellars_desc: "Well below street level, these cellars keep casks of wine cool for the patricians above."
  building_type_wine_cellars_1: "$building_type_wine_cellars$"
  wine_cellars_1: "$building_type_wine_cellars$"
  wine_cellars_1_desc: "$building_type_wine_cellars_desc$"
@@ -349,7 +349,7 @@
  wine_cellars_5_desc: "$building_type_wine_cellars_desc$"
 
  building_type_family_chapels: "Family Chapels"
- building_type_family_chapels_desc: "In these family chapels, prayers are said daily for the souls of the family's ancestors. The family pays well to be sure the prayers are never skipped."
+ building_type_family_chapels_desc: "This private chapel acts as both a place for prayer and a tomb for the family who endows it."
  building_type_family_chapels_1: "$building_type_family_chapels$"
  family_chapels_1: "$building_type_family_chapels$"
  family_chapels_1_desc: "$building_type_family_chapels_desc$"
@@ -377,7 +377,7 @@
  fine_tailors_5_desc: "$building_type_fine_tailors_desc$"
 
  building_type_confraternity_hall: "Confraternity Hall"
- building_type_confraternity_hall_desc: "The members of this confraternity swear to pay for each other's funerals and care for each other's widows. The dues are small, and the funerals are excellent."
+ building_type_confraternity_hall_desc: "The confraternity hall is a meeting place for the laymen of a brotherhood or society, in which they swear oaths and bury their members."
  building_type_confraternity_hall_1: "$building_type_confraternity_hall$"
  confraternity_hall_1: "$building_type_confraternity_hall$"
  confraternity_hall_1_desc: "$building_type_confraternity_hall_desc$"
@@ -391,7 +391,7 @@
  confraternity_hall_5_desc: "$building_type_confraternity_hall_desc$"
 
  building_type_patrician_audience_halls: "Patrician Audience Halls"
- building_type_patrician_audience_halls_desc: "Governors and noble houses receive petitioners in these audience halls, surrounded by gilded columns and deep silence. Nobody tells the petitioners to lower their voices. They simply do."
+ building_type_patrician_audience_halls_desc: "The audience hall consists of a long room with a raised seat, and is the formal place for the patrician to hear petitions."
  building_type_patrician_audience_halls_1: "$building_type_patrician_audience_halls$"
  patrician_audience_halls_1: "$building_type_patrician_audience_halls$"
  patrician_audience_halls_1_desc: "$building_type_patrician_audience_halls_desc$"
@@ -443,7 +443,7 @@
  garden_calligraphy_houses_5_desc: "$building_type_garden_calligraphy_houses_desc$"
 
  building_type_garden_complex: "Garden Complex"
- building_type_garden_complex_desc: "Shaded walks, still pools, and fruit trees fill this walled garden complex. It is meant to be a small taste of paradise, and its owners never let a guest forget it."
+ building_type_garden_complex_desc: "This walled garden complex of flower beds and pavilions is built around a central pool. The colors and shapes impress, while the trees provide shade from the sun."
  building_type_garden_complex_1: "$building_type_garden_complex$"
  garden_complex_1: "$building_type_garden_complex$"
  garden_complex_1_desc: "$building_type_garden_complex_desc$"
@@ -471,7 +471,7 @@
  writing_offices_5_desc: "$building_type_writing_offices_desc$"
 
  building_type_menageries: "Menageries"
- building_type_menageries_desc: "A patrician family with its own menagerie is a family that wants the whole city talking. Feeding a single lion costs more than feeding a household of servants."
+ building_type_menageries_desc: "The menagerie sits behind the townhouse, and is made up of a walled yard where exotic or ferocious animals are kept for entertainment."
  building_type_menageries_1: "$building_type_menageries$"
  menageries_1: "$building_type_menageries$"
  menageries_1_desc: "$building_type_menageries_desc$"
@@ -485,7 +485,7 @@
  menageries_5_desc: "$building_type_menageries_desc$"
 
  building_type_perfume_street: "Perfume Street"
- building_type_perfume_street_desc: "The perfumers of this street blend rosewater, musk, and costly resins into scents for the wealthy. In a city that smells like a city, perfume is a necessity."
+ building_type_perfume_street_desc: "The perfumers of this street blend flowers, herbs, resins, and even spices to create scents for the wealthy."
  building_type_perfume_street_1: "$building_type_perfume_street$"
  perfume_street_1: "$building_type_perfume_street$"
  perfume_street_1_desc: "$building_type_perfume_street_desc$"

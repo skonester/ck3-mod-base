@@ -970,7 +970,7 @@
  assimilate_local_traditions_decision: "Faire adopter au pays les traditions locales"
  assimilate_local_traditions_decision_desc: "Bien que nous aurons toujours le goût de l’aventure, nous savons que nous sommes loin de notre froide terre scandinave. Les traditions locales conviennent bien aux habitants, ils sont maîtres de leur terre et leurs dieux sont forts, et nous respectons cela. Avec le temps, nous deviendrons comme eux."
  assimilate_local_traditions_decision_confirm: "Nous allons nous adapter"
- assimilate_local_traditions_decision_tooltip: "Adoptez, vous et vos [vassals|El] nordiques, la [culture|El] et la [faith|El] de votre [capital|El]"
+ assimilate_local_traditions_decision_tooltip: "Adoptez, vous et vos [vassals|El] nordiques, la [culture|El] et le [rite|El] de votre [capital|El]"
  every_norse_vassal: "Tout [vassal|El] de votre [culture|El], ainsi que sa [close_family|El]"
  non_zealous_convert: "Se convertit à la foi [new_faith.GetAdjective]"
  secede_from_empire_decision: "Faire sécession"

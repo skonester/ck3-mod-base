@@ -1,6 +1,5 @@
 ﻿l_simp_chinese:
- # Character memories raised by the secular-faith flavor events.
- # Owner = the ruler who remembers; participant role names match the type definitions.
+ # Memories from the secular faith flavor events, owned by the ruler who remembers
  pam_sf_kings_touch_healing_memory: "通过触碰治愈病人"
  pam_sf_kings_touch_healing_memory_desc: "我将手放在病重的[healed_subject.GetTitledFirstName]身上，[healed_subject.GetSheHe]康复了。"
  pam_sf_kings_touch_healing_memory_desc_second_perspective: "你将手放在病重的[healed_subject.GetTitledFirstName]身上，[healed_subject.GetSheHe]康复了。"

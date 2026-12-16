@@ -1688,7 +1688,7 @@
 				type = ceramics_district
 				level = 3
 				buildings = {
-					beehives_1
+					local_hemp_1
 				}
 			}
 		}
@@ -1717,7 +1717,7 @@
 				type = ceramics_district
 				level = 4
 				buildings = {
-					beehives_1
+					local_hemp_1
 				}
 			}
 			district = {
@@ -1791,7 +1791,7 @@
 				type = ceramics_district
 				level = 6
 				buildings = {
-					beehives_2
+					local_hemp_2
 				}
 			}
 			district = {

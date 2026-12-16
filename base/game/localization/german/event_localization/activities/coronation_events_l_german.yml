@@ -99,7 +99,7 @@
  ach_coronation.0011.c.paranoid: "Ich #EMP WUSSTE#! es! Nehmt diese Verräter fest!"
  ach_coronation.0011.c.wrathful: "Wie könnt Ihr es wagen? Haltet Ihr mich für [Select_CString(ROOT.Char.IsFemale, 'eine Närrin', 'einen Narren')]? Wachen!"
  ach_coronation.0011.d: "Ich werde [plotter.Custom('DE_PRO_PER_S_3P_A')] im Auge behalten müssen …"
- ach_coronation.0011.scheme.plotter.toast: "„[ongoing_scheme.GetSchemeType.GetTypeNameNoTooltip]“-[scheme|E] von [plotter.GetTitledFirstName] gegen [hostile_scheme.GetTargetCharacter.GetFirstName] wird offenbart!"
+ ach_coronation.0011.scheme.plotter.toast: "„[hostile_scheme.GetSchemeType.GetTypeNameNoTooltip]“-[scheme|E] von [plotter.GetTitledFirstName] gegen [hostile_scheme.GetTargetCharacter.GetFirstName] wird offenbart!"
  ach_coronation.0011.scheme.coward.toast: "„[coward_scheme.GetSchemeType.GetTypeNameNoTooltip]“-[scheme|E] von [coward.GetTitledFirstName] gegen [coward_scheme.GetTargetCharacter.GetFirstName] wird offenbart!"
  ach_coronation.0011.secret.coward.toast: "Ihr erfahrt das „[revealed_secret.GetName]“-[secret|E] von [coward.GetTitledFirstName]"
  ach_coronation.0011.coward.success: "[coward.Custom('DE_PRO_PER_S_3P_N')|U] knickt binnen weniger Wimpernschläge ein"

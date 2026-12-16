@@ -39,10 +39,13 @@ on_player_select_destiny_setup = {
 						limit = { has_pam_dlc_trigger = no }
 						NOT = { government_has_flag = government_is_theocracy }
 					}
-					# Republic governments are only playable with GDP
+					# Republic and merchant governments are only playable with GDP
 					trigger_if = {
 						limit = { has_gdp_dlc_trigger = no }
-						NOT = { government_has_flag = government_is_republic }
+						NOR = {
+							government_has_flag = government_is_republic
+							government_has_flag = government_is_merchant
+						}
 					}
 					trigger_if = {
 						limit = {
@@ -72,6 +75,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					NOT = { has_trait = incapable }
 					trigger_if = {
@@ -80,7 +84,10 @@ on_player_select_destiny_setup = {
 					}
 					trigger_if = {
 						limit = { has_gdp_dlc_trigger = no }
-						NOT = { government_has_flag = government_is_republic }
+						NOR = {
+							government_has_flag = government_is_republic
+							government_has_flag = government_is_merchant
+						}
 					}
 					highest_held_title_tier >= tier_county
 					primary_title = {
@@ -101,6 +108,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 150
 				}
@@ -111,6 +119,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 150
 				}
@@ -128,6 +137,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 500
 				}
@@ -138,6 +148,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 500
 				}
@@ -184,6 +195,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					is_adult = yes
 					character_difficulty_value <= 300
@@ -200,6 +212,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					is_adult = yes
 					character_difficulty_value <= 300
@@ -226,6 +239,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 300
 					character_difficulty_value > 150
@@ -241,6 +255,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 300
 					character_difficulty_value > 150
@@ -263,6 +278,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					is_adult = yes
 					character_difficulty_value <= 300
@@ -278,6 +294,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					is_adult = yes
 					character_difficulty_value <= 300
@@ -300,6 +317,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 300
 					NAND = {
@@ -314,6 +332,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 300
 					NAND = {
@@ -336,6 +355,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 500
 					NAND = {
@@ -351,6 +371,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 300
 					NAND = {
@@ -372,6 +393,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 500
 					NAND = {
@@ -386,6 +408,7 @@ on_player_select_destiny_setup = {
 					OR = {
 						is_landed = yes
 						pam_landless_playable_cleric_trigger = yes
+						gdp_is_merchant_or_unlanded_patrician_trigger = yes
 					}
 					character_difficulty_value <= 500
 					NAND = {
@@ -415,12 +438,14 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					trigger_else = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					character_difficulty_value <= 500
@@ -484,12 +509,14 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					trigger_else = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					character_difficulty_value <= 500
@@ -537,10 +564,14 @@ on_player_select_destiny_setup = {
 								is_adult = yes
 							}
 							government_has_flag = government_is_landless_adventurer
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					trigger_else = {
-						is_landed = yes
+						OR = {
+							is_landed = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
+						}
 					}
 				}
 			}
@@ -560,10 +591,14 @@ on_player_select_destiny_setup = {
 								is_adult = yes
 							}
 							government_has_flag = government_is_landless_adventurer
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					trigger_else = {
-						is_landed = yes
+						OR = {
+							is_landed = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
+						}
 					}
 				}
 				order_by = {
@@ -627,6 +662,7 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					weight = {
@@ -650,6 +686,7 @@ on_player_select_destiny_setup = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 					}
 					weight = {
@@ -685,6 +722,7 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						OR = {
 							is_child_of = root
@@ -713,6 +751,7 @@ on_player_select_destiny_setup = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						OR = {
 							is_child_of = root
@@ -753,6 +792,7 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						is_close_family_of = root
 					}
@@ -777,6 +817,7 @@ on_player_select_destiny_setup = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						is_close_family_of = root
 					}
@@ -813,6 +854,7 @@ on_player_select_destiny_setup = {
 							}
 							government_has_flag = government_is_landless_adventurer
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						is_close_or_extended_family_of = root
 					}
@@ -837,6 +879,7 @@ on_player_select_destiny_setup = {
 						OR = {
 							is_landed = yes
 							pam_landless_playable_cleric_trigger = yes
+							gdp_is_merchant_or_unlanded_patrician_trigger = yes
 						}
 						is_close_or_extended_family_of = root
 					}

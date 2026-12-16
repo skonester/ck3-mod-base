@@ -17,7 +17,7 @@
  childhood.7001.b: "[child_helper.GetFirstNameNoTooltip]がいなければ無理だった！"
  childhood.7001.c: "無害ないたずらは長く楽しめる！"
  childhood.7002.desc_helper: "なんてこった！[child_helper.GetFirstName]は[ROOT.Char.Custom('GetLivestockFowlIndef')]を[stolen_clothes.GetFirstNamePossessiveNoTooltip]の寝室に放す予定だったが、うまくいかなかった。寝室に入るやいなや鳴き出し、[stolen_clothes.GetFirstNameNoTooltip]はベッドから飛び降りて私たちを見つける。\n\n"
- childhood.7002.desc_nohelper: "くそー！寝室に忍び込むと、[stolen_clothes.GetFirstNamePossive]が目をぱっと開く。そして[stolen_clothes.GetSheHe]がベッドから飛び降りる。\n\n"
+ childhood.7002.desc_nohelper: "くそー！寝室に忍び込むと、[stolen_clothes.GetFirstNamePossessive]が目をぱっと開く。そして[stolen_clothes.GetSheHe]がベッドから飛び降りる。\n\n"
  childhood.7002.desc_angry: "[stolen_clothes.GetSheHe|U]は、器用に[stolen_clothes.GetHerHis]の満杯の寝室用便器に手を伸ばし、信じられないほどの精度で投げつける。#flatulence しぶき#!が上がり、#EMP 数晩#!分の排泄物にまみれた！\n\n「私の邪魔をしたらこうなる！出て行け。さもなければ、もっとぶっかけてやる！」と[stolen_clothes.GetSheHe|U]が叫ぶ。"
  childhood.7002.desc_funny: "「よく聞け！」と[stolen_clothes.GetFirstNameNoTooltip]は私の片耳をつかんで言う。「服が盗まれたら歩けなくなるんだぞ！礼儀作法をたっぷりと教えてやろう...」\n\nいや、#EMP 礼儀作法は嫌だ！#!"
  childhood.7002.a: "#EMP やめ！うわわわわ！#!"

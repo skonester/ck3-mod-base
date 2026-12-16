@@ -1254,9 +1254,9 @@
  doctrine_parameter_tenet_simony_venal_head_of_faith: "[Concept('head_of_faith', 'Глава конфессии')|E] всегда принимает @gold_icon![Concept('gold', 'золото')|E], предложенное за отмену [Concept('excommunication', 'отлучения')|E]"
  doctrine_parameter_simony_gold: "Линия [Concept('building', 'зданий')|E] «[GetBuildingType('church_treasury_1').GetName]» получает [Concept('building_need', 'потребность')|E] в @resource_gold! #TOOLTIP:TRADE_GOOD_TYPE,trade_good_gold #L золоте#!#! и приносит @religious_tax_icon![Concept('religious_tax', 'налоги с религии')|E], если она удовлетворена"
  doctrine_parameter_tenet_simony_personal_gifts: "Подарки снижают [Concept('stress', 'стресс')|E], незначительно увеличивают @spiritual_fulfillment_icon![Concept('spiritual_fulfillment', 'духовную реализацию')|E] и улучшают [Concept('opinion', 'мнение')|E] на #P 25%#!"
- doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D Ежегодный шанс увеличения духовной реализации, который определяется в зависимости от суммы имеющегося [gold_i] [Concept('gold', 'золота')|E] ([ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')]). Шанс увеличивается на сумму имеющегося [Concept('gold', 'золота')|E]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D Потеря духовной реализации в случае возникновения долгов#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D [Concept('interaction', 'Взаимодействие')|E] по продаже реликвий и артефактов за [Concept('gold', 'золото')|E]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D Ежегодный шанс увеличения духовной реализации, который определяется в зависимости от суммы имеющегося [gold_i] [Concept('gold', 'золота')|E] ([ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')]). Шанс увеличивается на сумму имеющегося [Concept('gold', 'золота')|E]#!"
+ doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D Потеря духовной реализации в случае возникновения долгов#!"
+ doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D [Concept('interaction', 'Взаимодействие')|E] по продаже реликвий и артефактов за [Concept('gold', 'золото')|E]#!"
  pam_simony_tenet_msg_title: "$tenet_simony_default_name$"
  pam_personal_syncretism_county_modifier: "Привечающий синкретизм"
  pam_personal_syncretism_county_modifier_desc: "Местное население уважает личные синкретические традиции правителя и процветает под его властью."
@@ -1339,7 +1339,7 @@
  tenet_be_fruitful_and_multiply_fruitful_upbringing_devoted_desc: "$tenet_be_fruitful_and_multiply_fruitful_upbringing_desc$"
  tenet_be_fruitful_and_multiply_fruitful_upbringing_desc: "Рождённое в любви дитя получает тепло и ласку родителей, и их нежная забота помогает ему расцвести"
  doctrine_parameter_tenet_be_fruitful_and_multiply_health_boost_after_child: "При рождении и при достижении совершеннолетия:\n$BULLET_WITH_TAB$#V Ребёнок#! получает модификатор «[GetModifier('tenet_be_fruitful_and_multiply_child_modifier').GetNameWithTooltip]» сроком на 2 года.\n$BULLET_WITH_TAB$#V Родители#! получают модификатор «[GetModifier('tenet_be_fruitful_and_multiply_parent_modifier').GetNameWithTooltip]» сроком на 2 года."
- doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetBuildingType('pb_temple_01').GetName] в районе [GetDistrictType('temple_district').GetName] дополнительно повышает [Concept('settlement_size_baseline', 'базовый размер поселения')|E] и ускоряет [Concept('settlement_size_growth', 'прирост размера поселения')|E], когда он ниже"
+ doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "Здание «[GetBuildingType('pb_temple_01').GetName]» в районе «[GetDistrictType('temple_district').GetName]» увеличивает [Concept('settlement_size', 'размер поселения')|E]"
  tenet_be_fruitful_and_multiply_child_modifier: "Обожание"
  tenet_be_fruitful_and_multiply_child_modifier_desc: "Ревностное почитание плодородия побуждает верующих проявлять больше заботы и внимания как к детям, так и к их родителям."
  tenet_be_fruitful_and_multiply_parent_modifier: "Прославление плодовитости"
@@ -1433,7 +1433,7 @@
  doctrine_parameter_tenet_miles_christi_white_peace_defender_bonus: "Завершение оборонительной [Concept('war', 'войны')|E] на условиях [Concept('white_peace', 'статус-кво')|E] против той же [Concept('faith', 'конфессии')|E] даёт #P 100#! ед. @piety_icon![Concept('piety', 'благочестия')|E] и @legitimacy_icon![Concept('legitimacy', 'легитимность')|E] пропорционально рангам [Concept('title', 'титулов')|E] сторон и увеличивает @spiritual_fulfillment_icon![Concept('spiritual_fulfillment', 'духовную реализацию')|E] на #P 5#!"
  doctrine_parameter_tenet_miles_christi_combat_fulfillment: "Командование в победоносной [Concept('battle', 'битве')|E] или успешной [Concept('siege', 'осаде')|E] увеличивает @spiritual_fulfillment_icon![Concept('spiritual_fulfillment', 'духовную реализацию')|E] на #P 3#!"
  doctrine_parameter_tenet_miles_christi_holy_weapon_blessing: "Победа в [Concept('battles', 'битвах')|E] против других [Concept('religion', 'религий')|E] с использованием оружия, являющегося [Concept('holy_relic', 'священной реликвией')|E], усиливает его свойства четырьмя благословениями; учитывается до #P 50#! побед"
- # Philanthrōpia (Charity) tenet — default on Eastern Orthodox; reuses piety_from_gifts_active parameter
+ # Philanthrōpia (Charity) tenet, the default for Eastern Orthodox
  tenet_philanthropia_latin_name: "Caritas" # DO NOT TRANSLATE
  tenet_philanthropia_greek_name: "Philanthrōpía" # DO NOT TRANSLATE
  tenet_philanthropia_default_name: "Милостыня"
@@ -1660,10 +1660,10 @@
  doctrine_parameter_tenet_miaphysitism_deceitful_penalty: "#TOOLTIP:GAME_TRAIT,deceitful,$CHARACTER_ID$ #L Вероломные#!#! [Concept('characters', 'персонажи')|E]: #N −10%#! к приросту @piety_icon![Concept('piety', 'благочестия')|E], #N −10#! к [Concept('opinion', 'мнению')|E] [Concept('clergy', 'духовенства')|E]"
  doctrine_parameter_tenet_miaphysitism_open_confession: "[piety_i]#P [EmptyScope.ScriptValue('minor_piety_gain')|0]#! ед. [Concept('piety', 'благочестия')|E] ежегодно, пока ваш [Concept('liege', 'сюзерен')|E] принадлежит к другой [Concept('faith', 'конфессии')|E]"
  pam_miaphysitism_open_confession_toast_title: "$tenet_miaphysitism_default_name$"
- doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[trait|E] «[GetTrait('loyal').GetName( GetNullCharacter )]» встречается чаще" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D Персонажи со [Concept('trait', 'свойством')|E] «[GetTrait('loyal').GetName( GetNullCharacter )]» получают дополнительные бонусы#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D Экуменические дебаты предоставляют дополнительные бонусы#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D Экуменические дебаты предоставляют дополнительные личные бонусы#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[trait|E] «[GetTrait('loyal').GetName( GetNullCharacter )]» встречается чаще"
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D Персонажи со [Concept('trait', 'свойством')|E] «[GetTrait('loyal').GetName( GetNullCharacter )]» получают дополнительные бонусы#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D Экуменические дебаты предоставляют дополнительные бонусы#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D Экуменические дебаты предоставляют дополнительные личные бонусы#!"
  # Hesychasm tenet
  tenet_hesychasm_latin_name: "Hesychasmus" # DO NOT TRANSLATE
  tenet_hesychasm_greek_name: "Hēsykhasmós" # DO NOT TRANSLATE
@@ -1698,7 +1698,7 @@
  tenet_anachoresis_default_historical_glossary: "[Glossary('Анахоретство','tenet_anachoresis_historical_desc')]"
  tenet_anachoresis_historical_desc: "Анахоретство (от др.-греч. #weak anakhorēsis#! — «отступать», «уходить») — это практика отшельников, которые покидали общество и уходили в безлюдные места, чтобы посвятить свою жизнь молитве, посту и духовной борьбе с демоническими силами. Движение зародилось в Египте в III веке благодаря святому Павлу Фивейскому, которого традиционно считают первым христианским отшельником. Около 250 года н. э. он бежал от гонений со стороны императора Деция в Фиваидскую пустыню.\n\nАнахоретский образ жизни был широко распространён на протяжении всего Средневековья. Отшельники жили в уединённых кельях при монастырях и получали Евхаристию через небольшое окошко, называвшееся агиоскопом. Наставления вроде английского руководства XIII века Ancrene Wisse («Наставления для анахоретов») устанавливали правила жизни для затворников и затворниц."
  doctrine_parameter_tenet_anachoresis_mystic_trait: "Даёт [Concept('trait', 'свойство')|E] «[GetTrait('lifestyle_mystic').GetName( GetNullCharacter )]»"
- doctrine_parameter_tenet_anachoresis_seclusion: "#D Доступно решение по частичному уединению для созерцательной молитвы в кругу близких родственников#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_anachoresis_seclusion: "#D Доступно решение по частичному уединению для созерцательной молитвы в кругу близких родственников#!"
  doctrine_parameter_tenet_anachoresis_meditation_bonus: "#P Увеличен#! прирост @piety_icon![Concept('piety', 'благочестия')|E] и @spiritual_fulfillment_icon![Concept('spiritual_fulfillment', 'духовной реализации')|E] за принятие [Concept('decision', 'решения')|E] «[GetDecisionWithKey('meditate_in_seclusion_decision').GetName]» вдали от вашей [Concept('capital', 'столицы')|E]"
  religious_decision.0211_anachoresis_tt: "#EMP Из-за вашего [Concept('personal_tenet', 'личного догмата')|E] «[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]»:#!"
  doctrine_parameter_tenet_anachoresis_always_cave_hermit: "Открывает [Concept('court_position', 'придворную должность')|E] «[GetCourtPositionType('cave_hermit_court_position').GetName()]»"
@@ -1706,7 +1706,7 @@
  pam_anachoresis_meditation_toast: "От вашего личного принципа «[GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]»: бонус за благочестивые размышления в уединении"
  doctrine_parameter_tenet_anachoresis_solitude_stress_reduction: "#D Персонажи теряют стресс и получают личную реализацию во время странствия в одиночестве#!"
  pam_anachoresis_tenet_title: "[Concept('core_tenet', 'Догмат')|E] «$tenet_anachoresis_default_name$»"
- # Mortification of the Flesh tenet #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL#TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ # Mortification of the Flesh tenet
  tenet_mortification_of_the_flesh_latin_name: "Mortificatio Carnis" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_greek_name: "Nékrōsis tẽs Sarkós" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_default_name: "Умерщвление плоти"
@@ -1862,7 +1862,7 @@
  pam_cthonic_redoubts_hike_toast: "Прогулка по горам даёт благочестие и духовную реализацию"
  pam_mystical_birthright_spiritual_leader_toast: "[child.GetShortUIName] [Select_CString(child.IsFemale, 'одарена', 'одарён' )] благоприятным рождением"
  pam_mystical_birthright_spiritual_leader_toast_tt: "[child.GetShortUIName] получает модификатор «[GetModifier('pam_mystical_birthright_spiritual_leader_modifier').GetNameWithTooltip]»"
- # Output keys of the pam_tenet_popularity_status custom loc: tier badge as shown in the faith view
+ # Tenet popularity badges in the faith view, from the pam_tenet_popularity_status custom loc
  pam_tenet_popularity_status_very_popular: "$tenet_popularity_tier_very_popular$$tenet_popularity_icon_very_popular$"
  pam_tenet_popularity_status_popular: "$tenet_popularity_tier_popular$$tenet_popularity_icon_popular$"
  pam_tenet_popularity_status_neutral: "$tenet_popularity_tier_neutral$$tenet_popularity_icon_neutral$"

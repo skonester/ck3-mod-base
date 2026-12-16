@@ -113,6 +113,7 @@
  MARKET_TT_PLAYER_HAS_MONOPOLY: "@trade_monopoly!Vous avez un $game_concept_monopoly|l$ sur [TradeGoodCategory.GetNameNoTooltip] de ce $game_concept_market|l$"
  MARKET_TT_TITLE_HAS_MONOPOLY: "@trade_monopoly![Title.GetNameNoTooltip] a un $game_concept_monopoly|l$ sur [TradeGoodCategory.GetNameNoTooltip] de ce $game_concept_market|l$"
  MARKET_TT_CONFEDERATION_HAS_MONOPOLY: "@trade_monopoly!La [Confederation.GetName] a un $game_concept_monopoly|l$ sur [TradeGoodCategory.GetNameNoTooltip] de ce $game_concept_market|l$"
+ MARKET_TT_MONOPOLY_DORMANT: "#weak Puisque le détenteur de ce monopole ne commercialise aucun bien couvert par son monopole, celui-ci n’a actuellement aucun effet. Toutefois, s’il commence à commercialiser ces biens, alors son monopole sera de nouveau actif.#!"
  MARKET_TT_MARKET_OWNER: "$game_concept_market_owner$ : [Character.GetNameNoTooltip|V]"
  MARKET_TT_MARKET_CAPITAL: "$game_concept_market_capital$ : [Title.GetNameNoTooltip|V]"
  HOUSES_MAP_MODE_TOOLTIP: "#T Maison du [ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetNameNoTooltip]#! :\n[ROOT.Province.GetTitle.GetHouseMapModeTitleHolder.GetHouse.GetBaseNameNoTooltip]"

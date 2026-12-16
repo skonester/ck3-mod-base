@@ -64,7 +64,7 @@
  gdp_guelph_ghibelline.9000.a: "Да начнётся праздник!"
  gdp_guelph_ghibelline.9010.t: "$gdp_guelph_ghibelline.9000.t$"
  gdp_guelph_ghibelline.9010.t.defeat: "$guelphs_ghibellines_prefix$: [ROOT.Char.Custom('GetGuelphGhibelline')|l] проигрывают"
- gdp_guelph_ghibelline.9010.desc.win: "[ROOT.Char.Custom('GuelphGhibellineGetOpposite')] вяло нам противостоят, однако мы снова и снова заручаемся народной поддержкой.\n\nНаш славный лидер [victorious_leader.GetTitledFirstName] и независимые законодатели провозгласили, что [ROOT.Char.Custom('GetGuelphsGhibellines')|l] правы, тем самым раз и навсегда разрешив затянувшуюся #EMP ситуацию#!.\n\nНаконец-то разум восторжествовал в этой части мира!"
+ gdp_guelph_ghibelline.9010.desc.win: "[ROOT.Char.Custom('GuelphsGhibellinesGetOpposite')] вяло нам противостоят, однако мы снова и снова заручаемся народной поддержкой.\n\nНаш славный лидер [victorious_leader.GetTitledFirstName] и независимые законодатели провозгласили, что [ROOT.Char.Custom('GetGuelphsGhibellines')|l] правы, тем самым раз и навсегда разрешив затянувшуюся #EMP ситуацию#!.\n\nНаконец-то разум восторжествовал в этой части мира!"
  gdp_guelph_ghibelline.9010.desc.lose: "Наша поддержка слабнет, и этого нельзя отрицать.\n\n[ROOT.Char.Custom('GetGuelphsGhibellines')] не обладают ни достаточным влиянием, ни достаточной властью, а вот недалёкие правители-[ROOT.Char.Custom('GuelphGhibellineGetOpposite')|l] сумели заручиться поддержкой #EMP независимых#! законодателей.\n\nЧто ж, [ROOT.Char.Custom('GetGuelphsGhibellines')|l] выйдут из этой борьбы и сосредоточатся на более достижимых целях."
  gdp_guelph_ghibelline.9010.a.win: "Насладимся моментом!"
  gdp_guelph_ghibelline.9010.a.lose: "Вот же #EMP гады#!!"

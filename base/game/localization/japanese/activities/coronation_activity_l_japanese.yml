@@ -353,7 +353,7 @@
  ## Provide for the Poor
  coronation_events.0110.desc.provide_for_the_poor_oath: "#emp 「[activity.GetHost.GetPrimaryTitle.GetNameNoTier]の貧民たちは地の塩であり、世界の光である。彼らはすべての民のために黙々と働いている。私が領国のどんな貧民も尊厳と希望のある暮らしができるよう保証しよう」#!"
  ## Repent
- coronation_events.0110.desc.repent_oath: "#emp 「人の本質を変えられるものはなんであろうか？私の意志だけで十分だろうか？私が心から罪を悔いていると、[activity.GetHost..GetFaith.GetAdherentNamePlural]たち、そして[activity.GetHost.GetFaith.HighGodName]を納得させられるだろうか？愚かな試みかもしれないが、最大の罪は行動を起こさないことである」#!"
+ coronation_events.0110.desc.repent_oath: "#emp 「人の本質を変えられるものはなんであろうか？私の意志だけで十分だろうか？私が心から罪を悔いていると、[activity.GetHost.GetFaith.GetAdherentNamePlural]たち、そして[activity.GetHost.GetFaith.HighGodName]を納得させられるだろうか？愚かな試みかもしれないが、最大の罪は行動を起こさないことである」#!"
  ## Other
  coronation_events.0110.desc.fallback_compassionate: "#emp 「私は[activity.GetHost.GetPrimaryTitle.GetAdjective]民のすべての正当な法と慣習を遵守し、優しい知恵をもって統治し、慈悲深い心で判断することを誓う」#!"
  coronation_events.0110.desc.fallback_honorable: "#emp 「私は[activity.GetHost.GetPrimaryTitle.GetNameNoTier]の[activity.GetHost.GetFaith.HighGodNamePossessive]の[activity.GetHost.GetFaith.AltPriestTermPlural]の平和と調和を保ち、名誉をかけて民の自由と権利を守ることを誓う」#!"

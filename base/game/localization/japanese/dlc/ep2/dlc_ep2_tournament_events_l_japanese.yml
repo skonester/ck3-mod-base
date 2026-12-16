@@ -176,7 +176,7 @@
  ep2_tournament_events.1011.d.success: "あなたは乱戦から抜け出すことに成功した"
  ep2_tournament_events.1011.d.failure: "[famous_knight.GetFirstNameNoTooltip]はあなたを捕まえた"
  ep2_tournament_events.1012.t: "$tournament_contest_header$木々より"
- ep2_tournament_events.1012.desc: "私がその中を突き進むと、堅い低木が震え、ざわめいた。この雑木林は絶好の奇襲地点であり、休憩場所への道に隣接していた。\n\n長く待つ必要はない。[caught_opponent.GetFirstName]が道に沿ってよろよろと歩いてきた。明らかに、戦いから休息を求めていた。木漏れ日が[catch_opponent.GetHerHis]の鎧に反射してキラキラと輝き、木の葉の音が下草の間から私の接近を隠す。\n\n私は[caught_opponent.GetFirstNameNoTooltip]から目を離さず、最終的には[caught_opponent.GetSheHe]が進もうとしている場所からわずかばかり離れた絶好の位置に身を置く。"
+ ep2_tournament_events.1012.desc: "私がその中を突き進むと、堅い低木が震え、ざわめいた。この雑木林は絶好の奇襲地点であり、休憩場所への道に隣接していた。\n\n長く待つ必要はない。[caught_opponent.GetFirstName]が道に沿ってよろよろと歩いてきた。明らかに、戦いから休息を求めていた。木漏れ日が[caught_opponent.GetHerHis]の鎧に反射してキラキラと輝き、木の葉の音が下草の間から私の接近を隠す。\n\n私は[caught_opponent.GetFirstNameNoTooltip]から目を離さず、最終的には[caught_opponent.GetSheHe]が進もうとしている場所からわずかばかり離れた絶好の位置に身を置く。"
  ep2_tournament_events.1012.a: "私は枝のざわめきにすぎない。"
  ep2_tournament_events.1012.b: "「[caught_opponent.GetFirstNameNoTooltip]よ！名誉ある戦いを！」"
  ep2_tournament_events.1012.b.success: "あなたは決闘に勝利した"

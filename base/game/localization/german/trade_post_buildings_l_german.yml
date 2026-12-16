@@ -1,8 +1,4 @@
 ﻿l_german:
- ##### Trade Post District #####
- trade_post_location_district: "Handelspostenbezirk"
- trade_post_location_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[trade_goods_i][trade_goods|E]\n$BULLET_WITH_TAB$@trade_market_icon![trade_market|E]\n$BULLET_WITH_TAB$[gold_i][gold|E]\n$BULLET_WITH_TAB$[alliance_i][alliance|E]\n\n#low Schaltet frei#!\n$BULLET_WITH_TAB$Erlaubt @trade_route_icon![trade_routes|E], auf diesem @trade_market_icon![trade_market|E] zu beginnen"
- trade_post_location_district_desc_flavor: "Eien große Handelsanlage, die als Platz für die Republik und für reiche Patrizier dient, um ihre Waren und Dienste feilzubieten."
  # Trade Office #
  building_type_pb_trade_office_01: "Handelsstube"
  building_type_pb_trade_office_01_desc: "Angestellte in dieser Handelsstube vermerken jede Fracht, besiegeln jeden Vertrag und schicken mit jedem Schiff Berichte nach Hause."

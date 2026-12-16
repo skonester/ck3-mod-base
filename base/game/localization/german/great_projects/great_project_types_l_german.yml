@@ -618,3 +618,4 @@
  great_plaza_contribution_desc: "Beitrag in Sachen [GetDistrictType('republic_great_plaza_district').GetName]"
  gdp_great_plaza_no_great_district_or_cathedral_tt: "Die ausgewählte [barony|E] hat keinen [great_district|E] oder hat eine [grand_cathedral|E] oder eine $building_type_mandala_capital_01$"
  gdp_great_plaza_replaces_cathedral_warning_tt: "@warning_icon! #X Die [grand_cathedral|E] in der ausgewählten [barony|E] wird zerstört und ersetzt durch den [GetDistrictType('republic_great_plaza_district').GetName]#!"
+ gdp_great_plaza_replaces_mandala_warning_tt: "@warning_icon! #X Die $building_type_mandala_capital_01$ in der ausgewählten [barony|E] wird vernichtet und durch den [GetDistrictType('republic_great_plaza_district').GetName] ersetzt#!"

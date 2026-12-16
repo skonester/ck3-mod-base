@@ -279,11 +279,11 @@ norse_assimilate_local_traditions_effect = {
 	$NEW_CULTURE$ = {
 		save_scope_as = new_culture
 	}
-	$OLD_FAITH$ = {
-		save_scope_as = old_faith
+	$OLD_RITE$ = {
+		save_scope_as = old_rite
 	}
-	$NEW_FAITH$ = {
-		save_scope_as = new_faith
+	$NEW_RITE$ = {
+		save_scope_as = new_rite
 	}
 	$CONVERTER$ = {
 		save_scope_as = converter
@@ -308,14 +308,14 @@ norse_assimilate_local_traditions_effect = {
 	if = {
 		limit = {
 			NOR = {
-				scope:old_faith = scope:new_faith
+				scope:old_rite = scope:new_rite
 				has_trait = zealous
 			}
 		}
 		hidden_effect = {
 			bastard_to_wild_oat_conversion_assimilation_effect = yes
 		}
-		set_character_faith = scope:new_faith
+		set_character_rite = scope:new_rite
 	}
 	if = {
 		limit = {
@@ -338,14 +338,14 @@ norse_assimilate_local_traditions_effect = {
 		if = {
 			limit = {
 				NOR = {
-					scope:old_faith = scope:new_faith
+					scope:old_rite = scope:new_rite
 					has_trait = zealous
 				}
 			}
 			hidden_effect = {
 				bastard_to_wild_oat_conversion_assimilation_effect = yes
 			}
-			set_character_faith = scope:new_faith
+			set_character_rite = scope:new_rite
 		}
 		hidden_effect = {
 			add_character_modifier = {
@@ -365,14 +365,14 @@ norse_assimilate_local_traditions_effect = {
 		if = {
 			limit = {
 				NOR = {
-					scope:old_faith = scope:new_faith
+					scope:old_rite = scope:new_rite
 					has_trait = zealous
 				}
 			}
 			hidden_effect = {
 				bastard_to_wild_oat_conversion_assimilation_effect = yes
 			}
-			set_character_faith = scope:new_faith
+			set_character_rite = scope:new_rite
 		}
 		hidden_effect = {
 			add_character_modifier = {
@@ -410,14 +410,14 @@ norse_assimilate_local_traditions_effect = {
 		if = {
 			limit = {
 				NOR = {
-					scope:old_faith = scope:new_faith
+					scope:old_rite = scope:new_rite
 					has_trait = zealous
 				}
 			}
 			hidden_effect = {
 				bastard_to_wild_oat_conversion_assimilation_effect = yes
 			}
-			set_character_faith = scope:new_faith
+			set_character_rite = scope:new_rite
 		}
 
 		hidden_effect = {
@@ -431,14 +431,14 @@ norse_assimilate_local_traditions_effect = {
 				if = {
 					limit = {
 						NOR = {
-							scope:old_faith = scope:new_faith
+							scope:old_rite = scope:new_rite
 							has_trait = zealous
 						}
 					}
 					hidden_effect = {
 						bastard_to_wild_oat_conversion_assimilation_effect = yes
 					}
-					set_character_faith = scope:new_faith
+					set_character_rite = scope:new_rite
 				}
 				hidden_effect = {
 					add_character_modifier = {
@@ -457,14 +457,14 @@ norse_assimilate_local_traditions_effect = {
 				if = {
 					limit = {
 						NOR = {
-							scope:old_faith = scope:new_faith
+							scope:old_rite = scope:new_rite
 							has_trait = zealous
 						}
 					}
 					hidden_effect = {
 						bastard_to_wild_oat_conversion_assimilation_effect = yes
 					}
-					set_character_faith = scope:new_faith
+					set_character_rite = scope:new_rite
 				}
 				hidden_effect = {
 					add_character_modifier = {

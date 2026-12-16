@@ -12,7 +12,7 @@
  pam_theocratic_ruler_events.0002.desc: "[foreign_ruler.Custom('ES_ElLa')|U] [foreign_ruler.GetTitledFirstName|l], vecin[foreign_ruler.Custom('ES_OA')] y seguidor[foreign_ruler.Custom('ES_XA')] de las antiguas tradiciones del [foreign_ruler.GetFaith.GetName|l], ha entrado en mis tierras.\n\nEl pequeño séquito tiene otro destino, pero pasa tan cerca que la tradición exige que le dé la bienvenida formal a su paso.\n\n¿Cómo he de recibirles?"
  pam_theocratic_ruler_events.0002.a: "Un regalo modesto y una oferta de paz."
  pam_theocratic_ruler_events.0002.b: "«Busco un entendimiento sincero entre nuestros pueblos»."
- pam_theocratic_ruler_events.0002.b.success: "Mi cortesía se [foreign_ruler.GerHerHim] gana"
+ pam_theocratic_ruler_events.0002.b.success: "Mi cortesía se gana"
  pam_theocratic_ruler_events.0002.b.failure: "Mis palabras suenan vacías"
  pam_theocratic_ruler_events.0002.b.toast.success: "Tu cortesía gana, la tolerancia entre vuestros pueblos aumenta"
  pam_theocratic_ruler_events.0002.b.toast.failure: "Ni se inmuta; tus palabras suenan vacías"

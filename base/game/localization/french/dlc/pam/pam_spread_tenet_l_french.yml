@@ -1,5 +1,5 @@
 ﻿l_french:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "Prêcher le principe"
  spread_personal_tenet_intent_desc: "Vous souhaitez prêcher votre [personal_tenet|El] à des invités réceptifs, qui pourront l’adopter, ce qui renforce la [tenet_popularity|El]."

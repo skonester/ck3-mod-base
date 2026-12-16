@@ -212,11 +212,11 @@ burgher_privilege_tier_2_size_value = 5
 
 burgher_privilege_tier_3_size_value = 8
 
-burgher_revoke_tier_1_opinion_value = -25
+burgher_revoke_tier_1_opinion_value = -15
 
-burgher_revoke_tier_2_opinion_value = -40
+burgher_revoke_tier_2_opinion_value = -30
 
-burgher_revoke_tier_3_opinion_value = -60
+burgher_revoke_tier_3_opinion_value = -45
 
 burgher_revoke_liberties_opinion_value = {
 	value = 0
@@ -344,3 +344,8 @@ gdp_civic_agitation_resolution_chance_value = {
 
 	min = 0
 }
+
+gdp_can_agitate_civic_unrest_republic_needed_house_score_value = gdp_patrician_house_score_threshold_1_value
+gdp_can_agitate_civic_unrest_patrician_needed_house_score_value = gdp_patrician_house_score_threshold_2_value
+
+burgher_popular_opinion_limit_value = 0

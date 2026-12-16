@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "역병 저항력"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$은 [barony|E] 및 [county|E]의 [infection_rate|E]를 낮춰 [epidemic|E]의 영향을 완화합니다.\n\n$game_concept_epidemic_resistance$은 $building_type_hospices_01$ 또는 $building_type_burial_site_01$ #weak ([duchy_district|E]의 경우)#! 같은 [buildings|E], $court_physician_court_position$의 [court_position_tasks|E] 수행, [decisions|E] 또는 이벤트를 통해 높일 수 있습니다."
+ game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$은 [holding|E]의 [infection_rate|E]를 낮춰 [epidemic|E]의 영향을 완화합니다.\n\n[settlement_size|E]가 커질수록 $game_concept_epidemic_resistance$이 감소합니다.\n\n$game_concept_epidemic_resistance$은 다음 방법으로 높일 수 있습니다:\n$BULLET_WITH_TAB$[GetDistrictType('endowment_district').GetName] 같은 [districts|E]\n$BULLET_WITH_TAB$$court_physician_court_position$가 수행하는 [court_position_tasks|E]"
  game_concept_epidemic_res: "역병 저항력"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "감염 확률"

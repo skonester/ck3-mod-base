@@ -111,7 +111,7 @@
  recipient_secondary_request_realm_priest_replacement_interaction: "Kandidat"
  request_realm_priest_replacement_ai_different_rite: "[Concept('realm_priest', actor.GetCouncillorPosition('councillor_court_chaplain').GetPositionName)|E] von mir folgt einem anderen [rite|E]: $VALUE|=+0$"
  new_realm_priest_toast_title: "Neuer [actor.GetCouncillorPosition('councillor_court_chaplain').GetPositionName] eingesetzt"
- # Toast for replacing the seat yourself instead of petitioning the Church (councillor_court_chaplain's on_fired_from_position)
+ # Toast when you replace your realm priest yourself instead of petitioning the Church
  pam_replaced_own_realm_priest_toast: "Priester ohne Zustimmung der Kirche abgesetzt"
  pam_replaced_own_realm_priest_catalyst_tt: "Löst den [situation_catalyst|E] #italic $catalyst_the_christian_church_requested_realm_priest_replacement_desc$#! in der [Concept('the_christian_church', 'christlichen Kirche')|E] aus: \n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('major_plus_situation_catalyst_gain')|+0=] in Richtung [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]\n$BULLET_WITH_TAB$[EmptyScope.ScriptValue('medium_situation_catalyst_gain')|+0=] in Richtung [GetSituationType('the_christian_church').GetPhaseType('reform_phase').GetName]"
  REQUEST_REALM_PRIEST_REPLACEMENT_NOTIFICATION: "Ich weiß wirklich nicht mehr, was ich mit [actor.GetCouncillor('councillor_court_chaplain').GetCouncilTitleFirstName], meinem Prediger, machen soll. Zum Wohl von [actor.GetPrimaryTitle.GetNameNoTier] und des Glaubens muss dieser Mensch ersetzt werden!"
@@ -226,7 +226,7 @@
  appoint_cardinal_interaction_max_cardinals_tt: "Euer [faith|E] muss weniger als 70 [cardinals|E] haben"
  pam_interaction_clerical_gender_tt: "Muss mit der Klerikalgeschlechts-[doctrine|E] dieses [rite|E] übereinstimmen"
  request_court_chaplain_cardinalate_interaction: "Erbittet Kardinalat für [actor.GetCouncillorPosition('councillor_court_chaplain').GetPositionName]"
- request_court_chaplain_cardinalate_interaction_desc: "Darum ersuchen, [actor.GetCouncillor('councillor_court_chaplain').GetCouncilTitleFirstName|V] als [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')] von Euch in das [college_of_cardinals|E] zu erheben.\n\n#help Nur ein [cardinal|E] kann zum nächsten $game_concept_head_of_faith$ gewählt werden, und ein $game_concept_cardinal$, der Euch den Hut verdankt, ist einer, den es sich zu behalten lohnt.#!\n\n#weak [actor.GetCouncillor('councillor_court_chaplain').Custom('DE_PRO_PER_S_3P_N')|U] wird ein eigenes $game_concept_cardinalate$ halten, [actor.GetCouncillor('councillor_court_chaplain').Custom('DE_PRO_POS_S_3P')]en Sitz in Eurem [council|E] aufgeben und Eure [external_clerical_puppet|E] werden, sofern Ihr nicht schon eine andere besitzt.#!"
+ request_court_chaplain_cardinalate_interaction_desc: "Sich mit einer Petition an Euer [GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')] wenden, um [actor.GetCouncillor('councillor_court_chaplain').GetCouncilTitleFirstName|V] ins [college_of_cardinals|E] zu erheben: [actor.GetCouncillor('councillor_court_chaplain').Custom('DE_PRO_PER_S_3P_N')|U] verlässt Euren [court|E] und wird Eure [external_clerical_puppet|E], sofern Ihr noch keine habt"
  request_court_chaplain_cardinalate_interaction_notification: "[Select_CString(actor.IsFemale, 'Meine Geistliche', 'Mein Geistlicher')] [actor.GetCouncillor('councillor_court_chaplain').GetCouncilTitleFirstName] kümmerte sich um die Seelen in meinem Reich mit Weisheit und unermüdlicher Hingabe. Erhebt [actor.GetCouncillor('councillor_court_chaplain').Custom('DE_PRO_PER_S_3P_A')] in das Kardinalskollegium – der Glaube wird keine treuere Dienerschaft finden."
  request_court_chaplain_cardinalate_interaction_toast: "Kardinalat gewährt"
  request_court_chaplain_cardinalate_interaction_decline_toast: "[recipient.GetShortUINameNoTooltip|U] weigerte sich, Euren [actor.GetCouncillorPosition('councillor_court_chaplain').GetPositionName] in das [college_of_cardinals|E] zu erheben"
@@ -931,9 +931,7 @@
  demand_child_as_monk_ai_rival: "Ihr seid mein [rival|E]: $VALUE|=+0$"
  demand_child_as_monk_ai_priest_cloister: "Ihr habt einen [GetDomicileBuilding('cloister_01').GetName] in Eurem [ecclesiastical_domicile_building|E]: $VALUE|=+0$"
  INVITE_DEVOTED_TO_CLERICAL_LIEGE: "Legte ein Gelübde bei [recipient.Custom('DE_PRO_POS_S_3P')]em Kirchen-[Concept('liege', 'Lehnsherrn')|E] ab: $VALUE|=+0$"
- # Hook extra-icon tooltips for interactions that show the hook icon. The base
- # game uses <key>_extra_icon: $hook_extra_icon$ for every hook-bearing send
- # option; the following keys were missing in vanilla loc.
+ # Interactions that show the hook icon need a <key>_extra_icon tooltip
  appoint_cardinal_interaction_extra_icon: "$hook_extra_icon$"
  demand_child_as_monk_interaction_extra_icon: "$hook_extra_icon$"
  ecclesiastic_grant_claim_interaction_extra_icon: "$hook_extra_icon$"

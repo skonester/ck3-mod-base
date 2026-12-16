@@ -169,4 +169,21 @@ district_type = {
 	# default: no
 	#
 	show_disabled = yes/no
+
+	# Which district is required in the holding to be able to build this one?
+	# Can take a single entry or a list of districts, only requiring one of them to be present
+	#
+	unlocked_by = villages_district
+	# or
+	unlocked_by = {
+		villages_district
+		urban_district
+		temple_district
+	}
+
+	# Is this an urban, rural, or standard district?
+	# Used for extra detailing in GUI
+	# Default is standard
+	#
+	district_track = urban/rural/standard
 }

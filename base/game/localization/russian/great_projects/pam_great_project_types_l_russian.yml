@@ -81,7 +81,6 @@
  cathedral_county_poi_bonus: "[Concept('point_of_interest', 'Точка интереса')|E] [Concept('grand_cathedral', 'великого собора')|E] получает дополнительный эффект на ваше усмотрение"
  grand_cathedral_bonus_modifier: "Великолепный собор"
  grand_cathedral_bonus_modifier_desc: "Местный собор поражает размерами и сложностью исполнения. Через его умиротворённые портики и величавые пролёты течёт непрерывный поток паломников."
- #TODO_PAM an icon would make the below look more legit
  cathedral_domicile_desc: "@grand_cathedral_gp! $cathedral_domicile_gain_tt$"
  cathedral_master_mason_title_tt: "Планирование собора подстёгивает культурный прогресс"
  cathedral_fascination_progress_tt: "Ваша [Concept('culture', 'культура')|E] получает #high 5%#! прогресса текущего [Concept('cultural_fascination', 'культурного интереса')|E]"
@@ -101,14 +100,12 @@
  pam_great_projects_events.0002.piety: "Когда [grand_cathedral|El] будет завершён, его [Concept('point_of_interest', 'точка интереса')|E] будет давать @piety_icon![Concept('piety', 'благочестие')|E]"
  pam_great_projects_events.0002.learning_xp: "Когда [Concept('grand_cathedral', 'величественный собор')|E] будет завершён, его [Concept('point_of_interest', 'точка интереса')|E] будет давать @skill_learning_icon![Concept('lifestyle_experience', 'жизненный опыт')|E] [Concept('learning', 'учёности')|E] и [Concept('spiritual_fulfillment', 'духовную реализацию')|E] верующим"
  pam_great_projects_events.0002.stress_loss: "Когда [grand_cathedral|El] будет завершён, его [Concept('point_of_interest', 'точка интереса')|E] будет давать @stress_loss_icon![Concept('stress_loss', 'снижение стресса')|E]"
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral is funded and started
  pam_great_projects_events.0005.t: "$game_concept_grand_cathedral$: первый камень установлен"
  pam_great_projects_events.0005.desc.intro: "Первый камень установлен! Как дуб вырастает из жёлудя, так и резиденция, откуда будет править [owner.GetTitledFirstName], превратится в нравоучительный монумент. Каждый камень, каждая доска будет излучать славу [ROOT.Char.GetFaith.HighGodNamePossessive], которую смогут лицезреть все [ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip|l] державы [owner.GetPrimaryTitle.GetNameNoTier] и христианского мира.\n\nБлагородное решение поддержать строительство будут прославлять звон колоколов и молитвы верующих."
  pam_great_projects_events.0005.desc.contributor: "\n\nСтоит отметить, что [optional_contributor.GetTitledFirstName] своим вкладом ещё сильнее обессмертит наш проект — [cathedral_building.GetName] воссияет в веках."
  pam_great_projects_events.0005.desc.outro: "Начнем великое строительство!"
  pam_great_projects_events.0005.a: "«Наши дети увидят его завершение»."
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral Progress Events
  pam_great_projects_events.0006.t: "$game_concept_grand_cathedral$: стройка по божественному замыслу"
  pam_great_projects_events.0006.desc: "#D  TODO_PAM_LK TIT-68493 #!"
@@ -150,7 +147,6 @@
  pam_great_projects_events.0010.b.flavor: "#D TODO_PAM_LK TIT-68493 #!"
  pam_great_projects_events.0010.c: "Переплавить бронзу. Выковать из неё что-нибудь острое."
  pam_great_projects_events.0010.c.flavor: "#D TODO_PAM_LK TIT-68493 #!"
- #TODO_PAM_LK TIT-68493
  #Grand Cathedral is completed
  pam_great_projects_events.0020.t: "$game_concept_grand_cathedral$: вершины шпилей"
  pam_great_projects_events.0020.desc: "Наконец-то на вершины шпилей устанавливаются кресты, подобные тому, на котором много лет назад распяли Христа на [Glossary('Голгофе','GOLGOTHA_GLOSS')]. Они напоминают нам о Его муках ради нашего спасения и обещают, что каждое воскресенье кровь Его будет смывать с нас грехи наши.\n\nС начала строительства сыновья стали отцами, а отцы постарели и упокоились в могилах. Но их благородный труд, их пот и кровь остались увековечены в камне.\n\nИмперии падут, но [cathedral_building.GetName] провинции [province.GetName] будет стоять вечным символом любви Бога."
@@ -189,8 +185,6 @@
  great_project_type_pam_cathedral_02_desc: "Пусть стрельчатые арки устремятся ввысь, а витражи вспыхнут всеми красками!\n\nПодобно Лазарю, этот благородный собор воспрянет, чтобы повести нас в новую эпоху."
  great_project_type_pam_cathedral_03: "Построить пламенеющий величественный собор"
  great_project_type_pam_cathedral_03_desc: "Пусть узорчатый каменный декор и причудливое кружево резьбы венчают собор священным пламенем, возвещая о новом величии этого славного сооружения!\n\nПостройка дополнительных сооружений превратит существующий [GetBuildingType('great_project_cathedral_02').GetName|V] в [GetBuildingType('great_project_cathedral_03').GetName|V], чьи шпили даруют верующим приют в эти тёмные времена."
- # cathedral_tier_2_founder_on_start_gain_tt: "#D TIT-73062 On funding and starting the [great_project|E]: \n\t$EFFECT_LIST_BULLET$An [GetBuildingType('great_project_cathedral_under_construction').GetName|V] [great_project|E] [building|E] is constructed in the selected [barony|E]\n\t$EFFECT_LIST_BULLET$[founder.GetShortUIName] gain [GetModifier('pam_grand_cathedral_02_started_modifier').GetNameWithTooltip] for #V 10 years#! #!"
- # cathedral_tier_3_founder_on_start_gain_tt: "#D TIT-73062 On funding and starting the [great_project|E]: \n\t$EFFECT_LIST_BULLET$An [GetBuildingType('great_project_cathedral_under_construction').GetName|V] [great_project|E] [building|E] is constructed in the selected [barony|E]\n\t$EFFECT_LIST_BULLET$[founder.GetShortUIName] gain [GetModifier('pam_grand_cathedral_02_started_modifier').GetNameWithTooltip] for #V 10 years#! #!"
  great_project_type_pam_cathedral_01_contribution_stained_glass: "Витражное стекло"
  great_project_type_pam_cathedral_02_contribution_stone: "$great_project_type_pam_cathedral_01_contribution_stone$"
  great_project_type_pam_cathedral_02_contribution_master_mason: "$great_project_type_pam_cathedral_01_contribution_master_mason$"

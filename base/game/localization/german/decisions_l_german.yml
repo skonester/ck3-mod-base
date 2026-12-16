@@ -970,7 +970,7 @@
  assimilate_local_traditions_decision: "Das Reich örtliche Traditionen annehmen lassen"
  assimilate_local_traditions_decision_desc: "Auch wenn uns die Abenteuerlust immer im Blut liegen wird, erkennen wir durchaus an, dass wir fern unserer skandinavischen Heimat sind. Die örtlichen Traditionen nutzen den Leuten hier sehr. Sie sind die Herren ihres Landes und ihre Götter sind stark – davor haben wir Respekt. Mit der Zeit werden wir werden wie sie."
  assimilate_local_traditions_decision_confirm: "Wir werden uns anpassen"
- assimilate_local_traditions_decision_tooltip: "Konvertiert selbst und mit all Euren nordischen [vassals|E] zur [culture|E] zum [Concept('faith', 'Glauben')|E] Eures [Concept('capital', 'Hauptsitzes')|E]"
+ assimilate_local_traditions_decision_tooltip: "Konvertiert selbst und mit all Euren nordischen [vassals|E] zur [culture|E] und zum [rite|E] Eures [Concept('capital', 'Hauptsitzes')|E]"
  every_norse_vassal: "Jeder [vassal|E], der Eure [culture|E] teilt und dessen [close_family|E]"
  non_zealous_convert: "Konvertiert zu [new_faith.GetName] #weak (falls nicht)#!"
  secede_from_empire_decision: "Sich von [ROOT.Char.GetLiege.GetPrimaryTitle.GetNameNoTierNoTooltip] lossagen"

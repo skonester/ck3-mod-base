@@ -1060,6 +1060,9 @@ communal_farming_1 = {
 	is_enabled = {
 		building_requirement_tribal = yes
 	}
+	province_modifier = {
+		monthly_tribal_tax = tribal_economic_direct_tax_tier_1
+	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_grain
 		trade_good_grain_production_add = tribal_economic_production_tier_1
@@ -1124,6 +1127,9 @@ communal_farming_2 = {
 	}
 	is_enabled = {
 		building_requirement_tribal = yes
+	}
+	province_modifier = {
+		monthly_tribal_tax = tribal_economic_direct_tax_tier_2
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_grain
@@ -1192,6 +1198,9 @@ communal_farming_3 = {
 	is_enabled = {
 		building_requirement_tribal = yes
 	}
+	province_modifier = {
+		monthly_tribal_tax = tribal_economic_direct_tax_tier_3
+	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_grain
 		trade_good_grain_production_add = tribal_economic_production_tier_3
@@ -1259,6 +1268,9 @@ communal_farming_4 = {
 	is_enabled = {
 		building_requirement_tribal = yes
 	}
+	province_modifier = {
+		monthly_tribal_tax = tribal_economic_direct_tax_tier_4
+	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_grain
 		trade_good_grain_production_add = tribal_economic_production_tier_4
@@ -1324,6 +1336,9 @@ communal_farming_5 = {
 	}
 	is_enabled = {
 		building_requirement_tribal = yes
+	}
+	province_modifier = {
+		monthly_tribal_tax = tribal_economic_direct_tax_tier_5
 	}
 	county_potential_trade_good_modifier = {
 		trade_good = trade_good_grain

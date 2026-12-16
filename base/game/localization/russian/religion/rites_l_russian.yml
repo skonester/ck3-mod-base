@@ -243,7 +243,7 @@
  d_landless_founder_rite_adherent: "[Character.GetFirstNameNoTooltip|:russian_rite_i_suffix]ит"
  d_landless_founder_rite_adherent_plural: "[Character.GetFirstNameNoTooltip|:russian_rite_i_suffix]иты"
  d_landless_founder_rite_desc: "$generic_rite_description$"
- d_culture_head_founder_christian_rite: "[Character.GetCulture.GetCollectiveNounNoTooltip]о-[Faith.GetReligion.GetAdjectiveNoTooltip|l]"
+ d_culture_head_founder_christian_rite: "[Character.GetCulture.GetCollectiveNounNoTooltip]о-[Faith.GetReligion.GetNameNoTooltip|l]"
  d_culture_head_founder_christian_rite_adj: "[Character.GetCulture.GetCollectiveNounNoTooltip]о-[Faith.GetReligion.GetNameNoTooltip|l]"
  d_culture_head_founder_christian_rite_adherent: "[Character.GetCulture.GetCollectiveNounNoTooltip]о-[Faith.GetReligion.GetAdherentNameNoTooltip|l]"
  d_culture_head_founder_christian_rite_adherent_plural: "[Character.GetCulture.GetCollectiveNounNoTooltip]о-[Faith.GetReligion.GetAdherentNamePluralNoTooltip|l]"

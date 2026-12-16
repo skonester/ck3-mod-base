@@ -238,7 +238,7 @@
 				type = grain_district
 				level = 4
 				buildings = {
-					minor_forestry_1
+					stone_cutters_1
 				}
 			}
 		}

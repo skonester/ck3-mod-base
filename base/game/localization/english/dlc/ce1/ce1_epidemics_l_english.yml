@@ -14,7 +14,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "Plague Resistance"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "The $game_concept_epidemic_resistance$ lowers the [infection_rate|E] of a [barony|E] or [county|E], mitigating the effects of a [epidemic|E].\n\nThe $game_concept_epidemic_resistance$ can be increased through [buildings|E] like $building_type_hospices_01$ or $building_type_burial_site_01$ #weak (in a [duchy_district|E])#!, [court_position_tasks|E] performed by the $court_physician_court_position$, [decisions|E] or events."
+ game_concept_epidemic_resistance_desc: "The $game_concept_epidemic_resistance$ lowers the [infection_rate|E] of a [holding|E], mitigating the effects of a [epidemic|E].\n\nAs [settlement_size|E] increases, $game_concept_epidemic_resistance$ is reduced.\n\n$game_concept_epidemic_resistance$ can be increased by:\n$BULLET_WITH_TAB$[districts|E] such as the [GetDistrictType('endowment_district').GetName]\n$BULLET_WITH_TAB$[court_position_tasks|E] performed by the $court_physician_court_position$"
  game_concept_epidemic_res: "Plague Res."
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "Chance of Infection"

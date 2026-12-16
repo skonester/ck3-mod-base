@@ -86,6 +86,21 @@ holding_primary_province_size_baseline_tier_2 = 20
 holding_primary_province_size_baseline_tier_3 = 20
 holding_primary_province_size_baseline_tier_4 = 25
 
+castle_primary_province_size_baseline_tier_1 = 5
+castle_primary_province_size_baseline_tier_2 = 10
+castle_primary_province_size_baseline_tier_3 = 15
+castle_primary_province_size_baseline_tier_4 = 20
+
+city_primary_province_size_baseline_tier_1 = 10
+city_primary_province_size_baseline_tier_2 = 20
+city_primary_province_size_baseline_tier_3 = 30
+city_primary_province_size_baseline_tier_4 = 40
+
+city_primary_county_capital_province_size_baseline_tier_1 = 5
+city_primary_county_capital_province_size_baseline_tier_2 = 5
+city_primary_county_capital_province_size_baseline_tier_3 = 10
+city_primary_county_capital_province_size_baseline_tier_4 = 10
+
 nomadic_holding_province_size_baseline_penalty = -200
 nomadic_holding_settle_minimum_province_size = 50
 
@@ -95,11 +110,13 @@ high_province_size_tier_3 = 60
 high_province_size_tier_4 = 80
 high_province_size_tier_5 = 100
 
-province_size_penalty_tier_1 = -10
-province_size_penalty_tier_2 = -20
-province_size_penalty_tier_3 = -30
-province_size_penalty_tier_4 = -40
-province_size_penalty_tier_5 = -50
+province_size_penalty_tier_1 = -5
+province_size_penalty_tier_2 = -7.5
+province_size_penalty_tier_3 = -10
+province_size_penalty_tier_4 = -12.5
+province_size_penalty_tier_5 = -15
+
+rural_primary_province_size_baseline_penalty = -10
 
 #Do we have underserved trade goods?
 # Scope: county

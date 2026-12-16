@@ -1,6 +1,7 @@
 ﻿l_japanese:
  gdp_tgf_coin_artifact: "[tgf_market_holder.GetFirstNamePossessiveNoTooltip]の最初の硬貨"
- gdp_tgf_coin_artifact_desc: "片面には[tgf_market_holder.GetFirstNamePossessive]の顔が刻まれ、そして縁には、商人以外には誰も読めないほどの小さな文字で「[tgf_coin_merchant.GetFirstName]が[tgf_good.Custom('GetTradeGood')]を供給した」と刻まれている。"
+ gdp_tgf_coin_artifact_desc: "この硬貨の片面には[tgf_top_liege.GetTitledFirstNamePossessive]の横顔が刻まれ、もう片面には「[tgf_coin_merchant.GetFirstNamePossessive]の[tgf_good.Custom('GetTradeGood')]より鋳造」と彫り込まれている。"
+ gdp_tgf_coin_artifact_mint_desc: "非常に保存状態のよい硬貨。まるで一度も使われたことがないように見える。片面には「[tgf_coin_merchant.GetFirstNamePossessive]の[tgf_good.Custom('GetTradeGood')]より鋳造」と彫り込まれている。"
  gdp_tgf_smith_weapon_axe: "[tgf_smith_patron.GetFirstNamePossessiveNoTooltip]の[tgf_good.Custom('GetTradeGood')|U]で造った斧"
  gdp_tgf_smith_weapon_dagger: "[tgf_smith_patron.GetFirstNamePossessiveNoTooltip]の[tgf_good.Custom('GetTradeGood')|U]で造った短剣"
  gdp_tgf_smith_weapon_hammer: "[tgf_smith_patron.GetFirstNamePossessiveNoTooltip]の[tgf_good.Custom('GetTradeGood')|U]で造ったハンマー"
@@ -10,10 +11,9 @@
  gdp_tgf_smith_weapon_desc: "[tgf_smith_patron.GetFirstName]がこれまで購入した中で最高の地金から、[tgf_source_county.GetNameNoTier]の[tgf_smith.GetFirstName]が鍛造した品。元の金属の10倍の価値があると、鍛冶職人は請け合った。"
  gdp_tgf_reading_stones_artifact_merchant: "[tgf_lens_merchant.GetFirstNamePossessiveNoTooltip]の読書石"
  gdp_tgf_reading_stones_artifact_lord: "[tgf_market_holder.GetFirstNamePossessiveNoTooltip]の読書石"
- # Seneca, Naturales Quaestiones 1.6.5, on letters enlarged through a glass globe of water - https://en.wikipedia.org/wiki/Magnifying_glass
  gdp_tgf_reading_stones_artifact_desc: "[tgf_source_county.GetNameNoTier]の[tgf_glassmaker.GetFirstName]が研磨した2枚の透明なガラス製のレンズ。セネカは、水を満たしたガラス球を通すと小さな文字が大きく見えると書いている。これらのレンズがあれば、どんな契約書の細かな文字もはっきりと読むことができる。"
  gdp_tgf_showpiece_artifact: "[tgf_showpiece_merchant.GetFirstNamePossessiveNoTooltip]の[tgf_good.GetNameNoTooltip]の飾り棚"
- gdp_tgf_showpiece_artifact_desc: "名だたる[tgf_good.Custom('GetTgfGoodCrafter')]の[tgf_crafter.GetFirstName]が作り上げた品。すべての引き出しには[tgf_showpiece_merchant.GetFirstNamePossessive]の最高級の[tgf_good.Custom('GetTradeGood')]が敷き詰めてある。買い手には開いて見せるが、それ以外の者には固く閉ざされている。"
+ gdp_tgf_showpiece_artifact_desc: "名だたる[SCOPE.Custom('GetTgfGoodCrafter')]の[tgf_crafter.GetFirstName]が作り上げた品。すべての引き出しには[tgf_showpiece_merchant.GetFirstNamePossessive]の最高級の[tgf_good.Custom('GetTradeGood')]が敷き詰めてある。買い手には開いて見せるが、それ以外の者には固く閉ざされている。"
  gdp_tgf_curio_grain: "極上の穀物の束"
  gdp_tgf_curio_grain_desc: "大豊作の年に最良の畑から刈り取られたもの。"
  gdp_tgf_curio_millet: "古い雑穀の壺"

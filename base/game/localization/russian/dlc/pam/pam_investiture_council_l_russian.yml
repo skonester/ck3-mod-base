@@ -5,13 +5,13 @@
  activity_investiture_council_province_desc: "Совет об инвеституре пройдёт здесь."
  activity_investiture_council_host_desc: "Созвать совет об инвеституре, который решит вопрос о назначении духовенства."
  activity_investiture_council_guest_desc: "Участвовать в совете об инвеституре и проголосовать по вопросу о назначении духовенства."
- # Travel plan name (engine looks up TRAVEL_NAME_FOR_<activity key>); without it the raw key showed on travellers.
+ # Travel plan name, looked up as TRAVEL_NAME_FOR_<activity key>
  TRAVEL_NAME_FOR_activity_investiture_council: "[Character.GetFirstNameNoTooltip] отправляется на совет об инвеституре"
  # Reason shown on the guest invite-acceptance for the clergy summoned to the council.
  pam_investiture_council_summons_clergy_value: "Вызов на совет об инвеституре"
  pam_investiture_council_start_log_title: "Собирается совет об инвеституре"
  pam_investiture_council_start_log: "[CHARACTER.GetTitledFirstName|U] [Select_CString(CHARACTER.IsFemale, 'открыла', 'открыл')] совет, который решит вопрос о назначении духовенства."
- # Conclusion-page log entries; their nested effect renders as the activity's "Effects from ..." section
+ # Conclusion page log entries, their effects show in the "Effects from ..." section
  pam_investiture_council_concluded_spiritual_log_title: "Церковь одержала верх"
  pam_investiture_council_concluded_spiritual_log: "[CHARACTER.GetTitledFirstName] [Select_CString(CHARACTER.IsFemale, 'огласила', 'огласил')] решение совета: духовенство вправе назначать только церковь, и ни один правитель не может его смещать."
  pam_investiture_council_concluded_temporal_log_title: "Корона одержала верх"
@@ -24,7 +24,7 @@
  activity_window_character_secular_guest_arrived: "[Concept('activity_guest_short', 'Гость')|E]\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_church_rep: "Консерватор\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_crown_rep: "Инноватор\n[Character.GetShortUINameNoTooltip|U]"
- # The ruling as a single line under the conclusion page's "Effects from ..." readout
+ # The ruling as one line under "Effects from ..." on the conclusion page
  pam_investiture_resolution_spiritual_tt: "[Concept('doctrine', 'Доктрина')|E] назначения духовенства «[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]» заменена на доктрину «[GetDoctrineType('doctrine_clerical_succession_spiritual_fixed_appointment').GetBaseName]»"
  pam_investiture_resolution_temporal_tt: "[Concept('doctrine', 'Доктрина')|E] назначения духовенства «[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]» заменена на доктрину «[GetDoctrineType('doctrine_clerical_succession_spiritual_appointment').GetBaseName]»"
  # Activity phase names + descriptions
@@ -58,15 +58,15 @@
  pam_investiture_council_events.0033.c: "Я попытаюсь купить голоса в поддержку короны."
  pam_investiture_council_events.0033.d: "Я попытаюсь убедить голосующих поддержать корону."
  pam_investiture_council_events.0033.e: "Не стоит связываться."
- # Persuasion feedback toast: simple header, outcome in the tooltip (numbers coloured)
+ # Persuasion feedback toast, with the outcome in its tooltip
  pam_investiture_persuade_toast_title: "Реакция собрания"
  pam_investiture_persuade_toast_swayed_tt: "Вы переубедили следующее число голосующих: #P [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!."
  pam_investiture_persuade_toast_backfired_tt: "Следующее число голосующих изменило мнение из-за вашей ошибки: #N [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!."
- # Secular sway per-side availability (grays the option when there is no one left to win to that side)
+ # Greys out a sway option when nobody is left to win over to that side
  pam_investiture_persuade_target_spiritual_tt: "Ещё остались голосующие, которых можно убедить поддержать церковь"
  pam_investiture_persuade_target_temporal_tt: "Ещё остались голосующие, которых можно убедить поддержать корону"
- # Persuasion duel outcome tooltips (shared by 0032 clergy / 0033 secular). Side-specific (the key names the
- # destination camp) so both perspectives read naturally; only numbers coloured; counts must match the duel tiers.
+ # Persuasion duel outcome tooltips, shared by the clergy and secular events
+ # Vote counts must match the duel tiers
  pam_investiture_persuade_tt_great_innovator: "Убедить до #P 10#! голосующих поддержать церковь."
  pam_investiture_persuade_tt_great_conservative: "Убедить до #P 10#! голосующих поддержать корону."
  pam_investiture_persuade_tt_good_innovator: "Убедить до #P 5#! голосующих поддержать церковь."
@@ -106,6 +106,6 @@
  pam_investiture_council_events.0050.desc.named: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] близится к развязке: скоро пройдет совет, который утвердит правила назначения духовенства.\n\nЭтот совет собирает [investiture_nominee_host.GetTitledFirstName]. Поскольку вы являетесь главой конфессии, все ожидают, что вы примете в нём участие и выразите своё мнение по этому вопросу. Но даже если вы решите не участвовать, вам всё равно доложат о его итогах."
  pam_investiture_council_events.0050.desc: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] близится к развязке: скоро пройдет совет, который утвердит правила назначения духовенства. Поскольку вы сами отказались его собирать, этим займётся старший архиепископ вашей конфессии. Но вы всё равно можете участвовать в этом совете и выразить своё мнение."
  pam_investiture_council_events.0050.a: "Хорошо."
- # Deterministic backstop: the crisis lapses in the Church's favour if no council convenes
+ # If no council convenes, the crisis ends in the Church's favour
  pam_investiture_crisis_lapsed_toast: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetNameNoTooltip|U] завершилась"
  pam_investiture_crisis_lapsed_tt: "Поскольку совет так и не состоялся, [GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName] закончилась победой пастырского жезла: духовенство по-прежнему назначает церковь, и они сохраняют свою должность пожизненно."

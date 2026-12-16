@@ -1254,9 +1254,9 @@
  doctrine_parameter_tenet_simony_venal_head_of_faith: "[head_of_faith|E]는 [excommunication|E] 해제를 위해 제시된 @gold_icon![gold|E]를 항상 수락함"
  doctrine_parameter_simony_gold: "[GetBuildingType('church_treasury_1').GetName] 계열 [building|E]에 [GetTradeGoodType('trade_good_gold').GetNameWithIcon]에 대한 [building_need|E]가 추가되며, 해당 수요가 충족되면 @religious_tax_icon![religious_tax|E]을 부여함"
  doctrine_parameter_tenet_simony_personal_gifts: "선물이 [stress|E]를 감소시키고 약간의 @spiritual_fulfillment_icon![spiritual_fulfillment|E]을 부여하며, 획득하는 [opinion|E]이 #P +25%#! 증가함"
- doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D [ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')] [gold_i] [gold|e]를 보유할 때마다 매년 영적 충만을 X만큼 획득할 확률이 있습니다. 보유한 [gold|E]가 많을수록 확률이 증가합니다#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 채무를 지고 있으면 영적 충만이 감소합니다#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 성물 유물을 [gold|E]로 판매하는 [interaction|E]#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_simony_fulfillment_per_gold: "#D [ROOT.Char.MakeScope.ScriptValue('simony_yearly_gold_value')] [gold_i] [gold|e]를 보유할 때마다 매년 영적 충만을 X만큼 획득할 확률이 있습니다. 보유한 [gold|E]가 많을수록 확률이 증가합니다#!"
+ doctrine_parameter_tenet_simony_fulfillment_in_debt: "#D 채무를 지고 있으면 영적 충만이 감소합니다#!"
+ doctrine_parameter_tenet_simony_relic_artifacts_bonus: "#D 성물 유물을 [gold|E]로 판매하는 [interaction|E]#!"
  pam_simony_tenet_msg_title: "$tenet_simony_default_name$"
  pam_personal_syncretism_county_modifier: "융화주의 수용"
  pam_personal_syncretism_county_modifier_desc: "지역 주민들은 영주 개인의 융화주의적 전통을 존중하고 그 통치 아래 번영합니다."
@@ -1339,7 +1339,7 @@
  tenet_be_fruitful_and_multiply_fruitful_upbringing_devoted_desc: "$tenet_be_fruitful_and_multiply_fruitful_upbringing_desc$"
  tenet_be_fruitful_and_multiply_fruitful_upbringing_desc: "서로 사랑하는 두 사람 사이에서 태어난 아이는 부모의 따뜻한 애정을 느끼며, 다정한 보살핌 속에서 건강하게 자라납니다."
  doctrine_parameter_tenet_be_fruitful_and_multiply_health_boost_after_child: "출생 및 성년 도달 시:\n$BULLET_WITH_TAB$#V 자녀#!가 2년 동안 [GetModifier('tenet_be_fruitful_and_multiply_child_modifier').GetNameWithTooltip] 획득.\n$BULLET_WITH_TAB$#V 부모#!가 2년 동안 [GetModifier('tenet_be_fruitful_and_multiply_parent_modifier').GetNameWithTooltip] 획득."
- doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]의 [GetBuildingType('pb_temple_01').GetName](은)는 [settlement_size_baseline|E]를 추가로 부여하며, 해당 기준치보다 낮을 때 [settlement_size_growth|E]이 빨라짐"
+ doctrine_parameter_tenet_be_fruitful_and_multiply_temple_growth: "[GetDistrictType('temple_district').GetName]의 [GetBuildingType('pb_temple_01').GetName](이)가 [settlement_size|E]를 증가시킴"
  tenet_be_fruitful_and_multiply_child_modifier: "애지중지 보살핌받음"
  tenet_be_fruitful_and_multiply_child_modifier_desc: "다산에 대한 열렬한 경외는 모든 신자가 아이와 그 부모에게 더욱 많은 관심과 보살핌을 기울이게 만듭니다."
  tenet_be_fruitful_and_multiply_parent_modifier: "자녀를 낳아 칭송받음"
@@ -1433,7 +1433,7 @@
  doctrine_parameter_tenet_miles_christi_white_peace_defender_bonus: "같은 [faith|E]을 상대로 방어자로서 [war|E]을 [white_peace|E]으로 끝내면 양측의 [title|E] 등급에 따라 #P 100#! @piety_icon![piety|E] 및 @legitimacy_icon![legitimacy|E]을 부여, 또한 #P 5#! @spiritual_fulfillment_icon![spiritual_fulfillment|E] 부여"
  doctrine_parameter_tenet_miles_christi_combat_fulfillment: "직접 지휘한 [battle|E] 또는 [siege|E]에서 승리하면 #P 3#! @spiritual_fulfillment_icon![spiritual_fulfillment|E] 부여"
  doctrine_parameter_tenet_miles_christi_holy_weapon_blessing: "[holy_relic|E] 무기를 소지한 상태에서 다른 [religion|E]를 상대로 [battles|E]에서 승리하면, 최대 #P 50#!승까지 네 가지 축복을 통해 무기가 강화됨"
- # Philanthrōpia (Charity) tenet — default on Eastern Orthodox; reuses piety_from_gifts_active parameter
+ # Philanthrōpia (Charity) tenet, the default for Eastern Orthodox
  tenet_philanthropia_latin_name: "Caritas" # DO NOT TRANSLATE
  tenet_philanthropia_greek_name: "Philanthrōpía" # DO NOT TRANSLATE
  tenet_philanthropia_default_name: "자애"
@@ -1660,10 +1660,10 @@
  doctrine_parameter_tenet_miaphysitism_deceitful_penalty: "[GetTrait('deceitful').GetName( GetNullCharacter )] [characters|E]: @piety_icon![piety|E] 획득량 #N -10%#!, [clergy|E] [opinion|E] #N -10#!"
  doctrine_parameter_tenet_miaphysitism_open_confession: "당신의 [liege|E]이 당신과 같은 [faith|E]을 믿지 않는 동안 매년 [piety_i]#P [EmptyScope.ScriptValue('minor_piety_gain')|0]#! [piety|E]"
  pam_miaphysitism_open_confession_toast_title: "$tenet_miaphysitism_default_name$"
- doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]이 비교적 흔하게 나타남" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]을 지닌 인물이 추가 보너스를 얻음#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 보편 공의회 논쟁이 추가 보너스를 제공함#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
- doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 보편 공의회 논쟁이 추가 개인 보너스를 제공함#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_more_common: "[GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]이 비교적 흔하게 나타남"
+ doctrine_parameter_tenet_miaphysitism_loyal_trait_bonus: "#D [GetTrait('loyal').GetName( GetNullCharacter )] [trait|E]을 지닌 인물이 추가 보너스를 얻음#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_bonus: "#D 보편 공의회 논쟁이 추가 보너스를 제공함#!"
+ doctrine_parameter_tenet_miaphysitism_ecumenical_debates_personal_bonus: "#D 보편 공의회 논쟁이 추가 개인 보너스를 제공함#!"
  # Hesychasm tenet
  tenet_hesychasm_latin_name: "Hesychasmus" # DO NOT TRANSLATE
  tenet_hesychasm_greek_name: "Hēsykhasmós" # DO NOT TRANSLATE
@@ -1698,7 +1698,7 @@
  tenet_anachoresis_default_historical_glossary: "[Glossary('아나코레시스','tenet_anachoresis_historical_desc')]"
  tenet_anachoresis_historical_desc: "아나코레시스는 그리스어로 물러남을 뜻하는 #weak anakhorēsis#!에서 유래한 말로, 사회를 떠나 광야에 은거한 은수자들이 기도와 단식에 전념하고 악마의 세력에 맞서 영적 투쟁을 벌이며 살아가는 수행 방식입니다. 이러한 은수 생활은 3세기 이집트에서 시작되었습니다. 전통적으로 최초의 그리스도교 은수자로 여겨지는 테베의 성 바오로는 250년경 데키우스 황제의 박해를 피해 테베의 광야로 들어갔습니다.\n\n독수자들은 중세에도 흔히 볼 수 있었으며, 수도원에 딸린 외딴 독방에서 생활하면서 작은 창을 통해 성체를 받아 모셨습니다. 13세기 잉글랜드의 은둔자 지침서(Ancrene Wisse)와 같은 저술에는 남녀 독수자들이 지켜야 할 규율이 정리되어 있었습니다."
  doctrine_parameter_tenet_anachoresis_mystic_trait: "[GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E] 획득"
- doctrine_parameter_tenet_anachoresis_seclusion: "#D 식구가 관상 기도를 위해 장기간 은둔할 수 있는 결단을 잠금 해제#!" #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ doctrine_parameter_tenet_anachoresis_seclusion: "#D 식구가 관상 기도를 위해 장기간 은둔할 수 있는 결단을 잠금 해제#!"
  doctrine_parameter_tenet_anachoresis_meditation_bonus: "당신의 [capital|E] 밖에서 [GetDecisionWithKey('meditate_in_seclusion_decision').GetName] [decision|E]을 내리면 @piety_icon![piety|E]와 @spiritual_fulfillment_icon![spiritual_fulfillment|E]이 #P 증가함#!"
  religious_decision.0211_anachoresis_tt: "#EMP 당신의 [GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )] [personal_tenet|E]로 인하여:#!"
  doctrine_parameter_tenet_anachoresis_always_cave_hermit: "[GetCourtPositionType('cave_hermit_court_position').GetName()] [court_position|E] 잠금 해제"
@@ -1706,7 +1706,7 @@
  pam_anachoresis_meditation_toast: "당신의 [GetTenetType('tenet_anachoresis').GetName( GetPlayer.GetRite )]에서: 은둔 중 명상에서 보너스"
  doctrine_parameter_tenet_anachoresis_solitude_stress_reduction: "#D 인물이 혼자 여행하면 스트레스가 감소하고 개인의 영적 충만을 획득함#!"
  pam_anachoresis_tenet_title: "$tenet_anachoresis_default_name$ [core_tenet|E]"
- # Mortification of the Flesh tenet #TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL#TODO_PAM #TODO_PAM_TENETS #TODO_PAM_CD_KL
+ # Mortification of the Flesh tenet
  tenet_mortification_of_the_flesh_latin_name: "Mortificatio Carnis" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_greek_name: "Nékrōsis tẽs Sarkós" # DO NOT TRANSLATE
  tenet_mortification_of_the_flesh_default_name: "육신의 고행"
@@ -1862,7 +1862,7 @@
  pam_cthonic_redoubts_hike_toast: "산악 도보 여행으로 신앙도 및 영적 충만 획득"
  pam_mystical_birthright_spiritual_leader_toast: "[child.GetShortUIName](이)가 상서로운 생득권을 타고남"
  pam_mystical_birthright_spiritual_leader_toast_tt: "[child.GetShortUIName](이)가 [GetModifier('pam_mystical_birthright_spiritual_leader_modifier').GetNameWithTooltip](을)를 획득함"
- # Output keys of the pam_tenet_popularity_status custom loc: tier badge as shown in the faith view
+ # Tenet popularity badges in the faith view, from the pam_tenet_popularity_status custom loc
  pam_tenet_popularity_status_very_popular: "$tenet_popularity_tier_very_popular$$tenet_popularity_icon_very_popular$"
  pam_tenet_popularity_status_popular: "$tenet_popularity_tier_popular$$tenet_popularity_icon_popular$"
  pam_tenet_popularity_status_neutral: "$tenet_popularity_tier_neutral$$tenet_popularity_icon_neutral$"

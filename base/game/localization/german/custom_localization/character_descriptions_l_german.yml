@@ -375,7 +375,7 @@
  crime_indef_disputed_heritage_desc: "[CHARACTER.Custom('DE_ART_IND_N')] [Select_CString(character.IsFemale,'treulose Täuscherin','treuloser Täuscher')]"
  crime_indef_unmarried_illegitimate_child_desc: "[CHARACTER.Custom('DE_ART_IND_N')] [Select_CString(character.IsFemale,'treulose Täuscherin','treuloser Täuscher')]"
  crime_indef_disguised_usury_desc: "[CHARACTER.Custom('DE_ART_IND_N')] [Select_CString(character.IsFemale,'treulose Täuscherin','treuloser Täuscher')]"
- #Fragments for GetSecretCrimeConfessionIndef; each must read naturally after "confessed to".
+ #Fragments for GetSecretCrimeConfessionIndef, each must read naturally after "confessed to"
  crime_confession_murder: "einen [GetSecretType('secret_murder').GetName] begehen"
  crime_confession_murder_attempt: "einen [GetSecretType('secret_murder_attempt').GetName] unternehmen"
  crime_confession_deviant: "ein [GetSecretType('secret_deviant').GetName] sein"

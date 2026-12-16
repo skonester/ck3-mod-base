@@ -111,7 +111,7 @@
  recipient_secondary_request_realm_priest_replacement_interaction: "候補者"
  request_realm_priest_replacement_ai_different_rite: "私の[Concept( 'realm_priest', actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName )|E]は異なる[rite|E]を信仰している：$VALUE|=+0$"
  new_realm_priest_toast_title: "新しい[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]が任命された"
- # Toast for replacing the seat yourself instead of petitioning the Church (councillor_court_chaplain's on_fired_from_position)
+ # Toast when you replace your realm priest yourself instead of petitioning the Church
  pam_replaced_own_realm_priest_toast: "宮廷聖職者が教会の同意なしに交代した"
  pam_replaced_own_realm_priest_catalyst_tt: "[situation_catalyst|E]#italic 「$catalyst_the_christian_church_requested_realm_priest_replacement_desc$」#!が[the_christian_church|E]で発動する：\n$BULLET_WITH_TAB$[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]に向かって[EmptyScope.ScriptValue('major_plus_situation_catalyst_gain')|+0=]\n$BULLET_WITH_TAB$[GetSituationType('the_christian_church').GetPhaseType('reform_phase').GetName]に向かって[EmptyScope.ScriptValue('medium_situation_catalyst_gain')|+0=]"
  REQUEST_REALM_PRIEST_REPLACEMENT_NOTIFICATION: "我が聖職者である[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName]には本当に頭を抱えてしまいます。[actor.GetPrimaryTitle.GetNameNoTier]のため、そして信仰のためにも、この[actor.GetCouncillor( 'councillor_court_chaplain' ).GetWomanMan]を交代させなければなりません！"
@@ -226,7 +226,7 @@
  appoint_cardinal_interaction_max_cardinals_tt: "あなたの[faith|E]に属する[cardinals|E]は70人未満でなければならない"
  pam_interaction_clerical_gender_tt: "この[rite|E]の「聖職者の性別」の[doctrine|E]と一致していなければならない"
  request_court_chaplain_cardinalate_interaction: "[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]を枢機卿にするよう要請する"
- request_court_chaplain_cardinalate_interaction_desc: "[GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]に嘆願し、[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V]を[college_of_cardinals|E]に叙任してもらう\n\n#help 次期$game_concept_head_of_faith$に選出されるのは[cardinal|E]のみであり、あなたのおかげで帽子を手に入れた$game_concept_cardinal$は手元に置いておく価値があります#!\n\n#weak [actor.GetCouncillor( 'councillor_court_chaplain' ).GetSheHe|U]は自らの$game_concept_cardinalate$を得てあなたの[council|E]の席を退き、他に[external_clerical_puppet|E]がいなければあなたの傀儡となる#!"
+ request_court_chaplain_cardinalate_interaction_desc: "[GetPlayer.Custom('GetCoCHeadOfFaithRiteConcept')]に請願し、[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName|V]を[college_of_cardinals|E]に迎え入れてもらう。これにより[actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]は[court|E]を去り、まだあなたに[external_clerical_puppet|E]がいなければ、あなたの[external_clerical_puppet|E]になる"
  request_court_chaplain_cardinalate_interaction_notification: "我が聖職者である[actor.GetCouncillor( 'councillor_court_chaplain' ).GetCouncilTitleFirstName]は、知恵と弛まぬ献身をもって我が領国の魂を導いてきた。[actor.GetCouncillor( 'councillor_court_chaplain' ).GetHerHim]を枢機卿団に叙任せよ。この信仰に仕える者として、これほど忠実なしもべは他にいないだろう。"
  request_court_chaplain_cardinalate_interaction_toast: "枢機卿職が授与された"
  request_court_chaplain_cardinalate_interaction_decline_toast: "[recipient.GetShortUINameNoTooltip]はあなたの[actor.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName]を[college_of_cardinals|E]に叙任することを拒否した"
@@ -931,9 +931,7 @@
  demand_child_as_monk_ai_rival: "あなたは私の[rival|E]である：$VALUE|=+0$"
  demand_child_as_monk_ai_priest_cloister: "あなたの[ecclesiastical_domicile_building|E]に[GetDomicileBuilding('cloister_01').GetName]がある：$VALUE|=+0$"
  INVITE_DEVOTED_TO_CLERICAL_LIEGE: "聖職者の[liege|E]に誓願を立てている：$VALUE|=+0$"
- # Hook extra-icon tooltips for interactions that show the hook icon. The base
- # game uses <key>_extra_icon: $hook_extra_icon$ for every hook-bearing send
- # option; the following keys were missing in vanilla loc.
+ # Interactions that show the hook icon need a <key>_extra_icon tooltip
  appoint_cardinal_interaction_extra_icon: "$hook_extra_icon$"
  demand_child_as_monk_interaction_extra_icon: "$hook_extra_icon$"
  ecclesiastic_grant_claim_interaction_extra_icon: "$hook_extra_icon$"

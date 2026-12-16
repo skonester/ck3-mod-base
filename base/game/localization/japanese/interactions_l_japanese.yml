@@ -2243,6 +2243,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP: "交易品を選択"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP: "交易カテゴリーを選択"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "地区を選択"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "交易独占権を選択"
  debug_non_market_owners_can_only_commission_players: "[market_owners|E]でない場合はプレイヤーへの[commission|E]のみが可能"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.GetShortUIName]はすでにこの[market|E]でこの[good|E]を取引している"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.GetShortUIName]は、この[good|E]をこの[market|E]に持ち込んで交易することはない。そこでの需要がすでに満たされているか、手の届く範囲に供給元となる[market|E]がないためだ"

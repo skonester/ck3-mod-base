@@ -810,7 +810,7 @@
  ecumenical_council_events.0110.conservatives_custom_halved: "野心的な[ec_conservatives|E]（#V [feature_conservatives_size_halved]#!）"
  ecumenical_council_events.0110.innovators_custom: "野心的な[ec_innovators|E]（#V [feature_innovators_size]#!）"
  ecumenical_council_events.0110.innovators_custom_halved: "野心的な[ec_innovators|E]（#V [feature_innovators_size_halved]#!）"
- # ecumenical_council_events.0111-0129 - Themed sway the group debate-phase pulse events
+ # ecumenical_council_events.0111-0129: themed debate events that sway the group
  ecumenical_council_events.0111.t: "白髪頭の不平家たち"
  ecumenical_council_events.0111.desc: "白髪頭の年長者たちが、言い争いながら辺りをうろついている。\n\n「我々はこれまでいくつもの公会議に参加してきたが、そのすべてで過ちが犯されてきた。そのような歪みを正すどころか、さらに増やそうとしているようだ！」と[lead_conservative.GetTitledFirstName]が不平を漏らす。\n\n「この年老いた[lead_conservative.Custom('RegionalFarmAnimal')]め！お前は前回も同じようなことを言っていた。墓に入るまで文句を言い続けるつもりだろう！」[lead_innovator.GetTitledFirstName]が怒鳴り返す。"
  ecumenical_council_events.0111.support: "この変革が古い過ちを正すのだ！"

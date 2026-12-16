@@ -4391,7 +4391,7 @@ c_liaozhou = {
 		government = celestial_government
 	}
 	1066.1.1 = {
-		holder = han_6509
+		holder = han_7840
 		liege = d_hedong
 		government = celestial_government
 	}

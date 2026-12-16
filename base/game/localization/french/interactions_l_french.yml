@@ -2243,6 +2243,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP: "Choisissez un bien commercial"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP: "Choisissez une catégorie commerciale"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "Choisissez un quartier"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "Choisir le monopole commercial"
  debug_non_market_owners_can_only_commission_players: "Sans être [market_owners|El] on ne peut que demander des [Concept('commission', 'commissions')|E] aux joueurs"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.Custom('FR_le_Char_U_Pi')|U][THIS.Char.GetShortUIName] négocie déjà ce [good|El] dans ce [market|El]"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.Custom('FR_le_Char_U_Pi')|U][THIS.Char.GetShortUIName] ne proposerait pas ce [good|El] sur ce [market|El] : il n’est pas nécessaire ou aucun [market|El] à portée ne peut le mettre à disposition"

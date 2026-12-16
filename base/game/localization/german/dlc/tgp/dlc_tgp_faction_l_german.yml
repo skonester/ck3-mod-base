@@ -125,7 +125,7 @@
  advancement_movement_is_favored_appointment_desc: "Mitglied der [favored_movement_short|El]en [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('advancement_movement').GetName]"
  pro_hegemon_movement_appointment_desc: "Mitglied der [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('pro_hegemon_movement').GetName]"
  pro_hegemon_movement_is_favored_appointment_desc: "Mitglied der [favored_movement_short|El]en [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('pro_hegemon_movement').GetName]"
- conservative_movement_appointment_value: "Ein Mitglied der [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('conservative_movement').GetName], die #bold nicht#! [favored_clique_short|El] ist"
+ conservative_movement_appointment_value: "Ein Mitglied der [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('conservative_movement').GetName], die #bold nicht#! [favored_movement_short|El] ist"
  conservative_movement_is_favored_appointment_desc: "Mitglied der [favored_movement_short|El]en [GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('conservative_movement').GetName]"
  my_pro_hegemon_movement: "[GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('pro_hegemon_movement').GetName]"
  my_expansion_movement: "[GetSituation('dynastic_cycle').GetTopParticipantGroupByKey('expansion_movement').GetName]"

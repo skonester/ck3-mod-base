@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUIName|U]は[target_char.GetShortUINamePossessive]の特許を妨害しようとした"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUIName|U]は[target_char.GetShortUINamePossessive]の[trade_routes|E]を妨害した"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUIName|U]は[target_char.GetShortUINamePossessive]の[trade_routes|E]を妨害しようとした"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUIName|U]が[target_char.GetShortUINamePossessive]の[trade_monopoly|E]を取り消させた"

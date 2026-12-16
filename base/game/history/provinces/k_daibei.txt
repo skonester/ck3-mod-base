@@ -262,23 +262,14 @@
 ####b_shenwu_2
 10065 = { #SHENWU_2
 	holding = castle_holding
-	special_district_slot = hanging_temple_01_district
+	special_district_slot = pagoda_of_fogong_temple_01_district
 
 	# History
 
-	500.1.1 = {
+	1056.1.1 = {
 		districts = {
 			district = {
-				type = hanging_temple_01_district
-				level = 1
-			}
-		}
-	}
-
-	867.1.1 = {
-		districts = {
-			district = {
-				type = hanging_temple_01_district
+				type = pagoda_of_fogong_temple_01_district
 				level = 1
 			}
 		}
@@ -287,7 +278,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = hanging_temple_01_district
+				type = pagoda_of_fogong_temple_01_district
 				level = 1
 			}
 			district = {
@@ -306,7 +297,7 @@
 				level = 3
 			}
 			district = {
-				type = hanging_temple_01_district
+				type = pagoda_of_fogong_temple_01_district
 				level = 1
 			}
 			district = {

@@ -275,7 +275,7 @@ saint_0006 = {
 # Ambrose of Milan
 saint_0007 = {
 	name = "Ambrose_regnal" #Ambrose of Milan
-	rite = "roman_rite"
+	rite = "ambrosian_rite"
 	culture = "roman"
 	trait = just
 	trait = zealous

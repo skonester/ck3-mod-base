@@ -1,6 +1,6 @@
 ﻿l_japanese:
  # Canonizing Saints
- # Christian faiths use Saint/Canonize wording; religions with an attested term for the venerated dead use it (Wali, Divus, Siddha, Kami - see pam_saint_custom_loc.txt); everything else uses Venerated Ancestor/Venerate (matches the vanilla saint trait and 20_pam_flavorization.txt). Three mechanisms: (1) scopeless keys pick the _saint/_va variant via SelectLocalization on the local player's religion, and the _va branch pulls its per-religion noun from a custom loc on GetPlayer; (2) scope-bearing keys whose only divergence is a single word/phrase swap just that fragment via a custom loc, keeping the sentence one key so its saved scopes stay live (called on the saint's scope where one exists, so gendered terms resolve); (3) clause-level scope-bearing keys (petition_sent, 0001.a.tt, 0002.desc, 0003.desc) keep the _saint/_va split and branch in script (triggered_desc), because their wording diverges across several phrases and they lean on multiple saved scopes a custom loc can't carry.
+ # Christian faiths canonize Saints, other faiths venerate their dead under their own term or as Venerated Ancestors
  # Canonize decision
  pam_canonize_saint_decision: "[GetPlayer.Custom('PamVenerateObjectTitle')]を[GetPlayer.Custom('PamCanonizeVenerateVerb')|U]する"
  pam_canonize_saint_decision_desc: "[SelectLocalization( ObjectsEqual( GetPlayer.GetFaith.GetReligion.GetName, GetReligionByKey( 'christianity_religion' ).GetName ), 'pam_canonize_saint_decision_desc_saint', 'pam_canonize_saint_decision_desc_va' )]"
@@ -16,14 +16,14 @@
  pam_canonize_saint_decision_canonize_tt: "選ばれた亡き王朝の一員を[GetPlayer.Custom('PamCanonizeVenerateVerb')|U]し、その遺骸を[GetPlayer.Custom('PamConsecratingEnshrining')]する"
  pam_canonize_saint_decision_choose_1_tt: "あなたの領国内の、対象を祀るための[Concept('ecclesiastical_domicile_building','聖堂')|E]を選択する"
  pam_canonize_saint_decision_choose_1_holy_site_tt: "あなたの領国内のあなたの[faith|EU]の[Concept('holy_site','聖地')|E]の中から、対象を祀るための場所を選択する"
- # Clause-level split kept in script (triggered_desc): three phrases diverge and the sentence needs saint_candidate / consecration_province / petition_recipient, which a custom loc can't all carry.
+ # Split in script with triggered_desc, since a custom loc cannot carry all the saved scopes these need
  pam_canonize_saint_petition_sent_tt_saint: "[saint_candidate.GetFirstName]を聖なる[Concept('canonized','聖人')|E]と認め、[consecration_province.GetName]に祀るための請願書が、承認を得るために[petition_recipient.GetTitledFirstName]へと送られる"
  pam_canonize_saint_petition_sent_tt_va: "[saint_candidate.GetFirstName]を[saint_candidate.Custom('PamVeneratedSaintOrAncestor')]として崇敬し、その遺骸を[consecration_province.GetName]に[GetPlayer.Custom('PamConsecratedEnshrined')]することを求める請願が、[petition_recipient.GetTitledFirstName]の承認を得るために送られる"
- # Sentence stays a single key (saint_candidate / canonizer saved scopes stay live via custom_tooltip); only the canonize/venerate verb swaps, via the PamCanonizeVenerateVerb custom loc.
+ # Only the verb changes, through the PamCanonizeVenerateVerb custom loc
  pam_canonize_saint_hof_chance_tt: "[saint_candidate.GetShortUIName]の美徳の[Concept('trait','特性')|E]の数から判断すると、[canonizer.GetFaith.GetReligiousHead.GetTitledFirstName]がこの人物を[GetPlayer.Custom('PamCanonizeVenerateVerb')]する請願を承認する確率は、約#EMP [saint_candidate.MakeScope.ScriptValue('pam_hof_canonization_accept_chance')|0%]#!である"
  pam_canonize_saint_hof_chance_cynical_tt: "[saint_candidate.GetShortUIName]の美徳の[Concept('trait','特性')|E]の数と、[canonizer.GetFaith.GetReligiousHead.GetTitledFirstName]の冷笑的な性格を相殺して判断すると、[canonizer.GetFaith.GetReligiousHead.GetSheHe]がこの人物を[GetPlayer.Custom('PamCanonizeVenerateVerb')]する請願を承認する確率は、約#EMP [saint_candidate.MakeScope.ScriptValue('pam_hof_canonization_accept_chance_cynical')|0%]#!である"
  pam_canonize_saint_hof_chance_puppet_tt: "[canonizer.GetFaith.GetReligiousHead.GetTitledFirstName]があなたに従っている以上、[saint_candidate.GetShortUIName]を[GetPlayer.Custom('PamCanonizeVenerateVerb')]する請願は#EMP 確実#!に認められるだろう"
- # Custom-loc vocabulary fragments (Christian / per-religion / fallback), referenced only by pam_saint_custom_loc.txt. The surrounding sentences stay full keys so their saved scopes stay live. Terms match the saint flavorization (20_pam_flavorization.txt) and trait names.
+ # Word fragments for pam_saint_custom_loc.txt, matching the saint trait names
  pam_canonize_verb_christian: "列聖"
  pam_canonize_verb_hellenism: "神格化"
  pam_canonize_verb_confucianism: "追尊"
@@ -41,7 +41,7 @@
  pam_saint_noun_taoism: "[Concept('canonized','真人')|E]"
  pam_saint_noun_judaism: "[Concept('canonized','ツァディク')|E]"
  pam_saint_noun_other: "祖霊"
- # Every branch carries its own article (a/an varies per term) - the calling sentence must not add one.
+ # Each term has its own article, so the calling sentence must not add one
  pam_venerated_saint_christian: "聖人"
  pam_venerated_saint_christian_capitalized: "聖人"
  pam_venerated_saint_islam: "ワリ"
@@ -66,7 +66,7 @@
  pam_blessed_ones_taoism: "真人"
  pam_blessed_ones_judaism: "ツァディク"
  pam_blessed_ones_other: "祖霊"
- # Plain bare noun for names/titles/possessives (no concept link, capitalized fallback), via PamSaintOrAncestorTitleNoun.
+ # Plain noun without a concept link for names and titles, used by PamSaintOrAncestorTitleNoun
  pam_saint_title_noun_christian: "聖人"
  pam_saint_title_noun_islam: "ワリ"
  pam_saint_title_noun_hellenism: "ディウス"
@@ -87,7 +87,7 @@
  pam_saint_title_noun_plural_taoism: "真人"
  pam_saint_title_noun_plural_judaism: "ツァディク"
  pam_saint_title_noun_plural_other: "祖霊"
- # Title-cased fallbacks for the name-context commands; the bespoke branches reuse the pam_venerated_saint_* fragments above.
+ # Title case fallbacks for names, the other branches reuse the pam_venerated_saint_* fragments above
  pam_venerated_saint_other_title: "祖霊"
  pam_venerate_object_other: "先祖"
  pam_consecrate_christian: "聖別"
@@ -109,7 +109,7 @@
  pam_choose_consecration_site_decision_tooltip: "選ばれた[GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]を聖別する場所を選択する。"
  pam_choose_consecration_site_decision_confirm: "聖別する"
  pam_choose_consecration_site_decision_select_tt: "[GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]を聖別する場所を選ぶ"
- # Shown on already-occupied sites in the picker (greyed) - one saint rests per site.
+ # Shown greyed out on sites that already hold a saint
  pam_choose_consecration_site_occupied_tt: "この場所に眠る[GetPlayer.Custom('PamSaintOrAncestorNounGeneric')]はほかにいない"
  # Extract relic decision
  pam_extract_relic_decision: "遺物を取り出す"
@@ -187,13 +187,13 @@
  pam_saint_events.0006.a_va: "感謝を捧げよう。"
  pam_saint_events.0006.a.tt: "[relic_artifact.GetName]が取り出され、今やあなたの保管のもとにある。"
  pam_dulia_relic_dynasty_prestige_tt: "[GetTenetType('tenet_dulia').GetName( GetPlayer.GetRite )]の[tenet|E]による効果："
- # Dulia: the faith-wide reward for a canonization, and the message that carries the news to every other ruler of the faith.
+ # Dulia reward for the whole faith after a canonization, and the message telling its other rulers
  pam_dulia_canonization_faith_bonus_tt: "[GetTenetType('tenet_dulia').GetName( GetPlayer.GetRite )]の[tenet|E]により、あなたと同じ[faith|E]を信仰するすべての[ruler|E]が#EMP 5#!年間、$pam_dulia_new_saint_modifier$を得る。"
  pam_dulia_new_saint_message_t: "新たな仲介者"
  pam_dulia_new_saint_message_desc: "[pam_new_saint.GetTitledFirstName]は聖人の列に加えられ、[pam_new_saint.GetFaith.GetName]の信徒たちは、神の御前に新たな仲介者を得た。"
  # Relic benefit requirement (can_benefit on pam_saint_relic_template).
  pam_saint_relic_benefit_faith_tt: "保持者は[CHARACTER.GetShortUIName]と同じ[religion|E]である"
- # Drawn-relic names (one relic type is never repeated per saint - see pam_name_saint_relic_effect) - Relic names and descriptions are faith-neutral ("Holy X of <name>"), so no Saint/Venerated-Ancestor split is needed here.
+ # Relic names suit every faith, so they need no Saint or Venerated Ancestor split
  pam_saint_relic_finger_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]の聖なる指"
  pam_saint_relic_tooth_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]の聖なる歯"
  pam_saint_relic_rib_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]の聖なる肋骨"
@@ -229,7 +229,7 @@
  pam_saint_relic_commentary_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]の注釈書"
  pam_saint_relic_tzitzit_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]のツィーツィート"
  pam_saint_relic_relic_name: "[relic_creator_saint.GetTitledFirstNameNoTooltip]の聖遺物"
- # Drawn-relic descriptions - one per type so the description always matches the name
+ # Relic descriptions, one for each relic type
  pam_saint_relic_finger_desc: "[relic_creator_saint.GetShortUINameNotMe]の聖なる遺骸から取り出された指を納めた、優美な聖遺物箱。"
  pam_saint_relic_tooth_desc: "[relic_creator_saint.GetShortUINameNotMe]の聖なる遺骸から取り出された歯を納めた、優美な聖遺物箱。"
  pam_saint_relic_rib_desc: "[relic_creator_saint.GetShortUINameNotMe]の聖なる遺骸から取り出された肋骨を納めた、優美な聖遺物箱。"

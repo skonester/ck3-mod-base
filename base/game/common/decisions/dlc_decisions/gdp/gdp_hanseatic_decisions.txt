@@ -58,6 +58,8 @@
 	effect = {
 		save_scope_as = hanse_founder
 
+		add_prestige = major_prestige_gain
+
 		if = {
 			limit = { exists = confederation }
 
@@ -84,8 +86,6 @@
 
 			hanseatic_elevate_all_members_effect = { LEAGUE = root.confederation }
 
-			add_prestige = major_prestige_gain
-
 			add_achievement_global_variable_effect = {
 				VARIABLE = ep5_14_league_of_ledgers_achievement_unlocked
 				VALUE = yes
@@ -104,6 +104,9 @@
 					left_icon = root
 				}
 			}
+		}
+		else = {
+			custom_tooltip = found_the_hanseatic_league_decision_tooltip
 		}
 	}
 

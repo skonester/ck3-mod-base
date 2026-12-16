@@ -193,6 +193,7 @@
  sea_palk_bay: "Cieśnina Palk"
  sea_gulf_martaban: "Zatoka Martaban"
  sea_andaman: "Morze Andamańskie"
+ sea_indian_ocean_zone: "Ocean Indyjski"
  #SEA ZONES EAST ASIA
  sea_pacific_ocean: "Ocean Spokojny"
  sea_tungur_bay: "Zatoka Tugurska"
@@ -214,7 +215,7 @@
  sea_hangzhou_bay: "Zatoka Hangzhou"
  sea_taiwan_strait: "Cieśnina Tajwańska"
  sea_luzon_strait: "Cieśnina Luzon"
- sea_west_philippine: "Może Południowochińskie"
+ sea_west_philippine: "Morze Południowochińskie"
  sea_philippine: "Morze Filipińskie"
  sea_lamon_bay: "Zatoka Lamon"
  sea_lagonoy_gulf: "Zatoka Lagonoy"

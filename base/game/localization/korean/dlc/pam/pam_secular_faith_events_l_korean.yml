@@ -1,6 +1,6 @@
 ﻿l_korean:
- # Secular Faith & Rite — ambient (yearly pool) events
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Secular Faith and Rite yearly events
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "당신의 [faith|E]을 넘어선 어느 관습이 당신의 생각에 뿌리를 내렸으며, 당신은 [pam_sf_seeded_tenet.GetBaseName] [core_tenet|E]의 [agnostic_knowledge|E]을 획득했습니다."
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
  pam_sf_friend_godparent: "[CHARACTER.GetShortUIName|U](이)가 [TARGET_CHARACTER.GetShortUIName]의 대부모가 되었으며, 영적 유대가 우정으로 발전했음"
@@ -20,7 +20,7 @@
  pam_sf_rival_bought_office_corresponding: "[TARGET_CHARACTER.GetShortUIName|U](이)가 비용을 치른 이방인에게 [CHARACTER.GetShortUINamePossessiveNoTooltip] 성직을 팔았음"
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUIName|U](이)가 [CHARACTER.GetShortUIName]에게 수도 서원을 강요해 암자 수도원에 강제로 입회시켰음"
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUIName|U](이)가 [TARGET_CHARACTER.GetShortUIName]에게 수도 서원을 강요해 암자 수도원에 강제로 입회시켰음"
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "신부"
  pam_my_liege_reverend_mother: "원장"
  pam_my_liege_captain: "단장"
@@ -261,13 +261,13 @@
  pam_sf_carnal_art_2: "승천하는 강"
  pam_sf_carnal_art_3: "휘감는 덩굴"
  pam_sf_carnal_art_4: "압박하는 포옹"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "쪼개지는 대나무"
  pam_sf_carnal_art_6: "암말의 장난"
  pam_sf_carnal_art_7: "피어나는 연꽃"
  pam_sf_carnal_art_8: "인드라의 아내"
  pam_sf_carnal_art_9: "치솟는 코브라"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "연인의 매듭"
  pam_sf_carnal_art_11: "장미와 가시"
  pam_sf_carnal_art_12: "음유시인의 비밀"

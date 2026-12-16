@@ -8,22 +8,22 @@
  SELECT_TENET: "选择信条"
  REPLACE_TENET: "替换信条"
  SELECT_HOLY_SITE: "选择圣地"
- start_test_select_rite: "#D 测试选择礼仪#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_rite: "#D 测试选择礼仪#!"
  start_test_select_rite_tooltip: "#D 测试选择礼仪#!"
  start_test_select_rite_desc: "#D 测试选择礼仪描述#!"
  start_test_select_rite_confirm: "#D 测试选择礼仪确认#!"
  start_test_select_rite_no_item_selected: "#D 未选择礼仪#!"
- start_test_select_tenet: "#D 测试选择信条#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_tenet: "#D 测试选择信条#!"
  start_test_select_tenet_tooltip: "#D 测试选择信条#!"
  start_test_select_tenet_desc: "#D 测试选择信条描述#!"
  start_test_select_tenet_confirm: "#D 测试选择信条确认#!"
  start_test_select_tenet_no_item_selected: "#D 未选择信条#!"
- start_test_select_character: "#D 测试选择角色#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_character: "#D 测试选择角色#!"
  start_test_select_character_tooltip: "#D 测试选择角色#!"
  start_test_select_character_desc: "#D 测试选择角色描述#!"
  start_test_select_character_confirm: "#D 测试选择角色确认#!"
  start_test_select_character_no_item_selected: "#D 未选择角色#!"
- start_test_select_kingdom: "#D 测试选择王国#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_kingdom: "#D 测试选择王国#!"
  start_test_select_kingdom_tooltip: "#D 测试选择王国#!"
  start_test_select_kingdom_desc: "#D 测试选择王国描述#!"
  start_test_select_kingdom_confirm: "#D 测试选择王国确认#!"
@@ -209,7 +209,6 @@
  pam_decision_events.0005.no_last_rites_warning: "@warning_icon!#X 若你未接受临终圣事：\n$BULLET_WITH_TAB$你失去[legitimacy_i][EmptyScope.ScriptValue('massive_legitimacy_gain')]\n$BULLET_WITH_TAB$$every_zealot_vassal$：\n$TAB$$BULLET_WITH_TAB$对#V 你#!的[opinion|E]降低#N 30#!#!"
  pam_decision_events.0005.secret_reveal: "@alert_icon!#alert_trial 你可能需要揭露一个[secret|E]"
  pam_decision_events.0005.details: "你将有机会[lease|E][titles|E]，或者如果你没有可租赁头衔，则可以向[monastic_holy_orders|E]、[holy_orders|E]或[the_christian_church|E]捐赠[gold|E]——这会为你的[player_heir|E]提供增益[modifiers|E]"
- #TODO_PAM_LK add conditional loc if you're has_trait = incapable
  pam_decision_events.0005.t: "临终圣事：我的最后时刻"
  pam_decision_events.0005.desc.healthtrait: "罪孽使我[death_trait.GetName(soon_dead)|l]，亦恐是我即将离世的原因。"
  pam_decision_events.0005.desc.bad: "我曾努力尊崇[ROOT.Char.GetFaith.HighGodName]，却因骄矜而试图向他洞悉万有的眼目隐藏己罪。\n\n"
@@ -223,8 +222,6 @@
  pam_psalm_51_english: "“得罪了你……我作了你视为恶的事……在你的判决上，显出你公义，在你的断案上，显出你的正直。”"
  SACRAMENTARY_GLOSS: "圣事礼典，或称#EMP 礼典#!，是基督教主教或司铎在礼仪中使用的书籍。因时代和地区不同，书中可能包含诵读或咏唱的经文，以及施行圣事所需的祷文。"
  pam_decision_events.0006.t: "终傅圣事：我的罪孽常在我眼前"
- #TODO_PAM_LK polish, conditional loc for if purgatory is approved
- #TODO_PAM_LK polish, conditional loc for non-believers or cynics
  pam_decision_events.0006.intro: "“是人都会犯错。但没有忏悔，就没有赦免。”[confessor.GetTitledFirstName]说。"
  #pam_decision_events.0006.intro.purgatory: "Though I shrink from light shone now on my wrongdoings, this short discomfort is better than an eternity trapped in cleansing fire."
  pam_decision_events.0006.desc.bad: "\n\n我的罪孽巨大且频繁。我的灵魂沉重不堪，被撒旦灼热的手指紧紧攥着，他决意要夺走那显然已属于他的。\n\n"
@@ -240,8 +237,6 @@
  pam_decision_events.0006.b: "有些罪应当随我入土。"
  pam_decision_events.0006.b.flavor: "你告明了一些罪过，但保留了那些可能牵连他人的秘密。"
  pam_decision_events.0007.t: "终傅圣事：圣体、圣血与圣油"
- #TODO_PAM_LK conditional loc for non-believers or cynics
- #TODO_PAM_LK conditional loc if transubstantiation is approved
  pam_decision_events.0007.intro: "我的罪恶已然清算。欠一百德纳与欠一万塔冷通，终究是截然不同的两码事。\n\n此时，我的告解神父将祝圣过的饼与酒递到了我面前。"
  pam_decision_events.0007.desc.bad: "此刻，当我主的圣体圣血呈现眼前，我仍听见小鬼们的窃窃私语，求我交出灵魂，好使我继续存活，沉溺于世俗的享乐。\n\n"
  pam_decision_events.0007.desc.good: "倾吐重负之后，我欣然迎接死亡的怀抱。我渴望恭领我主的圣体圣血，因我即将与主相偕于天乡。\n\n"
@@ -324,7 +319,7 @@
  enact_a_bull_decision_option_tenet_stance_permitted_desc: "颁布[Concept( 'papal_bull', '诏书' )|E]允许一项新[core_tenet|E]"
  enact_a_bull_decision_option_tenet_stance_forbidden: "禁止信条"
  enact_a_bull_decision_option_tenet_stance_forbidden_desc: "颁布[Concept( 'papal_bull', '诏书' )|E]禁止一项[core_tenet|E]"
- # List-iterator header for the character_tenet list (e.g. the Permit/Forbid a Tenet option requirements in the Enact a Bull decision)
+ # Header for character_tenet list requirements, such as in the Enact a Bull decision
  any_character_tenet: "你[tenet_knowledge|E]的任意[core_tenet|E]"
  enact_a_bull_decision_crusade_trigger_tt: "你必须拥有至少[GetLaw('church_authority_1').GetName][church_authority|E]，或者[the_christian_church|E]必须处于[GetSituationType('the_christian_church').GetPhaseType('crusade_phase').GetName][the_christian_church_chapter_short|E]"
  bull_option_crusade_tooltip: "$enact_a_bull_decision_option_crusade_desc$"
@@ -575,8 +570,7 @@
  pam_promulgate_word_of_pious_deeds_decision_desc: "我的文书厅汇编了一篇赞美我基督般事迹的颂词。尽管自颂美德有失体面，但亲近之人仍愿将我的虔诚之名传遍所有[ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]耳中。\n\n如此一来，传言或将四起——称我是那最有资格登上圣伯多禄宝座的[ROOT.Char.GetWomanMan]……乃至更远。"
  pam_promulgate_word_of_pious_deeds_decision_desc_tooltip: "对[Select_CString(ROOT.Char.GetReligiousSuperior.IsValid, ROOT.Char.GetReligiousSuperior.GetPrimaryTitle.GetName, ROOT.Char.GetPrimaryTitle.GetName)]的#V 选举分数提高#!：#P +30#!或提高[canonization|E]概率"
  pam_promulgate_word_of_pious_deeds_decision_tooltip_effect: "选择其一：\n\t$EFFECT_LIST_BULLET$花费[piety|E]#V 提高对[praise_worthy_priest_superior_title.GetName]的选举分数#!\n\t$EFFECT_LIST_BULLET$提高你在未来[canonization|E]的概率"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
- pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!" #TODO_PAM_MA
+ pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!"
  pam_promulgate_word_of_pious_deeds_decision_confirm: "允许他们赞颂！"
  cardinal_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "你是[cardinal|E]"
  domicile_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "你的[domicile|E]必须拥有[GetDomicileBuilding('chancery_01').GetName][domicile_building|E]或更高"
@@ -603,7 +597,6 @@
  pam_decision_events.0015.desc.good: "\n\n没错，我确是主的器皿，是祂在尘世之美的化身。"
  pam_decision_events.0015.desc.neutral: "\n\n尽管赞誉之词不绝于耳，唯有死后，我方能知晓自己的灵魂是否与主同在。"
  pam_decision_events.0015.desc.outro: "\n\n“……诚然，凭借[praise_worthy_priest.GetHerHis]事迹的义德，这正是那有朝一日堪当领导教会的伟人之样式！”"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
  pam_decision_events.0015.a: "“与主同在，无事不可能！”"
  pam_decision_events.0015.a.tt: "$pam_decision_events.0015.b.tt$，且$pam_decision_events.0015.c.tt$"
  pam_decision_events.0015.b: "“我名下已有诸多奇迹。”"
@@ -644,17 +637,17 @@
  pam_persecute_tenet_select_tt: "必须选择一个[core_tenet|E]"
  pam_persecute_tenet_decision_no_item_selected: "未选择[core_tenet|E]"
  pam_tenet_can_be_persecuted_tt: "是#V 你的#![personal_tenet|E]"
- # HoF Tenet Stance — shared selection requirement
+ # Shared selection requirement for the Head of Faith tenet stances
  pam_tenet_stance_select_tt: "必须选择一个[core_tenet|E]"
  pam_tenet_stance_can_be_permitted_tt: "已经在你的[faith|E]拥有[permitted_tenet_status|E]或[core_tenet_status|E]地位"
  pam_tenet_stance_can_be_prohibited_tt: "已经在你的[faith|E]拥有[prohibited_tenet_status|E]或[core_tenet_status|E]地位"
- # HoF Tenet Stance — Permit a Tenet decision
+ # Head of Faith tenet stance: Permit a Tenet decision
  pam_permit_tenet_decision: "允许信条"
  pam_permit_tenet_decision_desc: "在我们信仰边缘长久低声传诵的教义，值得光明正大的认可。将[ROOT.Char.GetFaith.HighGodNamePossessive|U]的祝福赋予一个[core_tenet|E]，将其提升至[permitted_tenet_status|E]地位。"
  pam_permit_tenet_decision_tooltip: "批准[core_tenet|E]作为[ROOT.Char.GetFaith.GetName]中的[permitted_tenet_status|E]信条，并向信仰内的所有统治者宣告。"
  pam_permit_tenet_decision_confirm: "赐予[ROOT.Char.GetFaith.HighGodNamePossessive|U]的祝福"
  pam_permit_tenet_decision_no_item_selected: "未选择[core_tenet|E]"
- # HoF Tenet Stance — Forbid a Tenet decision
+ # Head of Faith tenet stance: Forbid a Tenet decision
  pam_prohibit_tenet_decision: "禁止信条"
  pam_prohibit_tenet_decision_desc: "偏离正路的教义必须被指明其本质。将一个[core_tenet|E]定为[prohibited_tenet_status|E]信条，好让信众知道要避开它。"
  pam_prohibit_tenet_decision_tooltip: "将一个[core_tenet|E]定为[ROOT.Char.GetFaith.GetName]的[prohibited_tenet_status|E]信条，并向信仰内的所有统治者宣告。"

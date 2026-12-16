@@ -5,13 +5,13 @@
  activity_investiture_council_province_desc: "ここで叙任権会議を開催する。"
  activity_investiture_council_host_desc: "叙任権会議を招集し、聖職者の任命をめぐる問題に決着をつける。"
  activity_investiture_council_guest_desc: "叙任権会議に出席し、聖職者の任命について意見を述べる。"
- # Travel plan name (engine looks up TRAVEL_NAME_FOR_<activity key>); without it the raw key showed on travellers.
+ # Travel plan name, looked up as TRAVEL_NAME_FOR_<activity key>
  TRAVEL_NAME_FOR_activity_investiture_council: "叙任権会議への[Character.GetFirstNamePossessiveNoTooltip]の旅"
  # Reason shown on the guest invite-acceptance for the clergy summoned to the council.
  pam_investiture_council_summons_clergy_value: "叙任権会議への招集"
  pam_investiture_council_start_log_title: "叙任権会議の開催"
  pam_investiture_council_start_log: "[CHARACTER.GetTitledFirstName]は、聖職者の任命をめぐる問題に決着をつけるため、叙任権会議を開会した。"
- # Conclusion-page log entries; their nested effect renders as the activity's "Effects from ..." section
+ # Conclusion page log entries, their effects show in the "Effects from ..." section
  pam_investiture_council_concluded_spiritual_log_title: "教会の勝利"
  pam_investiture_council_concluded_spiritual_log: "[CHARACTER.GetTitledFirstName]は会議の裁定を宣言した。聖職者を叙任するのは教会のみとし、王室が退位させることはできない。"
  pam_investiture_council_concluded_temporal_log_title: "王権の勝利"
@@ -24,7 +24,7 @@
  activity_window_character_secular_guest_arrived: "[activity_guest_short|E]\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_church_rep: "保守派\n[Character.GetShortUINameNoTooltip|U]"
  activity_window_character_conclusion_crown_rep: "改革派\n[Character.GetShortUINameNoTooltip|U]"
- # The ruling as a single line under the conclusion page's "Effects from ..." readout
+ # The ruling as one line under "Effects from ..." on the conclusion page
  pam_investiture_resolution_spiritual_tt: "「聖職者の任命」の[doctrine|E]が「[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]」から「[GetDoctrineType('doctrine_clerical_succession_spiritual_fixed_appointment').GetBaseName]」に変更された"
  pam_investiture_resolution_temporal_tt: "「聖職者の任命」の[doctrine|E]が「[GetDoctrineType('doctrine_clerical_succession_conditional').GetBaseName]」から「[GetDoctrineType('doctrine_clerical_succession_spiritual_appointment').GetBaseName]」に変更された"
  # Activity phase names + descriptions
@@ -58,15 +58,15 @@
  pam_investiture_council_events.0033.c: "買収して王権側に票を入れさせよう。"
  pam_investiture_council_events.0033.d: "説得して王権側に票を入れさせよう。"
  pam_investiture_council_events.0033.e: "関わらないでおこう。"
- # Persuasion feedback toast: simple header, outcome in the tooltip (numbers coloured)
+ # Persuasion feedback toast, with the outcome in its tooltip
  pam_investiture_persuade_toast_title: "一同が反応を示す"
  pam_investiture_persuade_toast_swayed_tt: "#P [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!人をこちらの側に引き込んだ。"
  pam_investiture_persuade_toast_backfired_tt: "失策により、#N [investiture_persuader.MakeScope.Var('investiture_swayed_count').GetValue|0]#!人を反対陣営に回してしまった。"
- # Secular sway per-side availability (grays the option when there is no one left to win to that side)
+ # Greys out a sway option when nobody is left to win over to that side
  pam_investiture_persuade_target_spiritual_tt: "まだ教会側に引き込める投票者がいる"
  pam_investiture_persuade_target_temporal_tt: "まだ王権側に引き込める投票者がいる"
- # Persuasion duel outcome tooltips (shared by 0032 clergy / 0033 secular). Side-specific (the key names the
- # destination camp) so both perspectives read naturally; only numbers coloured; counts must match the duel tiers.
+ # Persuasion duel outcome tooltips, shared by the clergy and secular events
+ # Vote counts must match the duel tiers
  pam_investiture_persuade_tt_great_innovator: "最大#P 10#!人を教会側に引き込む。"
  pam_investiture_persuade_tt_great_conservative: "最大#P 10#!人を王権側に引き込む。"
  pam_investiture_persuade_tt_good_innovator: "最大#P 5#!人を教会側に引き込む。"
@@ -106,6 +106,6 @@
  pam_investiture_council_events.0050.desc.named: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]は終わりを迎えようとしており、聖職者の任命をめぐる問題に決着をつけるため、叙任権会議が開かれる。\n\n[investiture_nominee_host.GetTitledFirstName]が会議の開催を引き受けた。宗教指導者として、会議に出席し、聖職者の任命について意見を述べることになる。ただし、欠席しても結果は知らされる。"
  pam_investiture_council_events.0050.desc: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]は終わりを迎えようとしており、聖職者の任命をめぐる問題は、会議で決着をつけなければならない。自ら主催しないため、代わって同じ信仰の有力な大司教がその役目を引き受ける。それでも、会議に出席して意見を述べることはできる。"
  pam_investiture_council_events.0050.a: "よかろう。"
- # Deterministic backstop: the crisis lapses in the Church's favour if no council convenes
+ # If no council convenes, the crisis ends in the Church's favour
  pam_investiture_crisis_lapsed_toast: "[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetNameNoTooltip]の終結"
  pam_investiture_crisis_lapsed_tt: "会議が開かれないまま、[GetSituationType('the_christian_church').GetPhaseType('investiture_crisis').GetName]は教会側に有利な形で幕を閉じた。今後は教会が聖職者を任命し、生涯その職に留まる。"

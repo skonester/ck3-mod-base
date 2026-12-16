@@ -164,7 +164,7 @@ war = {
 	}
 	casus_belli = sons_of_lothbrok_invasion_cb
 	attackers = { 163111 }
-	defenders = { 163064 163102 33358 }
+	defenders = { 163064 }
 }
 
 #Sons of Lothbrok Invasion of Northumberland and Lothian

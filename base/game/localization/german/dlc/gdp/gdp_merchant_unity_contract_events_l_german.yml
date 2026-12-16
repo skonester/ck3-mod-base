@@ -98,7 +98,7 @@
  gdp_merchant_unity_contract.1021.desc.assurances_given.three: "die Einheimischen gut auf die richtige Seite geholt wurden."
  gdp_merchant_unity_contract.1021.desc.assurances_given.two: "die Einheimischen einigermaßen zufrieden sind mit meinen Bemühungen."
  gdp_merchant_unity_contract.1021.desc.assurances_given.one_or_less: "ich keinesfalls das Vertrauen der Einheimischen gewonnen habe."
- gdp_merchant_unity_contract.1021.desc.body: "\n\n[local_ruler.GetTitleAsNameNoTooltip|U] gähnt. „Nun kommt schon! Was ist mit"
+ gdp_merchant_unity_contract.1021.desc.body: "\n\n[local_ruler.Custom('DE_ART_DEF_S_N')|U] [local_ruler.GetTitleAsNameNoTooltip] gähnt. „Nun kommt schon! Was ist mit"
  gdp_merchant_unity_contract.1021.desc.irregularity.missing: "diesen fehlenden Lieferungen?“"
  gdp_merchant_unity_contract.1021.desc.irregularity.quality: "diesen Waren von mangelhafter Güte?“"
  gdp_merchant_unity_contract.1021.desc.irregularity.dues: "diesen unbezahlten Kosten?“"

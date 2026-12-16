@@ -921,12 +921,14 @@ window = {
 				hbox = {
 					layoutpolicy_horizontal = expanding
 					margin = { 8 8 }
+					spacing = 4
 
 					portrait_head_small = {}
 
 					vbox = {
 						layoutpolicy_horizontal = expanding
-						margin_left = 8
+						margin_left = 2
+						max_width = 175
 
 						text_single = {
 							text = "TRADE_MARKET_OWNER_LABEL"
@@ -975,36 +977,37 @@ window = {
 							}
 						}
 					}
-					# Timed Modifiers
-					hbox = {
-						spacing = 3
 
-						flowcontainer = {
-							datamodel = "[DataModelFirst( TradeMarketWindow.GetTimedModifiers, Min_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)4' ) )]"
-							visible = "[DataModelHasItems( TradeMarketWindow.GetTimedModifiers )]"
-							spacing = 2
-							ignoreinvisible = yes
+					flowcontainer = {
+						visible = "[DataModelHasItems( TradeMarketWindow.GetTimedModifiers )]"
 
-							item = {
-								modifier_item_icon = {
-									size = { 24 24 }
+						spacing = 2
+						wrap_count = 2
+						ignoreinvisible = yes
+						datamodel = "[DataModelFirst( TradeMarketWindow.GetTimedModifiers, Min_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)5' ) )]"
+						item = {
+							modifier_item_icon = {
+								size = { 24 24 }
 
-									blockoverride "icon_data" {
-										using = tooltip_ne
-									}
+								blockoverride "icon_data" {
+									using = tooltip_ne
 								}
 							}
 						}
 
 						text_single = {
-							visible = "[GreaterThan_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)4' )]"
-							min_width = 30
-							max_width = 30
+							visible = "[GreaterThan_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)5' )]"
+							size = { 24 24 }
 
-							raw_text = "+[Subtract_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)4' )]"
+							background = {
+								using = Background_Area_Dark
+							}
+
+							raw_text = "+[Subtract_int32( GetDataModelSize( TradeMarketWindow.GetTimedModifiers ), '(int32)5' )]"
 							align = center|nobaseline
-							using = tooltip_se
+							autoresize = no
 
+							using = tooltip_se
 							tooltipwidget = {
 								scrolltip = {
 									blockoverride "scrolltip_header" {
@@ -1035,9 +1038,14 @@ window = {
 							}
 						}
 					}
+
+					expand = {}
+
 				}
+
 				vbox = {
 					layoutpolicy_horizontal = expanding
+					max_width = 220
 
 					# Trade Posts
 					hbox = {
@@ -1104,9 +1112,9 @@ window = {
 
 			hbox = {
 				layoutpolicy_horizontal = expanding
-				margin = { 12 8 }
+				margin = { 12 4 }
 				ignoreinvisible = yes
-				min_height = 64
+				min_height = 60
 
 				# Prosperity
 				hbox = {
@@ -1131,12 +1139,9 @@ window = {
 				expand = {}
 
 				### TOLL LEVEL ###
-				hbox = {
-					spacing = 10
+				vbox = {
 					ignoreinvisible = yes
 					using = tooltip_se
-
-					
 
 					text_single = {
 						datacontext = "[TradeMarketWindow.GetTollIncomeTooltip]"
@@ -3410,7 +3415,6 @@ types TradeMarketTypes
 						visible = "[TradeMonopoly.IsExploitative]"
 						size = { 100% 100% }
 						texture = "gfx/interface/icons/trade/icon_trade_monopoly_exploitative_frame.dds"
-
 					}
 
 					icon = {
@@ -3565,7 +3569,7 @@ types TradeMarketTypes
 		}
 
 		icon = {
-			visible = "[Not( TradeMonopoly.CanCharacterTrade( GetPlayer ) )]"
+			visible = "[Nor( TradeMonopoly.CanCharacterTrade( GetPlayer ), TradeMonopoly.IsDormant )]"
 			block "check_size" {
 				size = { 20 20 }
 			}
@@ -3576,6 +3580,25 @@ types TradeMarketTypes
 				using = Color_Black
 				glow_radius = 3
 				alpha = 0.8
+			}
+		}
+
+		icon_overlay_mask = {
+			visible = "[And( Not( TradeMonopoly.CanCharacterTrade( GetPlayer ) ), TradeMonopoly.IsDormant )]"
+			block "check_size" {
+				size = { 20 20 }
+			}
+
+			texture = "gfx/interface/icons/flat_icons/dormant_masked.dds"
+
+			blockoverride "master_color_frame" {
+				frame = 2
+			}
+
+			modify_texture = {
+				color = { 1 1 1 1 }
+				blend_mode = overlay
+				alpha = 0.4
 			}
 		}
 	}
@@ -3896,6 +3919,11 @@ types TradeMarketTypes
 										texture = "gfx/interface/icons/symbols/icon_alert.dds"
 										visible = "[Not( IsDataModelEmpty( TradeMarketItem.GetBlockingMonopolies ) )]"
 									}
+
+									icon_trade_market_dormant_monopolies = {
+										parentanchor = top|right
+										position = { 3 -3 }
+									}
 								}
 							}
 						}
@@ -4125,6 +4153,11 @@ types TradeMarketTypes
 										alwaystransparent = yes
 										texture = "gfx/interface/icons/symbols/icon_alert.dds"
 										visible = "[Not( IsDataModelEmpty( TradeMarketItem.GetBlockingMonopolies ) )]"
+									}
+
+									icon_trade_market_dormant_monopolies = {
+										parentanchor = top|right
+										position = { 3 -3 }
 									}
 								}
 							}

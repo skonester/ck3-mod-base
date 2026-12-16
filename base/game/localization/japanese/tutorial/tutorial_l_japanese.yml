@@ -231,7 +231,7 @@
  lesson_basics_interacting_2_desc: "まずは基本から始めましょう。この世に金が嫌いな人はいませんね！試しに、[player_heir|E]に賄賂を贈ってみましょう。\n\n#TUT ほとんどの[interactions|E]は、選択時に詳細な情報が書かれた二つめのウィンドウを表示します。あなたはそのウィンドウで行動を実行もしくはキャンセルするかを選ぶことができます。#!"
  lesson_basics_send_gift_tt: "#TUT_KW 贈り物#!を実行してみましょう$game_concept_heir$に行動を起こしてみましょう"
  lesson_basics_interacting_3: "贈り物をした ($lesson_basics_interacting$)"
- lesson_basics_interacting_3_desc: "お見事です！あなたはほかのキャラクターの[opinion|E]を#P 上げる#! ことに成功しました。\n\n#TUT 画面上部の#bold メッセージフィード#! に注目してください。ここには#EMP ちょっと興味深いが重要でない#! 情報が表示され、しばらくすると消えます。#!\n\n家族の絆のように、一部の好感度補正は永続的なものです。しかし、お金を贈られた記憶が次第に薄れていくように、ほかの好感度補正は時間とともに弱まっていきます…\n\n#TUT ほかのキャラクターの「好感度」の数値の上にカーソルを乗せると、さまざまな数字がどこから来ているのかを正確に知ることができます。あなたが好かれているのは婚姻同盟があるからですか？ 黄金の贈り物をしたからですか？ それとも単に、あなたの正直な性格が認められたからでしょうか？#!"
+ lesson_basics_interacting_3_desc: "お見事です！誰かがあなたに抱く[opinion|E]が#P 向上#! しました。\n\n#TUT 画面上部の#bold メッセージ#!に注目してください。ここには#EMP ちょっと興味深いが重要でない#!情報が表示され、しばらくするとその情報は消えます。#!\n\n家族の絆のように、一部の好感度補正は永続的なものです。しかし、お金を贈られた記憶が次第に薄れていくように、ほかの好感度補正は時間とともに弱まっていきます。\n\n#TUT ほかのキャラクターの「好感度」の数値の上にカーソルを乗せると、さまざまな数字がどこから来ているのかを正確に知ることができます。あなたが好かれているのは婚姻同盟があるからですか？黄金の贈り物をしたからですか？それとも単に、あなたの正直な性格が認められたからでしょうか？#!"
  #Generational Gameplay
  lesson_basics_many_lives_1: "家族を大切に ($lesson_basics_succession$)"
  lesson_basics_many_lives_1_desc: "さて次は、あなたの[dynasty|E]について説明していきましょう。ゲームが進むと、あなたの[character|E]が運悪く「事故」に遭ったり、重い病を患ったりでもしない限りは、歳をとっていずれは死を迎えます。\n\n物語はそこで終わりではありません。#N ゲームオーバー#! になるのは、あなたの王朝に一人も後継者が存在しない場合だけです！"
@@ -283,7 +283,7 @@
  lesson_basics_landed_titles: "領土と称号 ($lesson_basics_titles$)"
  lesson_basics_landed_titles_desc: "あなたの[dynasty|E]に属する全キャラクターが所領を持っているわけではありませんが、地図上の全所領にはそれを#EMP 領有している#! キャラクターが存在します。\n\n時にそれはあなたであり、時にそれはあなたの[vassals|E]であり、また時にそれは全く別の[realm|E]であったりします(その多くは$game_concept_vassals$を従えるか、あるいは誰かの封臣となっています)。"
  lesson_basics_de_jure_titles: "称号 ($lesson_basics_titles$)"
- lesson_basics_de_jure_titles_desc: "大多数の[titles|E]はピラミッドに近い階層に属している、$game_concept_title$ [title_tier|E]次第：\n\n[county|E] — 伯爵または女伯爵に統治される\n[duchy|E] — 公爵または女公爵に統治される\n[kingdom|E] — 王または女王に統治される\n[empire|E] — 皇帝または女帝に統治される\n[hegemony|E] — 覇者に統治される\n\n全ての$game_concept_title$は合法的 — #EMP 技術的に#!、実際にはない場合もある — $game_concept_title$の下位に存在し、$game_concept_title_tier$より1個上に位置されています。もしこれらの上級称号の保持者（作成者）が命令を執行するための影響力を十分に持っている場合、全ての$game_concept_county$は$game_concept_duchy$の一部となり、$game_concept_duchy$は$game_concept_kingdom$の一部、$game_concept_kingdom$は$game_concept_empire$の一部となります。\n\n 注意：これらの称号にはダイナミック的な名称が多数あり — 現在あなたの[ruler|E]は[duchy|E]階級|レベルに該当する\"小王国\"を担当しています。\n\n[barons|E]（すでに1人与えられている — $cn_inis$の市長）という、[Concept( 'count', '伯爵位' )|E]の下位に存在する#EMP 一つの領地#!の小さき統治者も存在します。男爵領階級|レベルの[characters|E]の重要性は基本低く、プレイ不可になっています。"
+ lesson_basics_de_jure_titles_desc: "大多数の[titles|E]は、それぞれの$game_concept_title$の[title_tier|E]に応じたピラミッド状の階層に属しています。\n\n[barony|E]——男爵または女男爵が統治\n[county|E]——伯爵または女伯爵が統治\n[duchy|E]——公爵または女公爵が統治\n[kingdom|E]——王または女王が統治\n[empire|E]——皇帝または女帝が統治\n[hegemony|E]——覇者が統治\n\n$game_concept_title$はいずれも、法的に一つ上の$game_concept_title_tier$の$game_concept_title$に属しています。たとえば、各$game_concept_county$は一つの$game_concept_duchy$の一部となります。\n\n#TUT 注：これらの称号には多くの動的な名称が存在します。現在のあなたの[ruler|E]は「小王国」を統治していますが、これは[duchy|E]階級に相当します。#!"
  lesson_basics_de_jure_cbs: "慣習的$lesson_basics_de_jure_titles$"
  lesson_basics_de_jure_cbs_desc: "なぜ「法的に」という言葉を使うかというと、『Crusader Kings III』が歴史の「もし」を楽しむゲームである以上、ある[king|E]が#EMP 実際に#! その[kingdom|E]に含まれると「されている」すべての[titles|E]を支配している保証が全く無いからです。\n\n私たちはこの$game_concept_title$の序列のことを[de_jure|E]と呼び、この階層構造が崩れている場合には、序列から外れてしまった領地を巡って戦争を宣言できる場合がよくあるのです。\n\n#TUT 公爵領マップモードに切り替えると確認できますが、あなたが$d_munster$[duchy|E]の統治者であるため、$c_desmond$[county|E]は「法的には」あなたの領国の一部とされています。#!"
  lesson_basics_de_jure_cbs_complete_1: "$lesson_basics_de_jure_cbs$"
@@ -303,7 +303,7 @@
  #Vassals
  lesson_basics_vassals_concept: "封臣（$lesson_basics_vassals$）"
  lesson_basics_realm_view_tt: "画面右に領国画面を開いてみましょう（ハイライトされています）"
- lesson_basics_vassals_tab_tt: "臣下タブを確認してみましょう"
+ lesson_basics_vassals_tab_tt: "「臣下」タブを確認してみましょう"
  lesson_basics_vassals_concept_desc: "[ruler|E]として、あなたは一人以上の[vassal|E]の[liege|E]である場合が多くなります。封臣とは、あなたに忠誠を誓っている$game_concept_rulers$のことです。よって、あなたの[realm|E]の一部でもあります。\n\n#TUT 封臣はあなたに[gold|E] （[taxes|E]）と、兵士（[levies|E]）をもたらします。\n\n誰かの$game_concept_liege$であり、同時に別の誰かの$game_concept_vassal$であるということも起こり得ます。#!"
  lesson_basics_vassals_concept_complete_2: "$lesson_basics_vassals_concept$"
  lesson_basics_vassals_concept_great_job: "$lesson_basics_vassals_concept$"
@@ -388,7 +388,7 @@
  lesson_basics_levies_desc: "いかなる戦争においても、最も重要となる出来事は[battles|E]です。戦闘は、[armies|E]同士によって戦われます。あなたが持っている兵士の大半は[levies|E]ですが、[men_at_arms|E]を雇用して$game_concept_army$を大きくすることもできます。\n\n#TUT 戦局が悪化した場合には[mercenaries|E]を雇うこともできます。ただし、雇うための[gold|E]が必要になります。#!"
  lesson_basics_military_view_tt: "軍事画面を開いてみましょう（ハイライトされています）"
  lesson_basics_rally_points: "戦争（$lesson_basics_war$）"
- lesson_basics_rally_points_desc: "[war|E]が始まると、大きな「$RAISE_ALL$」ボタンを一回クリックするだけで[armies|E]を招集することができます。このボタンは画面下部に表示されます。もちろん、この軍事画面からでも「$RAISE_ALL$」は可能です。\n\n$game_concept_war$が終わった際は、新たな$game_concept_war$を始める前に招集した軍を解散する必要があります。\n\n#TUT [rally_points|E]とは、[levies|E]と[men_at_arms|E]をあなたの指揮の下に集合させる場所のことです。招集された軍勢は集結地に現れます。#!"
+ lesson_basics_rally_points_desc: "[war|E]が始まると、大きな「$RAISE_ALL$」ボタンを1回クリックするだけで[armies|E]を招集することができます。このボタンは画面下部に表示されます。もちろん、この軍事画面からでも$RAISE_ALL$できます。\n\n$game_concept_war$が終わった際は、新たな$game_concept_war$を始める前に招集した軍を解散する必要があります。\n\n#TUT [rally_points|E]とは、[levies|E]と[men_at_arms|E]をあなたの指揮の下に集合させる場所のことです。招集された軍勢は[rally_points|E]に現れます。#!"
  lesson_basics_casus_belli: "戦争（$lesson_basics_war$）"
  lesson_basics_casus_belli_desc: "[war|E]を始めるには、そのための正当な理由、すなわちほかの[ruler|E]に対する[casus_belli|E]が必要になります。\n\n$game_concept_casus_belli$を得るには、戦争目標の[rightful_liege|E]となる[de_jure|E][titles|E]を保持している場合であったり、[claims|E]を継承している場合であったり、近隣の異教徒に対して[holy_wars|E]を起こせる場合であったりと、様々な方法があります。\n\nこれらは最も一般的なものに過ぎません。ゲームを進めていくと、何十種類もの$game_concept_casus_belli$が見つかり、使うことができるようになります！\n\n#TUT $game_concept_claims$を手に入れる最も簡単かつ直接的な方法は、#EMP [fabricate_claim|E]#!を利用することです。これは、[councillor_tasks|E]の一つで[court_chaplain|E]に担当させることができます。#!"
  #UNPAUSING!! :D Do this when the player is actually supposed to unpause

@@ -1,5 +1,4 @@
 ﻿l_simp_chinese:
- # TODO_PAM
  christian_fulfillment_level_0: "诅咒之人"
  christian_fulfillment_level_1: "离弃之人"
  christian_fulfillment_level_2: "忧心之人"
@@ -126,7 +125,7 @@
  pam_khachkar_ancestral_county_custom_desc: "由[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetTitledFirstNameNicknamed]的[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.Custom2('RelationToMeShort', SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_commissioner').Char)]为[SCOPE.sTitle('khachkar_location').MakeScope.Var('pam_khachkar_ancestor').Char.GetHerHis]竖立"
  pam_denied_new_pope_modifier: "拒绝新教宗"
  pam_denied_new_pope_modifier_desc: "该角色拒绝承认新当选的教宗。"
- # Veneration of Saints (Dulia) - relic blessings (one is rolled onto each relic drawn by a Dulia faith)
+ # Veneration of Saints (Dulia) relic blessings, one for each relic a Dulia faith draws
  pam_dulia_relic_piety_level_impact_modifier: "神圣立场"
  pam_dulia_relic_piety_per_dread_modifier: "殉道者光环"
  pam_dulia_relic_piety_per_knight_modifier: "东道主的祝福"
@@ -139,24 +138,24 @@
  pam_ecumenical_council_creed_arbiter_modifier_desc: "该角色在大公会议尚未开启辩论之前，便已平息了一场关于信经措辞的争端。"
  pam_ecumenical_council_primacy_upheld_modifier: "管辖得以维持"
  pam_ecumenical_council_primacy_upheld_modifier_desc: "该角色在公开会议上被问及信仰下的所有教堂应当隶属于谁的管辖，并当场在席位上就敲定了这个问题的答案。"
- # Veneration of Saints (Dulia) - shared by the whole faith for a few years after each canonization
+ # Veneration of Saints (Dulia), given to the whole faith for a few years after a canonization
  pam_dulia_new_saint_modifier: "新代祷者"
  pam_dulia_new_saint_modifier_desc: "该角色受最近宣布的新圣人的启发。"
- # The Pentarchy - granted for completing a pilgrimage to every holy site of one's own faith
+ # The Pentarchy, for a pilgrimage to every holy site of your own faith
  pam_pilgrim_of_every_holy_site_modifier: "所有教座的朝圣者"
  pam_pilgrim_of_every_holy_site_modifier_desc: "该角色于其信仰的每一处圣地守夜祈祷。"
- # Harmonious Society - one instance for each of the five relationships currently kept in good standing
+ # Harmonious Society, once for each of the five relationships kept in good standing
  tenet_harmonious_society_five_bonds_modifier: "遵守伦常"
  tenet_harmonious_society_five_bonds_modifier_desc: "该角色将君臣、父子、夫妇、长幼、朋友这五伦之一维系得井然有序。"
- # Apostolic Succession - scales with the ruler's theocratic vassals, retallied yearly
+ # Apostolic Succession grows with the ruler's theocratic vassals and updates every year
  tenet_apostolic_succession_episcopate_modifier: "祝圣之链"
  tenet_apostolic_succession_episcopate_modifier_desc: "该角色的信仰里，每一位主教都由更早期的主教祝圣，构成了不曾中断的祝圣链条，这样的历史源泉赋予信仰光荣的合法性。"
  modifier_definition_value_per_theocratic_vassal: "\t#weak 随每名[theocratic_vassal|E]提高（最多[EmptyScope.ScriptValue('pam_apostolic_succession_bishop_cap_value')]）#!"
- # Divine Liturgy - scales with the temples the character holds, retallied yearly
+ # Divine Liturgy grows with the temples the character holds and updates every year
  tenet_divine_liturgy_choirs_modifier: "信徒的唱经团"
  tenet_divine_liturgy_choirs_modifier_desc: "在该角色持有的每一座教堂中，同样的经文在同样的时辰被吟唱，世代如此。"
  modifier_definition_value_per_held_temple: "\t#weak 随持有的每座[temple_holding|E]提高（最多[EmptyScope.ScriptValue('pam_divine_liturgy_temple_cap_value')]）#!"
- # Divine Liturgy personal tenet - scales with the court chaplain's learning, retallied yearly
+ # Divine Liturgy personal tenet grows with the court chaplain's learning and updates every year
  tenet_divine_liturgy_officiant_modifier: "能力出众的主持者"
  tenet_divine_liturgy_officiant_modifier_desc: "该角色对其信仰的神圣礼仪怀有极为谨敬的遵从。"
  tenet_divine_liturgy_schola_cantorum_modifier: "咏经学校"
@@ -166,12 +165,12 @@
  tenet_polyamory_new_beloved_modifier: "因新爱而生辉"
  tenet_polyamory_new_beloved_modifier_desc: "一位新欢让该角色满心欢喜。"
  modifier_definition_value_per_chaplain_learning: "\t#weak 随每点[court_chaplain|E][learning|E]提高（最多[EmptyScope.ScriptValue('pam_divine_liturgy_chaplain_learning_cap_value')]）#!"
- # Purgatory - one instance for each sinful trait the character currently carries
+ # Purgatory, once for each sinful trait the character has
  tenet_purgatory_sin_penalty_modifier: "惩罚之债"
  tenet_purgatory_sin_penalty_modifier_desc: "忏悔可得赦免，但那罪招致的惩罚之债并不会因此一笔勾销。今生未清偿的，来世必要追偿。而信众自能看清，该角色究竟选择了这两条道路中的哪一条。"
  tenet_original_sin_sinners_insight_modifier: "罪人的洞察"
  tenet_original_sin_sinners_insight_modifier_desc: "凡是背负罪的人，都清楚地知道罪藏在别人身上的哪里。"
- # Holy weapons - each tier is earned by winning further battles against another religion while equipped
+ # Holy weapons gain a tier for each further battle won against another religion
  pam_holy_weapon_1_artifact_modifier: "染血"
  pam_holy_weapon_1_artifact_modifier_desc: "该[holy_relic|E]随军获得了针对[faith|E]之敌的胜利。虔诚者已开始关注它。"
  pam_holy_weapon_2_artifact_modifier: "战火淬炼"

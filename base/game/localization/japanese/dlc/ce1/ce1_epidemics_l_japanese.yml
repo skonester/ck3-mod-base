@@ -13,7 +13,7 @@
  game_concept_infection_rates_desc: "$game_concept_infection_rate_desc$"
  game_concept_epidemic_resistance: "疫病耐性"
  game_concept_epidemic_resistance_i: "@epidemic_icon!"
- game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$は、[barony|E]または[county|E]の[infection_rate|E]を低下させ、[epidemic|E]による影響を抑えます。\n\n$game_concept_epidemic_resistance$は、$building_type_hospices_01$や$building_type_burial_site_01$などの[buildings|E]（#weak [duchy_district|E]内#!）、$court_physician_court_position$が実行する[court_position_tasks|E]、[decisions|E]、またはイベントで高めることができます。"
+ game_concept_epidemic_resistance_desc: "$game_concept_epidemic_resistance$は、[holding|E]の[infection_rate|E]を低下させ、[epidemic|E]による影響を抑えます。\n\n[settlement_size|E]が大きくなると、$game_concept_epidemic_resistance$は低下します。\n\n$game_concept_epidemic_resistance$は以下によって高めることができます：\n$BULLET_WITH_TAB$[GetDistrictType('endowment_district').GetName]などの[districts|E]\n$BULLET_WITH_TAB$$court_physician_court_position$による[court_position_tasks|E]"
  game_concept_epidemic_res: "疫病耐性"
  game_concept_epidemic_res_desc: "$game_concept_epidemic_resistance_desc$"
  game_concept_infection_chance: "感染確率"

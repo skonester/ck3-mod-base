@@ -46,7 +46,7 @@
  ACTIVITY_GUEST_WILL_ACCEPT: "#T @check_icon!会接受邀请#!\n#indent_newline:3 总值：[ActivityGuestListWindow.GetJoinChance( CharacterListItem.Self )|+=0]\n[ActivityGuestListWindow.GetJoinChanceBreakdown( CharacterListItem.Self )]#!"
  ACTIVITY_GUEST_WILL_DECLINE: "#T @cross_icon!会拒绝邀请#!\n#indent_newline:3 总值：[ActivityGuestListWindow.GetJoinChance( CharacterListItem.Self )|+=0]（只有总值为正时才会接受）\n[ActivityGuestListWindow.GetJoinChanceBreakdown( CharacterListItem.Self )]#!"
  ACTIVITY_GUEST_MAY_NOT_ARRIVE: "@warning_icon! #X 可能#bold 无法#!及时到达#!"
- ACTIVITY_SPECIAL_GUEST_ACCEPTANCE: "如果选择，[Character.GetSheHe]会更有可能接受你的邀请"
+ ACTIVITY_SPECIAL_GUEST_ACCEPTANCE: "如果被选中，[Character.GetSheHe]会更有可能接受你的邀请"
  ACTIVITY_GUEST_LIST_SELECT_HONORARY_GUEST: "#T 选择[ActivityGuestListWindow.GetSelectingSpecialGuest.GetType.GetNameIfHost( ActivityGuestListWindow.GetHost )]#!\n将[Character.GetShortUINameNoTooltip]选为[ActivityGuestListWindow.GetSelectingSpecialGuest.GetType.GetNameIfHost( ActivityGuestListWindow.GetHost )]，[ActivityType.GetLocalizedTextWithFallback( 'special_guest_acceptance', 'ACTIVITY_SPECIAL_GUEST_ACCEPTANCE' )]。"
  ACTIVITY_GUEST_INVITE_RULE_LOCKED_TT: "#T 强制邀请#!\n\n[ActivityGuestInviteRule.GetName|V][activity_guests|E]无法被排除在[ActivityType.GetNameNoTooltip][activity|E]之外。"
  ACTIVITY_GUEST_INVITE_RULE_UNLOCKED_TT: "#T 可选邀请#!\n\n[ActivityGuestInviteRule.GetName|V]类别的[activity_guests|E]可以从[ActivityType.GetNameNoTooltip][activity|E]中排除。被排除的群体将不会受到邀请，也不会出现在活动中，除非他们同时属于其他宾客类别，或作为受邀者的[entourage|E]前来。[SelectLocalization( ActivityGuestListWindow.IsInviteRuleActive( OrderedActivityInviteRule.Self ), 'ACTIVITY_GUEST_INVITE_RULE_INCLUDED_TT', 'ACTIVITY_GUEST_INVITE_RULE_EXCLUDED_TT' )]"

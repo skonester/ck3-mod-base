@@ -45,37 +45,37 @@ vbox = {
 		event_widget_name_child_option = {
 			visible = "[And( Not( Character.IsFemale ), Character.GetFather.IsValid )]"
 			text = "event_window_widget_name_child_after_father"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetFather.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetFather )]"
 		}
 	
 		event_widget_name_child_option = {
 			visible = "[And( Character.IsFemale, Character.GetMother.IsValid )]"
 			text = "event_window_widget_name_child_after_mother"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetMother.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetMother )]"
 		}
 	
 		event_widget_name_child_option = {
 			visible = "[And( Not( Character.IsFemale ), Character.GetFather.GetFather.IsValid )]"
 			text = "event_window_widget_name_child_after_fathers_father"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetFather.GetFather.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetFather.GetFather )]"
 		}
 	
 		event_widget_name_child_option = {
 			visible = "[And( Character.IsFemale, Character.GetFather.GetMother.IsValid )]"
 			text = "event_window_widget_name_child_after_fathers_mother"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetFather.GetMother.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetFather.GetMother )]"
 		}
 	
 		event_widget_name_child_option = {
 			visible = "[And( Not( Character.IsFemale ), Character.GetMother.GetFather.IsValid )]"
 			text = "event_window_widget_name_child_after_mothers_father"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetMother.GetFather.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetMother.GetFather )]"
 		}
 
 		event_widget_name_child_option = {
 			visible = "[And( Character.IsFemale, Character.GetMother.GetMother.IsValid )]"
 			text = "event_window_widget_name_child_after_mothers_mother"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( Character.GetMother.GetMother.GetFirstNameBase )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromCharacter( Character.GetMother.GetMother )]"
 		}
 	}
 
@@ -83,7 +83,7 @@ vbox = {
 		
 		event_button_round = {
 			visible = "[Culture.ShouldSuggestAncestorName]"
-			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameCultural( EventWindowWidgetNameCharacter.GetRandomAvailableAncestorName )]"
+			onclick = "[EventWindowWidgetNameCharacter.SetCurrentNameFromRandomAncestor]"
 			onclick = "[PdxGuiTriggerAllAnimations('name_refresh')]"
 			tooltip = "event_window_widget_name_child_after_random_ancestor"
 			using = tooltip_se

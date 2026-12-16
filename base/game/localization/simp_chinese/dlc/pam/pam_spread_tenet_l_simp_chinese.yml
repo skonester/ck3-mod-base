@@ -1,5 +1,5 @@
 ﻿l_simp_chinese:
- # Spread the Word — activity intent, pulse actions, and per-activity events
+ # Spread the Word activity
  # Intent
  spread_personal_tenet_intent: "传播信条"
  spread_personal_tenet_intent_desc: "你希望向乐意接受的宾客宣传你的[personal_tenet|E]，使他们将其奉为自己的信条，从而提升[tenet_popularity|E]。"

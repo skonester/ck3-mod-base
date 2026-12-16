@@ -8,22 +8,22 @@
  SELECT_TENET: "Wybierz dogmat"
  REPLACE_TENET: "Zastąp dogmat"
  SELECT_HOLY_SITE: "Wybierz miejsce święte"
- start_test_select_rite: "#D Test: wybierz obrządek#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_rite: "#D Test: wybierz obrządek#!"
  start_test_select_rite_tooltip: "#D Test: wybierz obrządek#!"
  start_test_select_rite_desc: "#D Test: wybierz opis obrządku#!"
  start_test_select_rite_confirm: "#D Test: potwierdź wybór obrządku#!"
  start_test_select_rite_no_item_selected: "#D Nie wybrano obrządku#!"
- start_test_select_tenet: "#D Test: wybierz dogmat#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_tenet: "#D Test: wybierz dogmat#!"
  start_test_select_tenet_tooltip: "#D Test: wybierz dogmat#!"
  start_test_select_tenet_desc: "#D Test: wybierz opis dogmatu#!"
  start_test_select_tenet_confirm: "#D Test: potwierdź wybór dogmatu#!"
  start_test_select_tenet_no_item_selected: "#D Nie wybrano dogmatu#!"
- start_test_select_character: "#D Test: wybierz postać#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_character: "#D Test: wybierz postać#!"
  start_test_select_character_tooltip: "#D Test: wybierz postać#!"
  start_test_select_character_desc: "#D Test: wybierz opis postaci#!"
  start_test_select_character_confirm: "#D Test: potwierdź wybór postaci#!"
  start_test_select_character_no_item_selected: "#D Nie wybrano postaci#!"
- start_test_select_kingdom: "#D Test: wybierz królestwo#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_kingdom: "#D Test: wybierz królestwo#!"
  start_test_select_kingdom_tooltip: "#D Test: wybierz królestwo#!"
  start_test_select_kingdom_desc: "#D Test: wybierz opis królestwa#!"
  start_test_select_kingdom_confirm: "#D Test: potwierdź wybór królestwa#!"
@@ -209,7 +209,6 @@
  pam_decision_events.0005.no_last_rites_warning: "@warning_icon! #X Jeśli nie przyjmiesz ostatniego namaszczenia:\n$BULLET_WITH_TAB$stracisz [legitimacy_i] [EmptyScope.ScriptValue('massive_legitimacy_gain')]\n$BULLET_WITH_TAB$każdy [GetVassalStance( 'zealot' ).GetTextIcon] fanatycznie religijny [vassal|El] ([THIS.ScriptValue('number_of_zealot_vassals')|V0]):\n$TAB$$BULLET_WITH_TAB$straci #N 30#! pkt [Concept('opinion', 'opinii')|E] na #V twój#! temat #!"
  pam_decision_events.0005.secret_reveal: "@alert_icon! #alert_trial Być może zajdzie konieczność zdradzenia przez ciebie [Concept('secret', 'sekretu')|E]"
  pam_decision_events.0005.details: "Będziesz mieć możliwości [Concept('lease', 'dzierżawy')|E] [Concept('titles', 'tytułów')|E], a jeśli żaden nie będzie dostępny, możesz przekazać [gold|El] na rzecz [Concept('monastic_holy_orders', 'zakonów monastycznych')|E], [Concept('holy_orders', 'zakonów rycerskich')|E] lub [Concept('the_christian_church', 'kościoła chrześcijańskiego')|E] – to zapewni korzystne [modifiers|El] twojemu [Concept('player_heir', 'następcy')|E]"
- #TODO_PAM_LK add conditional loc if you're has_trait = incapable
  pam_decision_events.0005.t: "Ostatnie namaszczenie: nadszedł mój kres"
  pam_decision_events.0005.desc.healthtrait: "[death_trait.GetName(soon_dead)] to ja. Grzech to sprawił i jest prawdopodobną przyczyną mojej nieuchronnej śmierci."
  pam_decision_events.0005.desc.bad: "Z trudem czczę [ROOT.Char.GetFaith.HighGodNamePossessive], a w swej arogancji staram się ukryć mój grzech przed jego wszystkowidzącymi oczami.\n\n"
@@ -223,8 +222,6 @@
  pam_psalm_51_english: "„Przeciw Tobie grzeszę i czynię, co złe jest w Twoich oczach, a ty okazujesz sprawiedliwość w swym wyroku i prawość w osądzie”."
  SACRAMENTARY_GLOSS: "Sakramentarz, czyli #EMP liturgikon#!, to księgi używane podczas nabożeństw przez chrześcijańskiego biskupa lub kapłana. W zależności od epoki i regionu mogły zawierać teksty do recytacji lub śpiewu, a także formuły do udzielania sakramentów."
  pam_decision_events.0006.t: "Ostatnie namaszczenie: grzech mój zawsze stoi przede mną"
- #TODO_PAM_LK polish, conditional loc for if purgatory is approved
- #TODO_PAM_LK polish, conditional loc for non-believers or cynics
  pam_decision_events.0006.intro: "– Błądzić jest rzeczą ludzką. Ale bez spowiedzi nie ma rozgrzeszenia – mówi [confessor.GetTitledFirstName]."
  #pam_decision_events.0006.intro.purgatory: "Though I shrink from light shone now on my wrongdoings, this short discomfort is better than an eternity trapped in cleansing fire."
  pam_decision_events.0006.desc.bad: "\n\nMoje grzechy są poważne i liczne. Dusza moja przytłoczona jest nimi, uwięziona w palących szponach szatana, który zamierza zabrać to, co ewidentnie mu się należy.\n\n"
@@ -240,8 +237,6 @@
  pam_decision_events.0006.b: "Niektóre grzechy lepiej zabrać ze sobą do grobu."
  pam_decision_events.0006.b.flavor: "Wyznajesz niektóre grzechy, ale nie zdradzasz tajemnic, które mogłyby zaszkodzić innym."
  pam_decision_events.0007.t: "Ostatnie namaszczenie: ciało, krew i olej"
- #TODO_PAM_LK conditional loc for non-believers or cynics
- #TODO_PAM_LK conditional loc if transubstantiation is approved
  pam_decision_events.0007.intro: "– Tak oto minął rachunek moich grzechów. Czym innym jest być dłużnym zaledwie grosz, a czym innym dziesiątki tysięcy talentów.\n\nMój spowiednik podaje konsekrowane chleb i wino."
  pam_decision_events.0007.desc.bad: "Nawet teraz, gdy ofiarowane są ciało i krew mojego Pana, słyszę podszepty zła, które błaga mnie o moją duszę. To pozwoliłoby mi żyć dalej i oddawać się przyjemnościom tego świata.\n\n"
  pam_decision_events.0007.desc.good: "Zrzuciwszy z siebie ciężar grzechu, rzucam się w objęcia śmierci. Pragnę spożyć ciało i krew mojego Pana, u boku którego wkrótce stanę.\n\n"
@@ -324,7 +319,7 @@
  enact_a_bull_decision_option_tenet_stance_permitted_desc: "Wydaj [Concept('papal_bull', 'bullę papieską')|E] zezwalającą na nowy [core_tenet|El]"
  enact_a_bull_decision_option_tenet_stance_forbidden: "Zakaż dogmatu"
  enact_a_bull_decision_option_tenet_stance_forbidden_desc: "Wydaj [Concept('papal_bull', 'bullę papieską')|E] zakazującą [Concept('core_tenet', 'dogmatu')|E]"
- # List-iterator header for the character_tenet list (e.g. the Permit/Forbid a Tenet option requirements in the Enact a Bull decision)
+ # Header for character_tenet list requirements, such as in the Enact a Bull decision
  any_character_tenet: "Dowolny [core_tenet|El], który znasz dzięki [Concept('tenet_knowledge', 'wiedzy o religii')|E]"
  enact_a_bull_decision_crusade_trigger_tt: "Musisz mieć minimalny poziom [Concept('church_authority', 'autorytetu kościoła')|E] („[GetLaw('church_authority_1').GetName]”) albo [the_christian_church|E] musi być w [Concept('the_christian_church_chapter_short', 'epoce')|E] „[GetSituationType('the_christian_church').GetPhaseType('crusade_phase').GetName]”"
  bull_option_crusade_tooltip: "$enact_a_bull_decision_option_crusade_desc$"
@@ -575,8 +570,7 @@
  pam_promulgate_word_of_pious_deeds_decision_desc: "Moja kancelaria przygotowała enkomion chwalący moje chrystusowe czyny. Wychwalanie własnych cnót jest nieodpowiednie, jednak moi bliscy pragną szerzyć wieści o mojej pobożności, tak by usłyszeli o niej wszyscy [ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip].\n\nGdy wieść o tym się rozniesie, ludzie mogą uznać, że jestem osobą najbardziej godną Tronu Piotrowego… i nie tylko."
  pam_promulgate_word_of_pious_deeds_decision_desc_tooltip: "#V Zwiększ wynik w elekcji#! o tytuł o nazwie [Select_CString(ROOT.Char.GetReligiousSuperior.IsValid, ROOT.Char.GetReligiousSuperior.GetPrimaryTitle.GetName, ROOT.Char.GetPrimaryTitle.GetName)|l]: #P +30#! pkt lub zwiększ szansę [Concept('canonization', 'kanonizacji')|E]"
  pam_promulgate_word_of_pious_deeds_decision_tooltip_effect: "Wybierz: \n\t$EFFECT_LIST_BULLET$Wykorzystaj [piety|El], aby #V wzmocnić pozycję w elekcji#!, której stawką jest tytuł o nazwie [praise_worthy_priest_superior_title.GetName] \n\t$EFFECT_LIST_BULLET$Zwiększ szanse na [Concept('canonization', 'kanonizację')|E] w przyszłości"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
- pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!" #TODO_PAM_MA
+ pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!"
  pam_promulgate_word_of_pious_deeds_decision_confirm: "Pozwól na pochwały!"
  cardinal_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "Jesteś [Concept('cardinal', 'kardynałem')|E]"
  domicile_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "W twojej [Concept('domicile', 'siedzibie')|E] musi znajdować się następująca [domicile_building|El]: [GetDomicileBuilding('chancery_01').GetName|l] lub budowla wyższego poziomu"
@@ -603,7 +597,6 @@
  pam_decision_events.0015.desc.good: "\n\nZaprawdę jestem narzędziem w rękach Boga, świadectwem jego piękna na ziemi."
  pam_decision_events.0015.desc.neutral: "\n\nMimo pochwalnych słów dopiero po śmierci dowiem się, jaką wagę ma moja dusza w oczach Boga."
  pam_decision_events.0015.desc.outro: "\n\n„…zaprawdę, uczynki tej osoby sprawiają, że zasługuje ona, by kierować Kościołem!”"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
  pam_decision_events.0015.a: "– Bóg sprawia, że nie ma rzeczy niemożliwych!"
  pam_decision_events.0015.a.tt: "$pam_decision_events.0015.b.tt$ i #V zwiększ wynik w elekcji#! o tytuł o nazwie [praise_worthy_priest.GetReligiousSuperior.GetPrimaryTitle.GetName|l]: #P +30#!"
  pam_decision_events.0015.b: "– Memu imieniu przypisuje się wiele cudów."
@@ -644,17 +637,17 @@
  pam_persecute_tenet_select_tt: "Należy wybrać [core_tenet|El]"
  pam_persecute_tenet_decision_no_item_selected: "Nie wybrano żadnego [Concept('core_tenet', 'dogmatu')|E]"
  pam_tenet_can_be_persecuted_tt: "Ten [personal_tenet|El] jest #V twój#!"
- # HoF Tenet Stance — shared selection requirement
+ # Shared selection requirement for the Head of Faith tenet stances
  pam_tenet_stance_select_tt: "Należy wybrać [core_tenet|El]"
  pam_tenet_stance_can_be_permitted_tt: "Jest już [Concept('permitted_tenet_status', 'dozwolonym')|E] lub [Concept('core_tenet_status', 'fundamentalnym')|E] dogmatem w twojej [Concept('faith', 'wierze')|E]"
  pam_tenet_stance_can_be_prohibited_tt: "Jest już [Concept('prohibited_tenet_status', 'zakazanym')|E] lub [Concept('core_tenet_status', 'fundamentalnym')|E] dogmatem w twojej [Concept('faith', 'wierze')|E]"
- # HoF Tenet Stance — Permit a Tenet decision
+ # Head of Faith tenet stance: Permit a Tenet decision
  pam_permit_tenet_decision: "Zezwól na dogmat"
  pam_permit_tenet_decision_desc: "Wiedza od dawna przekazywana szeptem w naszej wierze zasługuje na rozgłos. Niech łaska [ROOT.Char.GetFaith.HighGodNamePossessive] pobłogosławi [core_tenet|El], aby stał się [permitted_tenet_status|El]."
  pam_permit_tenet_decision_tooltip: "Przyjmij [core_tenet|El] za [permitted_tenet_status|El] w wierze o nazwie [ROOT.Char.GetFaith.GetName|l] i ogłoś go każdemu władcy wyznającemu tę wiarę."
  pam_permit_tenet_decision_confirm: "Udziel błogosławieństwa [ROOT.Char.GetFaith.HighGodNamePossessive]"
  pam_permit_tenet_decision_no_item_selected: "Nie wybrano żadnego [Concept('core_tenet', 'dogmatu')|E]"
- # HoF Tenet Stance — Forbid a Tenet decision
+ # Head of Faith tenet stance: Forbid a Tenet decision
  pam_prohibit_tenet_decision: "Zakaż dogmatu"
  pam_prohibit_tenet_decision_desc: "Nauki zbaczające z drogi prawdy trzeba nazywać po imieniu. Uznaj [core_tenet|El] za [prohibited_tenet_status|El], aby wierni mogli go unikać."
  pam_prohibit_tenet_decision_tooltip: "Uznaj [core_tenet|El] za [prohibited_tenet_status|El] w wierze o nazwie [ROOT.Char.GetFaith.GetName] i ogłoś to każdemu władcy wyznającemu tę wiarę."
@@ -845,7 +838,7 @@
  pam_decision_events.0032.scriptorium: "Zagonić do pracy każdego skrybę na mym dworze."
  pam_decision_events.0032.a.christian: "Wyświęcić najgodniejszych z mego dworu."
  pam_decision_events.0032.a: "Wynieść najgodniejszych z mego dworu do posługi w imię wiary."
- pam_decision_events.0032.a.tt: "Do [pam_clerical_patron.MakeScope.ScriptValue('pam_clerical_court_batch_value')|V0] twoich najbardziej uczonych [Concept('courtiers', 'dworzan')|E] świeckich #weak (w tym krewnych)#!, z których każdy:\n$EFFECT_LIST_BULLET$ Wstępuje do [Concept('clergy', 'duchowieństwa')|E] wiary znanej jako [pam_clerical_patron.GetFaith.GetName|l]\n$EFFECT_LIST_BULLET$ Zyskuje [learning_i] [Concept('learning', 'naukę')|E] i [Concept('opinię', 'opinię')|E] o tobie\n$EFFECT_LIST_BULLET$ Zapewnia ci [piety_i] [piety|El]"
+ pam_decision_events.0032.a.tt: "Do [pam_clerical_patron.MakeScope.ScriptValue('pam_clerical_court_batch_value')|V0] twoich najbardziej uczonych [Concept('courtiers', 'dworzan')|E] świeckich #weak (w tym krewnych)#!, z których każdy:\n$EFFECT_LIST_BULLET$ Wstępuje do [Concept('clergy', 'duchowieństwa')|E] wiary znanej jako [pam_clerical_patron.GetFaith.GetName|l]\n$EFFECT_LIST_BULLET$ Zyskuje [learning_i] [Concept('learning', 'naukę')|E] i [Concept('opinion', 'opinię')|E] o tobie\n$EFFECT_LIST_BULLET$ Zapewnia ci [piety_i] [piety|El]"
  pam_decision_events.0032.b: "Należy kształcić duchownych już mi powierzonych."
  pam_decision_events.0032.b.tt: "Do [pam_clerical_patron.MakeScope.ScriptValue('pam_clerical_court_batch_value')|V0] najbardziej uczonych członków [Concept('clergy', 'duchowieństwa')|E] z twojego dworu, z których każdy:\n$EFFECT_LIST_BULLET$ Zyskuje [learning_i] [Concept('learning', 'naukę')|E] #weak (maksymalnie [pam_clerical_patron.MakeScope.ScriptValue('pam_clerical_court_learning_cap_value')|V0] pkt)#!\n$EFFECT_LIST_BULLET$ Zyskuje lub rozwija [Concept('trait', 'cechę')|E] [GetTrait('lifestyle_scholar').GetName( GetNullCharacter )|l] bądź [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )|l]"
  pam_decision_events.0032.c.named: "Niech [pam_clerical_novice.GetFirstNameNoTooltip] wstąpi na mój dwór. Głoście wszędzie, że nowicjusze są tu mile widziani."

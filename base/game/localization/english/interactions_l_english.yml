@@ -2489,6 +2489,7 @@
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_GOOD_TOOLTIP:0 "Choose Trade Good"
  CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_CATEGORY_TOOLTIP:0 "Choose Trade Category"
  CHARACTER_INTERACTION_WINDOW_SELECT_DISTRICT_TOOLTIP: "Choose District"
+ CHARACTER_INTERACTION_WINDOW_SELECT_TRADE_MONOPOLY_TOOLTIP: "Choose Trade Monopoly"
  debug_non_market_owners_can_only_commission_players: "Non-[market_owners|E] can only [commission|E] players"
  commission_trade_route_good_trigger_conflict_tt: "[THIS.Char.GetShortUIName] is already trading this [good|E] in this [market|E]"
  commission_trade_route_would_not_trade_tt: "[THIS.Char.GetShortUIName] would not trade this [good|E] into this [market|E]: its need there is already covered, or no [market|E] within reach can supply it"

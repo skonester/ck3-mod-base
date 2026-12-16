@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUINameNotMe] próbuje podważyć koncesję osoby znanej jako [target_char.GetShortUINameNotMe]"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUINameNotMe] zakłóca funkcjonowanie [Concept('trade_routes', 'szlaków handlowych')|E] osoby znanej jako [target_char.GetShortUINameNotMe]"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUINameNotMe] próbuje zakłócić funkcjonowanie [Concept('trade_routes', 'szlaków handlowych')|E] osoby znanej jako [target_char.GetShortUINameNotMe]"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUINameNotMe] przełamuje [trade_monopoly|El] osoby znanej jako [target_char.GetShortUINameNotMe]"

@@ -25,7 +25,7 @@
  realm_maintenance.1001.term_end: "[new_liege.GetTitledFirstName] [Select_CString(new_liege.IsFemale, 'стала', 'стал' )] вашим новым [Concept('liege', 'сюзереном')|E], победив на [Concept('election', 'выборах')|E] после истечения предыдущего срока"
  realm_maintenance.1001.error: "[new_liege.GetTitledFirstName] [Select_CString(new_liege.IsFemale, 'стала', 'стал' )] вашим новым [Concept( 'liege', 'сюзереном' )|E], но вы не знаете почему!"
  realm_maintenance.2001.t: "[Select_CString(ROOT.Char.IsFemale, 'Новая', 'Новый' )] [ROOT.Char.GetTitleAsNameNoTooltip|l]"
- realm_maintenance.2001.t_ceremonial_regent: "[Select_CString(ROOT.Char.IsFemale, 'Управительница', 'Управитель' )] [ROOT.Char.GetPrimaryTitle.GetAdjectiveWithNoTooltip|l]ой державы"
+ realm_maintenance.2001.t_ceremonial_regent: "[Select_CString(ROOT.Char.IsFemale, 'Управительница', 'Управитель' )] [ROOT.Char.GetPrimaryTitle.GetAdjectiveNoTooltip|l]ой державы"
  realm_maintenance.2001.desc_murdered: "После того как [previous_holder.Custom2('MyCharacterIntroduction', ROOT.Char)] [Select_CString(previous_holder.IsFemale, 'умерла', 'умер' )] #EMP внезапной#! и трагической смертью, ко мне переходит титул [title.GetTierAsNameNoTooltip|l]."
  realm_maintenance.2001.desc_dead: "[previous_holder.Custom2('MyCharacterIntroduction', ROOT.Char)|U] умирает, и [title.GetTierAsNameNoTooltip|l] переходит ко мне."
  realm_maintenance.2001.desc_alive: "Теперь мне предстоит решить, как руководить бюрократической машиной, которую [Select_CString(previous_holder.IsFemale, 'оставила', 'оставил' )] после себя [previous_holder.GetTitledFirstName]."

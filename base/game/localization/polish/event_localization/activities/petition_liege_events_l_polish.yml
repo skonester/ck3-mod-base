@@ -350,7 +350,7 @@
  petition_liege.0121.refusal: "Ta prośba jest poniżej godności korony."
  petition_liege.0221.desc.regent: "\n\nPrzedstawiwszy moje dotychczasowe dokonania i przykłady niezachwianej lojalności, uniżenie proszę o [petition_liege.Custom('PL_jego_jej')] poparcie dla mojej kandydatury na najwyższe stanowisko."
  petition_liege.0221.desc.appointment: "\n\nNiechaj [petition_liege.GetLadyLord] zechce uznać moje przymioty jako sługi i udzieli swojego wsparcia dla mojego awansu w służbie [petition_liege.Custom('PL_jego_jej')] i państwa."
- petition_liege.0221.desc.wedding: "\n\nOznajmiam, że wielkim zaszczytem dla mojego rodu byłoby połączenie węzłem małżeńskim z rodziną cesarską. Akt ten potwierdziłby godność linii [ROOT.Char.GetHouse.GetNameNoToolptip] oraz przymioty naszych panien i kawalerów."
+ petition_liege.0221.desc.wedding: "\n\nOznajmiam, że wielkim zaszczytem dla mojego rodu byłoby połączenie węzłem małżeńskim z rodziną cesarską. Akt ten potwierdziłby godność linii [ROOT.Char.GetHouse.GetNameNoTooltip] oraz przymioty naszych panien i kawalerów."
  petition_liege.0221.desc.privilege: "Proszę, by osoba znana jako [petition_liege.GetTitleAsNameNoTooltip] formalnie potwierdziła szlachetny rodowód mojej familii i jej przynależność do arystokracji miejsca o nazwie [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetBaseNameNoTierNoTooltip]."
  petition_liege.0225.b: "Obawiam się, że to niemożliwe."
  petition_liege.0229.counter: "Wasza dostojność, proszę o zaledwie chwilę waszego czasu!"

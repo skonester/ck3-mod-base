@@ -167,7 +167,7 @@ civic_privilege_militia_charter_3_county_modifier = {
 burgher_grievance_county_modifier = {
 	icon = county_modifier_opinion_negative
 	stacking = yes
-	popular_opinion_add = -20
+	popular_opinion_add = -10
 	monthly_control_change = -0.1
 }
 

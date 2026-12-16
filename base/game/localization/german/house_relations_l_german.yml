@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.GetShortUIName|U] versuchte, die Charta von [target_char.GetShortUIName] zu stören"
  house_relation_reason_disrupt_trade_routes_desc: "[char.GetShortUIName|U] störte [trade_routes|E] von [target_char.GetShortUIName]"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.GetShortUIName|U] versuchte, die [trade_routes|E] von [target_char.GetShortUIName] zu stören"
+ house_relation_reason_break_trade_monopoly_desc: "[char.GetShortUIName|U] ließ das [trade_monopoly|E] von [target_char.GetShortUIName] brechen"

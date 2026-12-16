@@ -86,7 +86,7 @@
  learn_language_ongoing.1090.c: "休息が必要だ…。"
  encouraged_by_friend_modifier: "友人に励まされる"
  learn_language_ongoing.1100.t: "$learn_language$：配慮ある[ROOT.Char.GetTitleTierName] "
- learn_language_ongoing.1100.desc: "私は[scheme.GetTargetCharacter.GetCulture.GetLanguage.GetName]の習得に励んでいることを隠していないが、そのことが[target.GetCulture.GetNameNoTooltip]の農民のあいだでも広く知られつつあるようだ。\n\n彼らは私のことを「温情[ROOT.Char.GetTitleTierName]」と呼んでいるが、実に光栄なことだ。下級貴族でさえ、私の努力を称賛している！\n\n私が頑張ることで、[ROOT.Char.GetCulture.GetCollectiveNounounNoTooltip]と[target.GetCulture.GetCollectiveNounNoTooltip]の距離が縮まった気がする。"
+ learn_language_ongoing.1100.desc: "私は[scheme.GetTargetCharacter.GetCulture.GetLanguage.GetName]の習得に励んでいることを隠していないが、そのことが[target.GetCulture.GetNameNoTooltip]の農民のあいだでも広く知られつつあるようだ。\n\n彼らは私のことを「温情[ROOT.Char.GetTitleTierName]」と呼んでいるが、実に光栄なことだ。下級貴族でさえ、私の努力を称賛している！\n\n私が頑張ることで、[ROOT.Char.GetCulture.GetCollectiveNounNoTooltip]と[target.GetCulture.GetCollectiveNounNoTooltip]の距離が縮まった気がする。"
  learn_language_ongoing.1100.a: "[scheme.GetTargetCharacter.GetCulture.GetLanguage.GetNameNoTooltip]と[ROOT.Char.GetCulture.GetLanguage.GetNameNoTooltip]の#EMP 両方#!で演説をするべきだろうか？"
  learn_language_ongoing.1100.b: "私のことは忘れさせろ、そんなことにかまけている場合ではない。"
  learn_language_ongoing.1100.c: "実に幸運なことだ！"

@@ -172,3 +172,4 @@
  house_relation_reason_disrupt_charter_decrease_desc: "[char.Custom('FR_le_Char_U_Pi')|U][char.GetShortUIName] a tenté de perturber la charte [target_char.Custom('FR_du_Char_U_Pi')][target_char.GetShortUIName]"
  house_relation_reason_disrupt_trade_routes_desc: "[char.Custom('FR_le_Char_U_Pi')|U][char.GetShortUIName|U] a perturbé les [trade_routes|El] [target_char.Custom('FR_du_Char_U_Pi')][target_char.GetShortUIName]"
  house_relation_reason_disrupt_trade_routes_attempt_desc: "[char.Custom('FR_le_Char_U_Pi')|U][char.GetShortUIName] a tenté de perturber les [trade_routes|El] [target_char.Custom('FR_du_Char_U_Pi')][target_char.GetShortUIName]"
+ house_relation_reason_break_trade_monopoly_desc: "[char.Custom('FR_le_Char_U_Pi')|U][char.GetShortUIName|U] a mis fin au [trade_monopoly|El] [target_char.Custom('FR_du_Char_U_Pi')][target_char.GetShortUIName]"

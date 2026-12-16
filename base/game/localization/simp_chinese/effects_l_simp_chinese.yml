@@ -1357,7 +1357,7 @@
  ASSIGN_TRADER_EFFECT: "任命[TARGET_CHARACTER.GetUIName]担任[TRADE_ROUTE.GetName]的[trader|E]并执行$TASK$"
  ASSIGN_TRADER_EFFECT_FIRST: "你成为[TRADE_ROUTE.GetName]的[trader|E]并执行$TASK$"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.GetUIName]成为[TRADE_ROUTE.GetName]的[trader|E]并执行$TASK$"
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U]将在[TRADE_MARKET.GetName]获得[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#![tolls|E]，直到#V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.GetUIName|U]将在[TRADE_MARKET.GetName]获得[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#![tolls|E]，持续#V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "你将在[TRADE_MARKET.GetName]获得[TOLL_LEVEL.GetName]#weak （[TOLL_LEVEL.GetRouteOwnerTollRate|N%0]）#![tolls|E]"
  ADD_TOLL_EXCEPTION_EFFECT_THIRD: "$ADD_TOLL_EXCEPTION_EFFECT$"
  REMOVE_TOLL_EXCEPTION_EFFECT: "剥夺[TARGET_CHARACTER.GetUINamePossessive]在[TRADE_MARKET.GetName|l]的[toll|E]豁免"
@@ -3444,7 +3444,7 @@
  clear_fallback_succession_global: "将不再拥有[fallback_heir|E]或[fallback_heir_title|E]"
  clear_fallback_succession_first: "你将不再拥有[fallback_heir|E]或[fallback_heir_title|E]"
  clear_fallback_succession_third: "[CHARACTER.GetShortUIName|U]将不再拥有[fallback_heir|E]或[fallback_heir_title|E]"
- #Every organization is a faith's clergy body, so joining one reads as joining the Clergy.
+ #Every organization is a faith's clergy, so joining one is shown as joining the Clergy
  join_organization_global: "加入[clergy|E]"
  join_organization_global_past: "加入了[clergy|E]"
  join_organization_first: "你加入[clergy|E]"

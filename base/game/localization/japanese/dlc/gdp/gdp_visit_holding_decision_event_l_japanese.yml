@@ -26,6 +26,7 @@
  VISIT_HOLDING_DECISION_EXHAUSTED_WORSHIP: "\n$EFFECT_LIST_BULLET$[ROOT.Char.GetCurrentLocation.GetCounty.GetFaith.HouseOfWorship] —— [GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_worship_area_refresh_tracker') )|V]"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED: "この[ROOT.Char.Custom('LocalHoldingTypeConcept')]の探索は完了した。新しいオプションは[GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]以降に利用可能になる"
  VISIT_HOLDING_DECISION_ALL_OPTIONS_EXHAUSTED_BLOCKER: "[CHARACTER.Custom('GetVisitHoldingDecisionAllOptionsExhaustedTooltip')]"
+ #Enter Holding Main Hub
  gdp_visit_holding_decision_event.1000.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]の[ROOT.Char.Custom('LocalHoldingTypeCapitalized')]を訪ねて"
  gdp_visit_holding_decision_event.1000.desc: "陽が昇るにつれ、[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]の住民たちも目を覚ましていく。朝の静けさはほどなく、日々の営みに向かう人々の賑やかな話し声に取って代わられた。目ざとい観察者なら、この慌ただしい通りの至るところに機会を見いだせるだろう。\n\n幸運を手にするため、今日はどこへ向かおうか？"
  gdp_visit_holding_decision_event.1000.entrepot_stewardship.toast: "中継地での教訓"
@@ -56,6 +57,7 @@
  gdp_visit_holding_decision_event.1000.d.exhausted: "やり残したことはなさそうだ…"
  gdp_visit_holding_decision_event.1000.d.exhausted.tt: "家に帰る。新しい機会は[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, 'visit_holding_all_options_refresh_tracker') )|V]以降に利用可能になる"
  gdp_visit_holding_decision_event.1000.not_in_patron_realm.tt: "あなたの[domicile|E]は現在、あなたの[merchant_patrons|E]の領国にない"
+ #Visit Craftsmen Guild
  gdp_visit_holding_decision_event.1110.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]のギルドを訪ねて"
  gdp_visit_holding_decision_event.1110.desc: "ギルド街の路地には、金槌で金属を打つ音が響いている。通りの先では、若い徒弟が親方の道具を陶芸工房へ運んでいる。何世代にもわたり、ギルド会館は職人たちを熟練の親方へと鍛え上げてきた。\n\nギルドはあらゆる交易商人に多くのサービスを提供している。今日はどのギルドを訪ねるべきだろうか？"
  gdp_visit_holding_decision_event.1110.a: "手持ちの宝物を少し磨いてもらうとしよう。"
@@ -71,6 +73,7 @@
  gdp_visit_holding_decision_event.1110.c.cooldown.tt: "ギルド長と面会したばかりである。[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1110_visited_guild_master_recently') )]以降に再試行可能"
  gdp_visit_holding_decision_event.1110.d: "別の場所に行くべきか？"
  gdp_visit_holding_decision_event.1110.d.tt: "ギルド街を立ち去る"
+ #Visit Curator: Improve Artifacts
  gdp_visit_holding_decision_event.1111.t: "$gdp_visit_holding_decision_event.1110.t$：宝物管理官"
  gdp_visit_holding_decision_event.1111.desc: "宝物管理官の工房に足を踏み入れると、近隣や遠方の地から集められた興味深い品々が私を迎えた。奥の作業台では、ひとりの[curator.GetWomanMan]が猫背になって、短剣の柄に極上の宝石を象嵌している。展示されている小物のひとつを眺めていると、[curator.GetSheHe]は意識をこちらに向けて言った。\n\n「おや、どうもいらっしゃい！今日はどうやって[ROOT.Char.GetTitledFirstNameNoTooltip]のお役に立ちましょうかね？」"
  gdp_visit_holding_decision_event.1111.a: "[artifact_target_1.GetNameNoTooltip]を磨いてもらうのがよさそうだ。"
@@ -81,6 +84,7 @@
  gdp_visit_holding_decision_event.1111.c.tt: "[artifact_target_3.GetName]が改良される"
  gdp_visit_holding_decision_event.1111.d: "またの機会にするとしよう…"
  gdp_visit_holding_decision_event.1111.d.tt: "ギルド街へ戻り、[THIS.Char.GetCurrentLocation.GetName]でほかに何ができるか見て回る"
+ #Visit Blacksmith : Arms and Armor
  gdp_visit_holding_decision_event.1112.t: "$gdp_visit_holding_decision_event.1110.t$：鍛冶工"
  gdp_visit_holding_decision_event.1112.desc: "鍛冶工房に入ると、ほとんど耐えがたいほどの炉の熱気が立ちこめていた。ブロードソードを叩いていた鍛冶工は、私が入ってきたことで不意に手を止める。[blacksmith.GetSheHe]は煤の混じった汗を額から拭うと、こちらを向いて言った。\n\n「こんな所へようこそ、我が[ROOT.Char.GetTitleAsNameNoTooltip]。今日はここにある素晴らしい武具をお求めかな？[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]でも滅多にお目にかかれない名品が揃ってますよ」"
  gdp_visit_holding_decision_event.1112.a: "この[arms_armor_artifact_1.GetNameNoTooltip]…よい収蔵品になりそうだ。"
@@ -88,8 +92,12 @@
  gdp_visit_holding_decision_event.1112.c: "その[arms_armor_artifact_3.GetNameNoTooltip]のような品は役に立ちそうだ。"
  gdp_visit_holding_decision_event.1112.d: "気が変わった。今日はやめておこう。"
  gdp_visit_holding_decision_event.1112.d.tt: "ギルド街へ戻り、[THIS.Char.GetCurrentLocation.GetName]でほかに何ができるか見て回る"
+ #Visit Guild Master
  gdp_visit_holding_decision_event.1113.t: "$gdp_visit_holding_decision_event.1110.t$：ギルド長の指南"
  gdp_visit_holding_decision_event.1113.desc: "ギルド長、[guild_master.GetName]との面会は、[ROOT.Char.GetHouse.GetName]商会にとって実り多いものとなった。埃っぽい事務室で、紙と書物の山に囲まれて話しているうち、気づけば数時間が過ぎていた。\n\n[guild_master.GetNameNoTooltip]は[guild_master.Custom('highest_skill_noun')]について、独自の見識を持っている。私と私の[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))]である[visiting_associate.GetName]は共に、[guild_master.GetHerHis|U]の話にすっかり惹き込まれてしまい、さらに学びを深めたいという思いを募らせるばかりだった。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.01: "[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))]の[visiting_associate.GetName]と連れ立って、すっかりなじみとなったギルド長[guild_master.GetName]の住まいを再訪した。[guild_master.GetSheHe]はちょうど、弟子の作品の品定めを終えたところだった。\n\n「少々お待ちを！」そう言い残し、[guild_master.GetSheHe]は角の向こうへ姿を消した。\n\n私が頭の中で質問をまとめ、[visiting_associate.GetNameNoTooltip]が自分の[ROOT.Char.Custom('WritingInstrument')]を取り出したところで、[guild_master.GetNameNoTooltip]が部屋に戻ってきた。さらなる知識を授ける準備が整ったらしい。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.02: "「やはり、来ずにはいられませんでしたか！」なじみの仕事部屋に私たちが入っていくと、ギルド長[guild_master.GetNamePossessive]の顔がほころんだ。\n\n「いつ来たって、あなたは澄んだ知識の泉のような存在でいてくれますからね、[guild_master.GetFirstNameNoTooltip]さん」私はそう切り返しながら、愉快な気持ちが胸に広がっていくのを感じた。\n\n[guild_master.GetSheHe|U]がクスクスと笑うと、背後で[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))]の[visiting_associate.GetName]がそわそわと身じろぎする気配がした。早く本題に入りたくてしかたないのだろう。"
+ gdp_visit_holding_decision_event.1113.desc.revisit.03: "私たちが再び書斎を訪ねると、ギルド長[guild_master.GetName]は[ROOT.Char.Custom('GetWritingMaterial')]に何やら書き留めているところだった。\n\n[guild_master.GetSheHe|U]はこちらに目を向けると、いたずらっぽく片眉を上げた。「どうやら、学びたい気持ちに取りつかれてしまったようですね？」\n\n私はうなずき、[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('visiting_associate'))]の[visiting_associate.GetName]をちらりと横目で見た。その間にも、ギルド長は前回の続きを始める準備を進めている。"
  gdp_visit_holding_decision_event.1113.a.success: "あなたと[visiting_associate.GetName]は新たな知識を難なく吸収する"
  gdp_visit_holding_decision_event.1113.a_learning.failure: "古代の写本を読み解くのは容易ではない"
  gdp_visit_holding_decision_event.1113.a_stewardship.failure: "その数式は、あなたと[visiting_associate.GetName]には難しすぎて理解できない"
@@ -98,11 +106,17 @@
  gdp_visit_holding_decision_event.1113.a: "「私と[visiting_associate.GetNameNoTooltip]、もう少しここに留まってもよいのではないか？」"
  gdp_visit_holding_decision_event.1113.a.child: "この講義は[visiting_associate.GetNamePossessive]の教育に役立つ"
  gdp_visit_holding_decision_event.1113.b: "「[visiting_associate.GetFirstNameNoTooltip]には、この分野についてもう一度講義を受けさせてもよさそうだ」"
- gdp_visit_holding_decision_event.1113.b.tt: "[guild_master.GetName]が[visiting_associate.GetNameNoTooltip]に、以下の分野についてさらに教えを授ける："
+ gdp_visit_holding_decision_event.1113.b.tt_global: "[CHARACTER.GetName]が[TARGET_CHARACTER.GetNameNoTooltip]に、以下の分野についてさらに教えを授ける："
+ gdp_visit_holding_decision_event.1113.b.tt_first: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
+ gdp_visit_holding_decision_event.1113.b.tt_third: "$gdp_visit_holding_decision_event.1113.b.tt_global$"
  gdp_visit_holding_decision_event.1113.c: "「興味深い内容だ…いますぐ書き留めておかねば！」"
- gdp_visit_holding_decision_event.1113.c.tt: "[guild_master.GetNamePossessive]の知識は[THIS.Char.GetHouse.GetName]商会の役に立つ"
+ gdp_visit_holding_decision_event.1113.c.revisit: "「あなたの教えは、本当に、[ROOT.Char.GetHouse.GetNameNoTooltip]商会の助けになっています」"
+ gdp_visit_holding_decision_event.1113.c.tt_global: "[TARGET_CHARACTER.GetNamePossessive]の知識が[CHARACTER.GetHouse.GetName]商会で活用される："
+ gdp_visit_holding_decision_event.1113.c.tt_first: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
+ gdp_visit_holding_decision_event.1113.c.tt_third: "$gdp_visit_holding_decision_event.1113.c.tt_global$"
  gdp_visit_holding_decision_event.1113.d: "[guild_master.Custom('highest_skill_noun')]の話は、今日はこのくらいでよいだろう。"
  gdp_visit_holding_decision_event.1113.d.tt: "ギルド街へ戻り、[THIS.Char.GetCurrentLocation.GetName]でほかに何ができるか見て回る"
+ #Visit Market
  gdp_visit_holding_decision_event.1300.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]の市場を訪ねて"
  gdp_visit_holding_decision_event.1300.asia: "シルクロード沿いの市場はどこもそうだが、ここにも翡翠や絹、茶葉といった高級品が豊富に並んでいる。\n\n人でごった返している大通りの真ん中では、ひとりの男が荷車から繊細な磁器の花瓶を慎重に降ろしている。その傍らでは、色鮮やかな衣装に身を包んだ異国の交易者が、品定めをしながら露店を見て回り、何か買おうと目を輝かせていた。"
  gdp_visit_holding_decision_event.1300.mena_india: "色鮮やかな布地と模様入りの陶器が、薄暗い路地に彩りを添えている。香と香辛料が、客を誘うような香りを辺りに満たしていた。\n\n市場の片隅の暗がりでは、ひとりの行商人が、上質な銅皿を買わせようと、疑わしげな通行人を必死に説得している。取引をまとめるには絶好の機会だ。"
@@ -147,6 +161,7 @@
  gdp_visit_holding_decision_event.1300.j.tt: "[stress_loss_i] [stress|E]を発散する"
  gdp_visit_holding_decision_event.1300.j.associate.tt: "[visiting_associate.GetShortUIName]の[stress|E]が減少する"
  gdp_visit_holding_decision_event.1300.j.cooldown.tt: "あなたは最近くつろいだばかりだ。[GetCurrentDateWithDiff( GetVarTimeRemaining( THIS.Char.MakeScope, '1320_has_relaxed_recently') )]以降に再試行可能"
+ #Visit Foreign Traders
  gdp_visit_holding_decision_event.1310.t: "$gdp_visit_holding_decision_event.1300.t$：機会の探索"
  gdp_visit_holding_decision_event.1310.desc: "近ごろは、異国の獣や財宝にまつわる噂をあれこれと耳にする。今日は市場をくまなく歩き回り、そうした話に詳しい者がいないか探ってみるとしよう。\n\n交易者たちの中に、奇妙な異国訛りで、遠方の地における自身の冒険譚を得意げに語る[foreigner.GetWomanMan]の姿があった。相手をしている地元の交易者は、さほど興味もなさそうだ。[foreigner.GetSheHe|U]はただの大言壮語の輩かもしれないが、その話にも多少の真実はあるのかもしれない。少しばかり金を握らせれば、口を開かせられるだろうか…"
  spawn_merchant_contract_interaction_duplicate_tt: "このタイプの[task_contract|E]には、受諾済みまたは利用可能なものがすでに存在する"
@@ -159,6 +174,7 @@
  gdp_visit_holding_decision_event.1310.c: "そんな金を出すくらいなら、[ROOT.Char.GetHouse.GetNameNoTooltip]商会に投資すべきだ。"
  gdp_visit_holding_decision_event.1310.c.tt: "マップ上に[company_purpose|E]の[trade_opportunity_i] [trade_opportunity|E]を発生させる"
  gdp_visit_holding_decision_event.1310.d: "今日は別の場所を探ってみよう…"
+ #Recruit Interesting People
  gdp_visit_holding_decision_event.1320.t_market: "$gdp_visit_holding_decision_event.1300.t$：人材の探索"
  gdp_visit_holding_decision_event.1320.t_docks: "$gdp_visit_holding_decision_event.1400.t$：人材の探索"
  gdp_visit_holding_decision_event.1320.desc: "群衆を見渡していると、有望な候補者が3人、目に留まった！"
@@ -189,6 +205,7 @@
  gdp_visit_holding_decision_event.1320.e: "面白そうな者はいないな…"
  gdp_visit_holding_decision_event.1320.e.tt: "波止場へ戻り、[THIS.Char.GetCurrentLocation.GetNameNoTooltip]でほかに何ができるか見て回る。"
  gdp_visit_holding_decision_event.1320.tt: "ほかに面白そうな人材がいないか、見に戻ってみる"
+ #The Charlatan
  gdp_visit_holding_decision_event.1321.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1321.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1321.t: "ペテン師"
@@ -199,6 +216,7 @@
  gdp_visit_holding_decision_event.1321.b: "見事ないかさまだ。その技を私のために活かせ。"
  gdp_visit_holding_decision_event.1321.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [charlatan_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [charlatan_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1321.c: "こんな小細工に付き合っている暇はない…"
+ #The Hired Muscle
  gdp_visit_holding_decision_event.1322.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1322.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1322.t: "荒々しきならず者"
@@ -209,6 +227,7 @@
  gdp_visit_holding_decision_event.1322.b: "私と戦うのではなく、私のために戦え。"
  gdp_visit_holding_decision_event.1322.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [hired_muscle_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [hired_muscle_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1322.c: "さっさと立ち去ろう…"
+ #The Numerate
  gdp_visit_holding_decision_event.1323.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1323.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1323.t: "数字に強い学者"
@@ -219,6 +238,7 @@
  gdp_visit_holding_decision_event.1323.b: "その才を#EMP 私の#!商会のために活かしてみる気はないか？"
  gdp_visit_holding_decision_event.1323.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [numerate_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [numerate_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1323.c: "ほかの人材を探そう…"
+ #The Traveler
  gdp_visit_holding_decision_event.1324.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1324.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1324.t: "熟練の旅人"
@@ -229,6 +249,7 @@
  gdp_visit_holding_decision_event.1324.b: "君のような知識のある者が必要だ。"
  gdp_visit_holding_decision_event.1324.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [traveler_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [traveler_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1324.c: "もう構っていられない…"
+ #The Urchin
  gdp_visit_holding_decision_event.1325.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1325.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1325.t: "浮浪児"
@@ -239,16 +260,18 @@
  gdp_visit_holding_decision_event.1325.b: "私の商会には器用な人間が必要だ。"
  gdp_visit_holding_decision_event.1325.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [urchin_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [urchin_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1325.c: "いい加減にしろ！"
+ #The Herbalist
  gdp_visit_holding_decision_event.1326.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1326.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1326.t: "薬師"
  gdp_visit_holding_decision_event.1326.desc: "私が近づいても、[herbalist_recruit.GetFirstName]は気にも留めない。[herbalist_recruit.GetSheHe|U]は乳棒で材料をすり潰すのに夢中になっているようだ。\n\n「少量の[ROOT.Char.Custom('Abortifacient')]に、[ROOT.Char.GetCurrentLocation.Custom('get_region_flower_type')]を少し。それから[ROOT.Char.Custom('RegionalDrink')]で煮込めばいいかもしれない。そうだ…これでうまくいくはず。君はどう思う？」\n\n私の存在などほとんど意に介さないまま、[herbalist_recruit.GetSheHe]は私の方を向いて乳鉢を鼻先に差し出した。鼻を刺すような臭いが襲ってくる。"
- gdp_visit_holding_decision_event.1326.a: " #EMP ふむ#!、[ROOT.Char.Custom('Abortifacient')]をもっと加えてみてはどうだ？"
+ gdp_visit_holding_decision_event.1326.a: "#EMP ふむ#!、[ROOT.Char.Custom('Abortifacient')]をもっと加えてみてはどうだ？"
  gdp_visit_holding_decision_event.1326.a.success: "あなたの意見が役に立つ"
  gdp_visit_holding_decision_event.1326.a.failure: "あなたの意見は役に立たない"
  gdp_visit_holding_decision_event.1326.b: "君のような技能を持つ者が、本当に必要なんだ。"
  gdp_visit_holding_decision_event.1326.b.tt: "$gdp_visit_holding_decision_event.1320.no_gold.tt$ [herbalist_recruit.GetFirstNameNoTooltip]を雇用するには@gold_icon! [herbalist_recruit_cost|V0]の[gold|E]が必要 "
  gdp_visit_holding_decision_event.1326.c: "私には向いていないと思う。"
+ # The Monk
  gdp_visit_holding_decision_event.1330.t: "僧侶"
  gdp_visit_holding_decision_event.1330.desc: "地元の茶屋の静かな一角で、私は占いをしている僧侶を見つけた。[monk.GetHerHim]は筮竹を広げていて、卓はろうそくの明かりに照らされている。[monk.GetWomanMan]は私が興味を示しているのを察し、こちらを見た。\n\n「友よ、あなたは神託の教えを学ぶ者か？心を開き、偽りなく向き合うなら、道は多くのことを示してくれるだろう」"
  gdp_visit_holding_decision_event.1330.desc_returned_01: "茶屋の客が先程より少なくなっている。[monk.GetFirstName]は今も筮竹を前に広げて座っている。ろうそくはだいぶ短くなっていた。\n\n[monk.GetSheHe|U]は顔を上げようともしない。"
@@ -264,6 +287,7 @@
  gdp_visit_holding_decision_event.1330.c.failure: "[monk.GetFirstName]は感心することなく立ち去る"
  gdp_visit_holding_decision_event.1330.d: "またの機会にしよう。"
  gdp_visit_holding_decision_event.1333.t_market: "$gdp_visit_holding_decision_event.1300.t$："
+ # The Seasoned Caravaneer
  gdp_visit_holding_decision_event.1333.t: "熟練の隊商長"
  gdp_visit_holding_decision_event.1333.desc: "ヒトコブラクダが、囲いの中にあるわずかな雨よけの下に身を寄せ合っている。群れの中から、ときおり鼻を鳴らす音や蹄を踏み鳴らす音が聞こえてくる。そしてこれは…#EMP いびき#!か!？\n\nよく見ると、隊商長が鞍袋にもたれて眠っている。[caravaneer.GetSheHe|U]は私が近づく音で目を覚まし、慌てて立ち上がると、よだれを拭った。\n\n彼はこう説明した。「ご安心ください。厩舎の持ち主は私がここにいることを承知しています。私は動物たちの安全のため、そして私自身が安心していられるよう、決して動物のそばを離れないのです」"
  gdp_visit_holding_decision_event.1333.desc_returned_01: "ヒトコブラクダは、相変わらず囲いの中で身を寄せ合っている。今回は[caravaneer.GetFirstName]は起きており、鞍の腹帯に手を滑らせている。\n\n[caravaneer.GetSheHe|U]はこちらを振り返ると、「またあなたですか」と言った。"
@@ -279,6 +303,7 @@
  gdp_visit_holding_decision_event.1333.c.success: "あなたは[caravaneer.GetFirstNameNoTooltip]を感心させる"
  gdp_visit_holding_decision_event.1333.c.failure: "[caravaneer.GetFirstName]は動物を連れて立ち去る"
  gdp_visit_holding_decision_event.1333.d: "またの機会にしよう。"
+ # The Sea Captain
  gdp_visit_holding_decision_event.1334.t_docks: "$gdp_visit_holding_decision_event.1400.t$："
  gdp_visit_holding_decision_event.1334.t: "船長"
  gdp_visit_holding_decision_event.1334.desc: "波止場では、熟練の船乗りの船に乗せてもらおうと集まった男女が、[sea_captain.GetHerHis]を囲んでいた。\n\n通りがかった2人がひそひそ話すのが聞こえてくる。「遅かった！[sea_captain.GetTitledFirstName|U]の船に私たちが乗れる場所は残っていないだろう」彼らは他の船乗りに頼ることもせず、船長が次に戻ってくるのを待つことにした。\n\nいったいあの[sea_captain.GetWomanMan]は何者なのだろう。それと、[sea_captain.GetHerHis]の義足の中から聞こえるのは、まさか#EMP 金貨#!の音なのか？"
@@ -295,6 +320,7 @@
  gdp_visit_holding_decision_event.1334.c.success: "[sea_captain.GetFirstNameNoTooltip]を説得する"
  gdp_visit_holding_decision_event.1334.c.failure: "[sea_captain.GetFirstName]が船を出す"
  gdp_visit_holding_decision_event.1334.d: "またの機会にしよう。"
+ # The Carnival Jester
  gdp_visit_holding_decision_event.1335.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1335.t: "カーニバルの道化師"
  gdp_visit_holding_decision_event.1335.desc: "街角で芸を披露する[carnival_jester.GetWomanMan]の周りに、観客が集まって夢中になっている。近くの露店からも客が流れ込み、市場全体の取引を停滞させている。\n\n芸人は片腕を広げると、こう言った。「私の芸は薄暗いカーニバルの会場でなければできないと言っていた連中は、よく見ておけ！お前たちと違って、私は仮面の下に隠れる必要などないんだ」"
@@ -311,6 +337,7 @@
  gdp_visit_holding_decision_event.1335.c.success: "[carnival_jester.GetFirstNameNoTooltip]を説得する"
  gdp_visit_holding_decision_event.1335.c.failure: "[carnival_jester.GetFirstName]は荷物をまとめて立ち去る"
  gdp_visit_holding_decision_event.1335.d: "またの機会にしよう。"
+ # The Cook
  gdp_visit_holding_decision_event.1336.t_market: "$gdp_visit_holding_decision_event.1300.t$："
  gdp_visit_holding_decision_event.1336.t: "パン職人"
  gdp_visit_holding_decision_event.1336.desc_intro: "近くの露店から、焼きたての[ROOT.Char.Custom('FavoriteTreat')]の甘い香りが漂ってきた。見ると、パンの籠が所狭しと積み上げられている。\n\n店の[cook.GetWomanMan]主人は脇に立ち、両手で頭を抱えている。[cook.GetSheHe]は私に気づくと、こう言った。"
@@ -344,6 +371,7 @@
  gdp_visit_holding_rare_recruit_court_position.fixer: "あなたの[GetCourtPositionType('fixer_court_position').GetName()]としての[ROOT.Char.GetFirstNamePossessiveNoTooltip]の[aptitude|E]：[ROOT.Char.GetCourtPositionAptitude( GetCourtPositionType('fixer_court_position') )]"
  gdp_visit_holding_rare_recruit_court_line.empty: ""
  market_recruitment_success.t: "採用成功"
+ #Visit Docks
  gdp_visit_holding_decision_event.1400.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]の波止場を訪ねて"
  gdp_visit_holding_decision_event.1400.intro: "活気に満ちた[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitly]の港では、荷役人たちが大小さまざまな積み荷をせっせと荷下ろししている。"
  gdp_visit_holding_decision_event.1400.asia: "絹の木箱や茶葉の袋が、タコのできた手で慎重に扱われている。やがてそれらは、荒海を越え、ジョング船によって無事に運ばれ、世界各地へ驚きをもたらすことになるのだ。"
@@ -359,6 +387,7 @@
  DECISION_ALREADY_VISITING_HOLDING: "[CHARACTER.Custom('IsAlreadyVisitingHolding')]"
  DECISION_ALREADY_VISITING_HOLDING_TIME: "この行動は[GetCurrentDateWithDiff( GetVarTimeRemaining( ROOT.Char.MakeScope, 'gdp_visit_holding_is_visiting') )]に再び利用可能になる"
  DECISION_ALREADY_VISITING_HOLDING_NO_TIME: "すでに領分を訪問中である"
+ # Relax
  gdp_visit_holding_decision_event.1340.t: "[ROOT.Char.GetCurrentLocation.GetBaronyNameExplicitlyNoTooltip]でひと休み"
  gdp_visit_holding_decision_event.1340.desc: "商売の世界は気疲れするものだ。取引を吟味し、作り笑いを浮かべ続けるのにも限界がある。たまにはゆっくり休む時間が必要だ。\n\n"
  gdp_visit_holding_decision_event.1340.tea: "この茶屋では、商会が抱える問題を束の間忘れることができる。\n\n淹れたての熱いお茶をゆっくり味わいながら、地元の常連客と他愛のない話や近況を話し合い、噂話に花を咲かせる。そんなひとときが心を休ませてくれるのだ。"
@@ -367,3 +396,5 @@
  gdp_visit_holding_decision_event.1340.food: "この宴会場では、商会が抱える問題を束の間忘れることができる。\n\nずらりと並んだごちそうを楽しみ、[ROOT.Char.Custom('FavoriteTreat')]をつまみながら、地元の常連客と他愛のない話や近況を話し合い、噂話に花を咲かせる。そんなひとときが何より心を休めてくれる。"
  gdp_visit_holding_decision_event.1340.bath: "この浴場では、商会が抱える問題を束の間忘れることができる。\n\n身体を癒やす湯にゆっくり浸かりながら、地元の常連客と他愛のない話や近況を話し合い、噂話に花を咲かせる。そんなひとときが心を休ませてくれるのだ。"
  gdp_visit_holding_decision_event.1340.a: "もっと頻繁にここに来るようにしよう。"
+ guild_master_teachings_modifier: "ギルド長の教え"
+ guild_master_teachings_modifier_desc: "この人物は最近、名高いギルド長から教えを授かり、さらなる学びを求めてやまない。"

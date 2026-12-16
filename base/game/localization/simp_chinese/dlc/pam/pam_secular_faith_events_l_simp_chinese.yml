@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
- # Secular Faith & Rite — ambient (yearly pool) events
- # Feed message — knowledge of a foreign tenet seeded by a dream or encounter (reuses the passive-learning feed type)
+ # Secular Faith and Rite yearly events
+ # Feed message when a dream or encounter teaches a foreign tenet
  pam_sf_seeded_tenet_desc: "一种超越你自身[faith|E]的习俗已在你心中生根，你获得了关于[pam_sf_seeded_tenet.GetBaseName][core_tenet|E]的[agnostic_knowledge|E]。"
  # Friendship reasons (set_relation_friend / set_relation_best_friend)
  pam_sf_friend_godparent: "[CHARACTER.GetShortUIName|U]担任了[TARGET_CHARACTER.GetShortUIName]的代父母，这份精神上的亲属关系逐渐发展成了友谊。"
@@ -20,7 +20,7 @@
  pam_sf_rival_bought_office_corresponding: "[TARGET_CHARACTER.GetShortUIName|U]把[CHARACTER.GetShortUINamePossessiveNoTooltip]的圣职卖给了一个付得起钱的陌生人。"
  pam_sf_nemesis_forced_to_cloister: "[TARGET_CHARACTER.GetShortUIName|U]把[CHARACTER.GetShortUIName]送进了修道院，强迫[CHARACTER.GetHerHim]立下神圣誓言。"
  pam_sf_nemesis_forced_to_cloister_corresponding: "[CHARACTER.GetShortUIName|U]把[TARGET_CHARACTER.GetShortUIName]送进了修道院，强迫[TARGET_CHARACTER.GetHerHim]立下神圣誓言。"
- # Vocative address for a ruler in dialogue (used by FormOfAddressForLiege) - the whole phrase, including any leading "my"
+ # How a liege is addressed in dialogue by FormOfAddressForLiege, including any leading "my"
  pam_my_liege_reverend_father: "尊敬的父亲"
  pam_my_liege_reverend_mother: "尊敬的母亲"
  pam_my_liege_captain: "长官"
@@ -261,13 +261,13 @@
  pam_sf_carnal_art_2: "潺潺的小溪"
  pam_sf_carnal_art_3: "缠绕的藤蔓"
  pam_sf_carnal_art_4: "交缠的紧缚"
- # Kama Sutra / Indic - India-gated
+ # Kama Sutra, only in an Indian setting
  pam_sf_carnal_art_5: "贯竹的撑入"
  pam_sf_carnal_art_6: "母马的技巧"
  pam_sf_carnal_art_7: "绽放的莲花"
  pam_sf_carnal_art_8: "因陀罗的妻子"
  pam_sf_carnal_art_9: "挺立的蛇头"
- # Courtly / troubadour - kept out of an Indian setting
+ # Courtly and troubadour, never in an Indian setting
  pam_sf_carnal_art_10: "情人的绳结"
  pam_sf_carnal_art_11: "玫瑰与荆棘"
  pam_sf_carnal_art_12: "吟游诗人的秘密"

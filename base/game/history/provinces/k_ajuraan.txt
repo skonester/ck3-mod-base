@@ -634,7 +634,7 @@
 	867.1.1 = {
 		districts = {
 			district = {
-				type = cattle_district
+				type = millet_district
 			}
 			district = {
 				type = tribal_economy_prestige_district
@@ -650,7 +650,7 @@
 	1066.1.1 = {
 		districts = {
 			district = {
-				type = cattle_district
+				type = millet_district
 				level = 2
 			}
 			district = {
@@ -665,7 +665,7 @@
 	1178.1.1 = {
 		districts = {
 			district = {
-				type = cattle_district
+				type = millet_district
 				level = 2
 				buildings = {
 				}

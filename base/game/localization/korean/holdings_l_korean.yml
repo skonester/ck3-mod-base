@@ -66,7 +66,7 @@
  HOLDING_CLICK_TOOLTIP: "#I 클릭하여 선택하기#!"
  HOLDING_TT_BARTER_GOODS: "#T 물물 교환 상품#!\n내 수입: $VALUE|1V$"
  PROVINCE_SIZE_TOOLTIP_HEADER: "#T [Province.GetProvinceSizeName]#! #weak ([Province.GetProvinceSizeLevel]/[Province.GetMaxProvinceSize])#!\n#TS [settlement_size|E]: [Province.GetProvinceSizeValue|V0]/[Province.GetMaxProvinceSizeValue|V0]#!"
- PROVINCE_SIZE_TOOLTIP_VALUE: "현재 [settlement_size|E]: [Province.GetProvinceSizeValue|0V]"
+ PROVINCE_SIZE_TOOLTIP_VALUE: "[settlement_size|E] 진행도: [Province.GetProvinceSizeValue|0V]"
  PROVINCE_SIZE_BASELINE_HEADER: "경향 방향: [ValueBreakdown.GetValue|L]"
  PROVINCE_SIZE_CHANGE_HEADER: "월간 경향: [ValueBreakdown.GetValue|L]"
  PROVINCE_SIZE_BASELINE_NAME: "[settlement_size_baseline|E]"

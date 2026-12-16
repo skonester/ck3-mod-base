@@ -1,5 +1,5 @@
 ﻿l_simp_chinese:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
  study_scripture: "宗教学习"
  study_scripture_action: "宗教学习"
  study_scripture_desc: "我将投身于神圣的学问——[GetPlayer.GetFaith.ReligiousText]、我信仰的教义，以及超越它们的奥秘。"
@@ -25,7 +25,7 @@
  study_scripture_outcome_scholarship: "$study_scripture_title$经文洞察"
  study_scripture_outcome_mystery: "$study_scripture_title$一窥奥迹"
  study_scripture_outcome_stress: "$study_scripture_title$学习倦怠"
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "是我步履前的灵灯，是我路途上的光明……"
  pam_ss_fragment_psalm_119_165: "爱慕你法律的必饱享平安……"
  pam_ss_fragment_proverbs_9_9: "你若指教明智的人……"

@@ -46,7 +46,7 @@
  reactive_advice_construction_queue_reserve_desc: "[gold|E]나 다른 자원을 조금 남겨 두고 싶다면 여기에서 따로 남겨 둘 수 있습니다.\n\n이는 대기 중인 건설을 시작하는 데 사용되지 않으므로, 비상시에 쓸 여유분을 항상 확보할 수 있습니다."
  reactive_advice_construction_queue_summary: "$REACTIVE_ADVICE_CONSTRUCTION_QUEUE$"
  reactive_advice_construction_queue_summary_desc: "건설 대기열에 대해 알아볼 내용은 이것으로 끝입니다. 마음껏 건설해 보십시오!"
- # Profit Route Planner (auto-opens with the Route Planner, no important_action)
+ # Profit Route Planner advice, opens together with the Route Planner
  REACTIVE_ADVICE_TRADE_ROUTE_PLANNER: "무역로"
  reactive_advice_trade_route_planner: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"
  reactive_advice_trade_route_planner_intro: "$REACTIVE_ADVICE_TRADE_ROUTE_PLANNER$"

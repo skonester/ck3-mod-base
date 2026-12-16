@@ -8,10 +8,11 @@
  legendary_header: "$hunt_type_legendary$:"
  falconry_header: "$hunt_type_falconry$:"
  activity_hunt_destination_selection: "[SelectLocalization( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_nomadic' ), 'activity_hunt_destination_selection_nomadic', 'activity_hunt_destination_selection_regular' )]"
- activity_hunt_destination_selection_nomadic: "Niektóre tereny nadają się do polowań bardziej niż inne. W przypadku regularnych polowań większą [Concept('hunt_success_chance_no_prefix', 'szansę powodzenia')|E] uzyskasz w dzikich, odległych prowincjach. Natomiast jeśli chodzi o wielkie łowy mongolskie, kluczowe będą prowincje o wysokiej [Concept('concept_fertility', 'płodności')|E], gdzie od dawna ich nie organizowano."
+ activity_hunt_destination_selection_nomadic: "Niektóre tereny nadają się do polowań bardziej niż inne. W przypadku regularnych polowań większą [Concept('hunt_success_chance_no_prefix', 'szansę powodzenia')|E] uzyskasz w dzikich, odległych prowincjach. Natomiast jeśli chodzi o wielkie łowy mongolskie, kluczowe będą prowincje o wysokiej [Concept('county_fertility', 'płodności')|E], gdzie od dawna ich nie organizowano."
  activity_hunt_destination_selection_regular: "Niektóre tereny są bardziej odpowiednie do polowań niż inne, dlatego [hunt_success_chance_no_prefix|El] będzie większa w dzikich, odległych prowincjach, w których niedawno pojawiło się kilka [Concept('hunt_sightings_no_prefix', 'okazji')|E] lub gdzie znajdują się [buildings|El] specjalne."
  hunt_success_bar: "[hunt_success_chance_no_prefix|E]: [Activity.MakeScope.Var( 'hunt_success_chance' ).GetValue|V1]%#!"
  hunt_cannot_hunt_parameter_tt: "[culture|E] nie może polować"
+ hunt_cannot_hunt_rite_parameter_tt: "[rite|E] nie pozwala na zabijanie"
  #Province Descs
  activity_hunt_province_desc: "Organizujesz polowanie na terenie miejsc znanego jako [ROOT.Province.GetName]\nNa [Concept( 'hunt_success_chance', 'szansę powodzenia polowania' )|E] wpływ mają różne czynniki\n"
  activity_hunt_province_desc_standard_sighting: "#P +++ Dostrzeżono zwierzynę: [ROOT.Province.GetTitle.GetDeJureLiege.Custom('GetAnimalType')]#!\n"

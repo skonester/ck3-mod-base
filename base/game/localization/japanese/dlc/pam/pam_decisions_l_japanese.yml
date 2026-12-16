@@ -8,22 +8,22 @@
  SELECT_TENET: "信条を選択"
  REPLACE_TENET: "信条を置き換え"
  SELECT_HOLY_SITE: "聖地を選択"
- start_test_select_rite: "#D 流派選択テスト#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_rite: "#D 流派選択テスト#!"
  start_test_select_rite_tooltip: "#D 流派選択テスト#!"
  start_test_select_rite_desc: "#D 流派選択テストの説明#!"
  start_test_select_rite_confirm: "#D 流派選択テストの確定#!"
  start_test_select_rite_no_item_selected: "#D 流派が選択されていません#!"
- start_test_select_tenet: "#D 信条選択テスト#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_tenet: "#D 信条選択テスト#!"
  start_test_select_tenet_tooltip: "#D 信条選択テスト#!"
  start_test_select_tenet_desc: "#D 信条選択テストの説明#!"
  start_test_select_tenet_confirm: "#D 信条選択テストの確定#!"
  start_test_select_tenet_no_item_selected: "#D 信条が選択されていません#!"
- start_test_select_character: "#D キャラクター選択テスト#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_character: "#D キャラクター選択テスト#!"
  start_test_select_character_tooltip: "#D キャラクター選択テスト#!"
  start_test_select_character_desc: "#D キャラクター選択テストの説明#!"
  start_test_select_character_confirm: "#D キャラクター選択テストの確定#!"
  start_test_select_character_no_item_selected: "#D キャラクターが選択されていません#!"
- start_test_select_kingdom: "#D 王国選択テスト#!" #TODO_PAM remove this loc when test decision is gone
+ start_test_select_kingdom: "#D 王国選択テスト#!"
  start_test_select_kingdom_tooltip: "#D 王国選択テスト#!"
  start_test_select_kingdom_desc: "#D 王国選択テストの説明#!"
  start_test_select_kingdom_confirm: "#D 王国選択テストの確定#!"
@@ -209,13 +209,12 @@
  pam_decision_events.0005.no_last_rites_warning: "@warning_icon! #X 終油の秘跡を受けない場合：\n$BULLET_WITH_TAB$[legitimacy_i][EmptyScope.ScriptValue('massive_legitimacy_gain')]を失います\n$BULLET_WITH_TAB$$every_zealot_vassal$：\n$TAB$$BULLET_WITH_TAB$#V あなた#!への[opinion|E]が#N 30#!低下します#!"
  pam_decision_events.0005.secret_reveal: "@alert_icon! #alert_trial あなたは[secret|E]を明かす必要があるかもしれません#!"
  pam_decision_events.0005.details: "あなたは[titles|E]を[lease|E]するか、あるいは[lease|E]可能な[titles|E]がない場合は、[monastic_holy_orders|E]、[holy_orders|E]、または[the_christian_church|E]に[gold|E]を寄付する機会を獲得する——これにより、あなたの[player_heir|E]に有益な[modifiers|E]が与えられる。"
- #TODO_PAM_LK add conditional loc if you're has_trait = incapable
  pam_decision_events.0005.t: "終油の秘跡：最期の時"
  pam_decision_events.0005.desc.healthtrait: "罪によって私は[death_trait.GetName(soon_dead)|l]となり、恐らくそれが原因で死を目前に迎えている。"
  pam_decision_events.0005.desc.bad: "私は[ROOT.Char.GetFaith.HighGodName]を敬うことに苦しみ、傲慢にも、すべてを見通すその御目から自らの罪を隠そうとしてきた。\n\n"
  pam_decision_events.0005.desc.good: "幸いなることに、悪魔どもが私の魂を奪わぬよう、天使たちがすぐ傍で守ってくれているように感じる。\n\n"
  pam_decision_events.0005.desc.neutral: "私は[ROOT.Char.GetFaith.HighGodName]を敬うよう努めてきたが、永遠への門口に近づくにつれ、私の魂がその天国に相応しいと審判されるのか、不安を覚える。\n\n"
- pam_decision_events.0005.desc.notalone: "私の傍らには、私の魂のために祈りを捧げようと、[ROOT.Char.Custom2('PartnerOpinionDescription', 、SCOPE.sC('fam_or_friend_1') )][ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('fam_or_friend_1'))]、[fam_or_friend_1.GetFirstName]をはじめとする人々が集まっている。"
+ pam_decision_events.0005.desc.notalone: "私の傍らには、私の魂のために祈りを捧げようと、[ROOT.Char.Custom2('PartnerOpinionDescription', SCOPE.sC('fam_or_friend_1') )][ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('fam_or_friend_1'))]、[fam_or_friend_1.GetFirstName]をはじめとする人々が集まっている。"
  pam_decision_events.0005.desc.alone: "私はただ一人、恐怖に身を震わせている。私の傍らには、私の魂のために祈ってくれる親しい者は誰もいない。"
  pam_decision_events.0005.desc.outro: "私の告解師は[Glossary('典礼書','SACRAMENTARY_GLOSS')]を手に、「偽りなく[ROOT.Char.GetFaith.HighGodName]と向き合うのです！」と諭す。\n\n罪にまみれた王ダビデでさえ、告解の後には清められたのだ…[Glossary('$pam_psalm_51_english|q$','PSALM_51_5_GLOSS')]"
  pam_decision_events.0005.a: "この先には、悔悛の秘跡が待ち受けている。"
@@ -223,8 +222,6 @@
  pam_psalm_51_english: "「私はあなたに背き…罪を犯して、悪事を行いました…ですから、あなたの宣告は正しく、その審判に一切の非はありません」"
  SACRAMENTARY_GLOSS: "典礼書、または#EMP 奉神礼書#!は、キリスト教の司教や司祭が典礼で用いた書物である。時代や地域によって異なるが、秘跡のための文言に加え、朗読または詠唱される文言も収められていた。"
  pam_decision_events.0006.t: "終油の秘跡：我が咎は常に我が前にあり"
- #TODO_PAM_LK polish, conditional loc for if purgatory is approved
- #TODO_PAM_LK polish, conditional loc for non-believers or cynics
  pam_decision_events.0006.intro: "「人間は過ちを犯すものです。しかし、告解なくして罪の赦しは得られません」と[confessor.GetTitledFirstName]が言う。"
  #pam_decision_events.0006.intro.purgatory: "Though I shrink from light shone now on my wrongdoings, this short discomfort is better than an eternity trapped in cleansing fire."
  pam_decision_events.0006.desc.bad: "\n\n私の罪は大きく、何度も繰り返された。私の魂は重く、サタンの灼熱の指に掴まれている。明らかに奴のものとなった魂を、奪い去ろうとしているのだ。\n\n"
@@ -240,8 +237,6 @@
  pam_decision_events.0006.b: "墓場まで持っていくべき罪もある。"
  pam_decision_events.0006.b.flavor: "あなたはいくつかの罪を告白したが、他者を巻き込む恐れのある秘密については口を閉ざした。"
  pam_decision_events.0007.t: "終油の秘跡：肉体、血、そして聖油"
- #TODO_PAM_LK conditional loc for non-believers or cynics
- #TODO_PAM_LK conditional loc if transubstantiation is approved
  pam_decision_events.0007.intro: "かくして我が罪の清算は終わった。わずか1ファージングの負債と、1万タラントもの負債ではわけが違うというものだ。\n\n告解師が聖別されたパンと葡萄酒を差し出す。"
  pam_decision_events.0007.desc.bad: "主の肉と血が捧げられているこの時でさえ、魂を差し出せと悪鬼たちが囁くのが聞こえる。そうすれば私は生き永らえて、俗世の快楽に耽ることができるのだと。\n\n"
  pam_decision_events.0007.desc.good: "重荷を下ろした私は、死の抱擁へと身を投じる。そして、我が主の肉と血を、この身に受けたいとただ願う。御許へと赴くときが近づいている。\n\n"
@@ -324,7 +319,7 @@
  enact_a_bull_decision_option_tenet_stance_permitted_desc: "新しい[core_tenet|E]を容認する[papal_bull|E]を発布する"
  enact_a_bull_decision_option_tenet_stance_forbidden: "信条を禁止する"
  enact_a_bull_decision_option_tenet_stance_forbidden_desc: "[core_tenet|E]を禁止する[papal_bull|E]を発布する"
- # List-iterator header for the character_tenet list (e.g. the Permit/Forbid a Tenet option requirements in the Enact a Bull decision)
+ # Header for character_tenet list requirements, such as in the Enact a Bull decision
  any_character_tenet: "あなたが[tenet_knowledge|E]を持つ任意の[core_tenet|E]"
  enact_a_bull_decision_crusade_trigger_tt: "あなたが[GetLaw('church_authority_1').GetName]以上の[church_authority|E]を保有しているか、または[the_christian_church|E]が[GetSituationType('the_christian_church').GetPhaseType('crusade_phase').GetName]の[the_christian_church_chapter_short|E]に入っていなければならない"
  bull_option_crusade_tooltip: "$enact_a_bull_decision_option_crusade_desc$"
@@ -575,8 +570,7 @@
  pam_promulgate_word_of_pious_deeds_decision_desc: "尚書局は、私のキリストのごとき善行を称える頌辞を編纂した。自らの美徳を称えるのは見苦しいことではあるが、側近たちは私の敬虔さをすべての[ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]に知らせることを望んでいる。\n\nそうなれば、私こそが聖ペトロの玉座…さらにはその先へと昇るに最もふさわしい[ROOT.Char.GetWomanMan]だという評判が広まるかもしれない。"
  pam_promulgate_word_of_pious_deeds_decision_desc_tooltip: "[Select_CString(ROOT.Char.GetReligiousSuperior.IsValid, ROOT.Char.GetReligiousSuperior.GetPrimaryTitle.GetName, ROOT.Char.GetPrimaryTitle.GetName)]の#V 選出スコアが増加#!する（#P+30#!）、または[canonization|E]の可能性が高まる"
  pam_promulgate_word_of_pious_deeds_decision_tooltip_effect: "次のいずれかを選択：\n\t$EFFECT_LIST_BULLET$[piety|E]を支払い、[praise_worthy_priest_superior_title.GetName]の#V 選出スコアを増加#!させる\n\\$EFFECT_LIST_BULLET$将来の[canonization|E]率を上げる"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
- pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!" #TODO_PAM_MA
+ pam_promulgate_word_of_pious_deeds_decision_tooltip_effect_canonization: "#D TODO_PAM_DESIGN  TIT-68663 #!"
  pam_promulgate_word_of_pious_deeds_decision_confirm: "称賛の言葉を広めさせよう！"
  cardinal_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "あなたは[cardinal|E]である"
  domicile_unlocks_pam_promulgate_word_of_pious_deeds_decision_tooltip: "あなたの[domicile|E]に[GetDomicileBuilding('chancery_01').GetName]以上の[domicile_building|E]がなければならない"
@@ -603,7 +597,6 @@
  pam_decision_events.0015.desc.good: "\n\nまことに私は主の道具であり、この世における主の美の現れである。"
  pam_decision_events.0015.desc.neutral: "\n\n称賛の言葉があろうと、私の魂が主の御心にかなうかどうかは、死して初めて知ることになる。"
  pam_decision_events.0015.desc.outro: "\n\n「…[praise_worthy_priest.GetHerHis]はその義なる行いゆえ、いつの日か教会を導くにふさわしき者となるだろう！」"
- #TODO_PAM_MA TIT-68663 hook in number to influence future canonization
  pam_decision_events.0015.a: "「神にできぬことなどない！」"
  pam_decision_events.0015.a.tt: "$pam_decision_events.0015.b.tt$。さらに、$pam_decision_events.0015.c.tt$"
  pam_decision_events.0015.b: "「私の名には数多くの奇跡が刻まれている」"
@@ -644,17 +637,17 @@
  pam_persecute_tenet_select_tt: "[core_tenet|E]を選択しなければならない"
  pam_persecute_tenet_decision_no_item_selected: "[core_tenet|E]が選択されていない"
  pam_tenet_can_be_persecuted_tt: "#V あなた#!の[personal_tenet|E]である"
- # HoF Tenet Stance — shared selection requirement
+ # Shared selection requirement for the Head of Faith tenet stances
  pam_tenet_stance_select_tt: "[core_tenet|E]を選択しなければならない"
  pam_tenet_stance_can_be_permitted_tt: "あなたの[faith|E]内ですでに[permitted_tenet_status|E]されているか、または[core_tenet_status|E]とされている"
  pam_tenet_stance_can_be_prohibited_tt: "あなたの[faith|E]内ですでに[prohibited_tenet_status|E]されているか、または[core_tenet_status|E]とされている"
- # HoF Tenet Stance — Permit a Tenet decision
+ # Head of Faith tenet stance: Permit a Tenet decision
  pam_permit_tenet_decision: "信条を許可する"
  pam_permit_tenet_decision_desc: "長らく信徒の間で密かに囁かれてきた教えは、正式に認めるにふさわしい価値がある。[ROOT.Char.GetFaith.HighGodNamePossessive|U]の祝福をこの[core_tenet|E]に授け、これを[permitted_tenet_status|E]しよう。"
  pam_permit_tenet_decision_tooltip: "[ROOT.Char.GetFaith.GetName]において[core_tenet|E]を[permitted_tenet_status|E]し、これを同じ宗派に属するすべての統治者へ布告する。"
  pam_permit_tenet_decision_confirm: "[ROOT.Char.GetFaith.HighGodNamePossessive|U]の祝福を授ける"
  pam_permit_tenet_decision_no_item_selected: "[core_tenet|E]が選択されていない"
- # HoF Tenet Stance — Forbid a Tenet decision
+ # Head of Faith tenet stance: Forbid a Tenet decision
  pam_prohibit_tenet_decision: "信条を禁止する"
  pam_prohibit_tenet_decision_desc: "正道を外れた教えは、その正体を明らかにしなければならない。[core_tenet|E]を[prohibited_tenet_status|E]とし、信徒がこれを避けるよう知らしめよう。"
  pam_prohibit_tenet_decision_tooltip: "[ROOT.Char.GetFaith.GetName]において[core_tenet|E]を[prohibited_tenet_status|E]とし、これを同じ宗派に属するすべての統治者へ布告する。"

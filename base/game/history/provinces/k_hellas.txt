@@ -1089,7 +1089,7 @@
 				type = oil_district
 				level = 3
 				buildings = {
-					minor_grazing_1
+					fruit_gardens_1
 				}
 			}
 			district = {
@@ -1115,7 +1115,7 @@
 				type = oil_district
 				level = 6
 				buildings = {
-					minor_grazing_1
+					fruit_gardens_1
 				}
 			}
 			district = {

@@ -185,7 +185,7 @@
  nomad_events.0180.b: "[child.GetFirstNameNoTooltip] musi zacząć się uczyć. Czas najwyższy."
  nomad_events.0180.c: "Niech słowa, które wypowiada [rival.GetFirstNameNoTooltip], przeminą z wiatrem."
  nomad_events.0190.t: "Jak wtedy, gdy…"
- nomad_events.0190.desc: "– Widzę, że [ROOT.Char.GetTitleAsNameNoTooltip] [Glossary( 'nosi swą czapę z godnością', 'TAKE_HAT_GLOSS')]. – [friend.GetTitledFirstName] ściąga konia i, śmiejąc się, klepie go po głowie, dopóki się nie rozluźni. – Ej! Spokój!\n\nPo chwili znowu spogląda na mnie.\n\n– Nie mogę uwierzyć, że jesteś tą samą osobą, którą dane mi było znać lata temu. Czy kiedykolwiek przeszło ci przez myśl, że wszystko potoczy się właśnie tak? Nie mogę powstrzymać uśmiechu, gdy [friend.GetTitledFirstName] kontynuuje, a ja myślę o czasach, gdy [memory.GetDescriptionGetName]."
+ nomad_events.0190.desc: "– Widzę, że [ROOT.Char.GetTitleAsNameNoTooltip] [Glossary( 'nosi swą czapę z godnością', 'TAKE_HAT_GLOSS')]. – [friend.GetTitledFirstName] ściąga konia i, śmiejąc się, klepie go po głowie, dopóki się nie rozluźni. – Ej! Spokój!\n\nPo chwili znowu spogląda na mnie.\n\n– Nie mogę uwierzyć, że jesteś tą samą osobą, którą dane mi było znać lata temu. Czy kiedykolwiek przeszło ci przez myśl, że wszystko potoczy się właśnie tak? Nie mogę powstrzymać uśmiechu, gdy [friend.GetTitledFirstName] kontynuuje, a ja myślę o czasach, gdy [memory.GetDescription]."
  nomad_events.0190.a: "– Jesteś blisko mego serca niczym moja własna krew."
  nomad_events.0190.b: "– Przy tobie ogarnia mnie spokój."
  nomad_events.0190.c: "– Ha! A to dopiero początek!"

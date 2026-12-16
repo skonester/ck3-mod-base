@@ -105,3 +105,14 @@ trade_opportunity_contract_tier_value = {
 		add = 1
 	}
 }
+
+# Dynasty renown for a successful merchant trade opportunity, scaled by contract tier
+gdp_merchant_contract_dynasty_prestige_standard_value = {
+	value = 5
+	multiply = trade_opportunity_contract_tier_value
+}
+
+gdp_merchant_contract_dynasty_prestige_critical_value = {
+	value = 10
+	multiply = trade_opportunity_contract_tier_value
+}

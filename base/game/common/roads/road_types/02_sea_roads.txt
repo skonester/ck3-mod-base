@@ -9249,6 +9249,273 @@ capua_to_tunis_sea_road = {
 	}
 }
 
+ostia_to_capua_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		2606 #CAPUA
+	}
+}
+
+ostia_to_cagliari_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8643 #SEA_SARDINIAN_COAST
+		2653 #CAGLIARI
+	}
+}
+
+ostia_to_genoa_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		8636 #SEA_CORSICA
+		1028 #SEA_GULF_GENOA
+		2466 #GENOA
+	}
+}
+
+ostia_to_pisa_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		8636 #SEA_CORSICA
+		1028 #SEA_GULF_GENOA
+		2536 #PISA
+	}
+}
+
+ostia_to_reggio_calabria_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		2627 #REGGIO_CALABRIA
+	}
+}
+
+ostia_to_salerno_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		2612 #SALERNO
+	}
+}
+
+ostia_to_tunis_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8647 #SEA_GULF_TUNIS
+		4582 #TUNIS
+	}
+}
+
+ostia_to_ajaccio_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		8636 #SEA_CORSICA
+		8635 #SEA_LIGURIAN
+		8638 #SEA_LIGURIAN
+		2650 #AJACCIO
+	}
+}
+
+ostia_to_palermo_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		1032 #SEA_PALERMO
+		2635 #PALERMO
+	}
+}
+
+ostia_to_venaissin_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		8636 #SEA_CORSICA
+		1028 #SEA_GULF_GENOA
+		1027 #SEA_COTE_DAZUR
+		1025 #SEA_GULF_LION
+		2017 #ARLES
+	}
+}
+
+ostia_to_nicopolis_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		8653 #SEA_IONIA
+		1037 #SEA_IONIA
+		473 #ARTA
+	}
+}
+
+ostia_to_bejaia_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8643 #SEA_SARDINIAN_COAST
+		1024 #SEA_SARDINIA
+		1023 #SEA_ALGIER
+		4637 #BEJAIA
+	}
+}
+
+ostia_to_cephalonia_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		8653 #SEA_IONIA
+		1037 #SEA_IONIA
+		474 #CEPHALONIA
+	}
+}
+
+ostia_to_gabes_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8647 #SEA_GULF_TUNIS
+		1033 #SEA_SICILIAN_NARROWS
+		8648 #SEA_GULF_GABES
+		4573 #GABES
+	}
+}
+
+ostia_to_montpellier_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		8636 #SEA_CORSICA
+		1028 #SEA_GULF_GENOA
+		1027 #SEA_COTE_DAZUR
+		1025 #SEA_GULF_LION
+		2015 #MONTPELLIER
+	}
+}
+
+ostia_to_achaia_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1031 #SEA_GULF_NAPOLI
+		8645 #SEA_TYRRHENIAN
+		8653 #SEA_IONIA
+		1037 #SEA_IONIA
+		476 #PATRAS
+	}
+}
+
+ostia_to_algier_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8643 #SEA_SARDINIAN_COAST
+		1024 #SEA_SARDINIA
+		1023 #SEA_ALGIER
+		1022 #SEA_ALGIER
+		4650 #ALGIERS
+	}
+}
+
+ostia_to_barcelona_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8643 #SEA_SARDINIAN_COAST
+		1024 #SEA_SARDINIA
+		8640 #SEA_BALEARIC
+		8634 #SEA_BARCELONA
+		1862 #BARCELONA
+	}
+}
+
+ostia_to_tripolitana_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8647 #SEA_GULF_TUNIS
+		1033 #SEA_SICILIAN_NARROWS
+		1034 #SEA_MALTA
+		8654 #SEA_TRIPOLI
+		4557 #LIBTRIPOLI
+	}
+}
+
+ostia_to_mallorca_sea_road = {
+	tier = 0
+	spline_asset_id = 1
+	provinces = {
+		2576 #OSTIA
+		1029 #SEA_TYRRHENIAN
+		1030 #SEA_SARDINIAN_COAST
+		8643 #SEA_SARDINIAN_COAST
+		1024 #SEA_SARDINIA
+		1023 #SEA_ALGIER
+		8631 #SEA_BALEARIC
+		8735 #PALMA
+	}
+}
+
 cephalonia_to_cilicia_sea_road = {
 	tier = 0
 	spline_asset_id = 1

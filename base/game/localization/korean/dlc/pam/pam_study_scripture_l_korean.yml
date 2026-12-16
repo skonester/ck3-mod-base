@@ -1,5 +1,5 @@
 ﻿l_korean:
- # Religious Study scheme (study_scripture): a personal self-study scheme for theocratic rulers.
+ # Religious Study scheme for theocratic rulers
  study_scripture: "종교 학습"
  study_scripture_action: "종교 학습"
  study_scripture_desc: "나는 신앙 탐구에 전념하겠다. [GetPlayer.GetFaith.ReligiousText], 내 신앙의 교리, 그리고 그 너머에 있는 신비까지 탐구할 것이다."
@@ -25,7 +25,7 @@
  study_scripture_outcome_scholarship: "$study_scripture_title$경전에 대한 통찰"
  study_scripture_outcome_mystery: "$study_scripture_title$신비를 엿보다"
  study_scripture_outcome_stress: "$study_scripture_title$고된 학습"
- # Toast verse fragments: short plain-text lines; the full verses live in event text instead
+ # Short verse lines for toasts, the full verses are in the event text
  pam_ss_fragment_psalm_119_105: "내 발에 등이요 내 길에 빛이니이다..."
  pam_ss_fragment_psalm_119_165: "주의 법을 사랑하는 자에게는 큰 평안이 있으니..."
  pam_ss_fragment_proverbs_9_9: "지혜 있는 자에게 교훈을 더하라..."
