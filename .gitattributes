@@ -1,0 +1,2 @@
+# Must stay byte-identical to upstream (CRLF), or GitHub refuses new base/* tags.
+.github/workflows/update-base.yml -text
