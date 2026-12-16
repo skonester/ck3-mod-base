@@ -1,0 +1,87 @@
+name: Sync CK3 Mod Base
+
+# Pulls new game versions from jesec/ck3-mod-base, which downloads them from Steam.
+#
+# update-base.yml must stay identical to upstream's copy. GITHUB_TOKEN may not
+# create a tag on a commit whose workflow files don't exist on one of this
+# repo's branches, and upstream's base/* tags all contain that file.
+# (Its job is limited to jesec/ck3-mod-base, so it is skipped here.)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Upstream checks Steam once a day; several runs pick its result up sooner.
+    - cron: '20 1,7,13,19 * * *'
+
+concurrency:
+  group: ck3-base-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge upstream
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'CK3 Sync Bot'
+          git config user.email 'bot@ck3.local'
+          git remote add upstream https://github.com/jesec/ck3-mod-base.git
+          git fetch --no-tags upstream \
+            '+refs/heads/master:refs/remotes/upstream/master' \
+            '+refs/tags/base/*:refs/tags/base/*'
+
+          branch=$(git branch --show-current)
+          if [[ -z "$branch" ]]; then
+            echo '::error::Checkout is not on a branch'
+            exit 1
+          fi
+
+          if ! git diff --quiet HEAD upstream/master -- .github/workflows/update-base.yml; then
+            echo "::warning::update-base.yml differs from upstream's copy. Copy upstream's version in by hand, or pushes and new tags may be refused."
+          fi
+
+          if git merge-base --is-ancestor upstream/master HEAD; then
+            echo 'Branch already contains the latest upstream commit.'
+            exit 0
+          fi
+
+          if ! git merge --no-ff -m 'Sync CK3 base from upstream' upstream/master; then
+            echo "::error::Resolve upstream merge conflicts manually: $(git diff --name-only --diff-filter=U | tr '\n' ' ')"
+            exit 1
+          fi
+          if ! git push origin "HEAD:$branch"; then
+            echo '::error::Merge succeeded but the push was refused; see the log above for the reason.'
+            exit 1
+          fi
+
+      - name: Sync base tags
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Exact-version tags stay fixed; series tags follow upstream's latest.
+          tag_refs=()
+          while IFS= read -r ref; do
+            tag=${ref#refs/tags/}
+            if [[ "$tag" =~ ^base/[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+              tag_refs+=("$ref")
+            elif [[ "$tag" =~ ^base/[0-9]+(\.[0-9]+){0,2}$ ]]; then
+              tag_refs+=("+$ref")
+            fi
+          done < <(git for-each-ref refs/tags/base --format='%(refname)')
+
+          # The game files are already pushed, so a refused tag is not a failed sync.
+          if (( ${#tag_refs[@]} > 0 )); then
+            git -c push.followTags=false push origin "${tag_refs[@]}" ||
+              echo '::warning::Game files are synced, but some base/* tags were refused; see the log above.'
+          fi
