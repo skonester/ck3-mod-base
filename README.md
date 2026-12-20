@@ -2,7 +2,10 @@
 
 The version reports are:
 
-- **[1.21.0 → 1.21.1.1 “Florin”](1.21.1.1.md)**, the latest post-launch patch report for *Silk & Silver*. It covers
+- **[1.21.1.1 → 1.21.2 “Florin”](1.21.2.md)**, the latest post-launch report for *Silk & Silver*. It covers
+  the trade-good event rewrites, district and building changes, merchant and republic updates, new modding hooks,
+  and compatibility checks.
+- **[1.21.0 → 1.21.1.1 “Florin”](1.21.1.1.md)**, the earlier post-launch patch report for *Silk & Silver*. It covers
   1.21.0.3 through 1.21.1.1, including changed script signatures, removed popular-opinion modifiers, GUI updates,
   new modding hooks, defines, and balance changes.
 - **[1.20.0.2 → 1.21.0 “Florin”](1.21.md)**, the launch-version report. It covers the cumulative
