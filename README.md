@@ -1,5 +1,8 @@
 # Crusader Kings III — Modder's Change Reports
 
+> **New: AI modding helper.** This repo includes a Claude skill that looks things up in the real CK3 files while it helps
+> you mod. **[How to load it, step by step (section J)](#j-load-the-ck3-modding-skill)**
+
 The version reports are:
 
 - **[1.21.1.1 → 1.21.2 “Florin”](1.21.2.md)**, the latest post-launch report for *Silk & Silver*. It covers
@@ -49,6 +52,7 @@ The subsequent 1.20.1.2 hotfix and the *Silk & Silver* / **1.21 “Florin”** l
 - [G. The 1.20.1.1 Hotfix](#g-the-12011-hotfix)
 - [H. Balance Values Changed in 1.20.1](#h-balance-values-changed-in-1201)
 - [I. Methodology](#i-methodology)
+- [J. Load the CK3 Modding Skill](#j-load-the-ck3-modding-skill)
 
 ---
 
@@ -316,6 +320,106 @@ See the [full 1.20.1 changelog](base/release-notes/1_20_1_0_2026-10-13.md) for t
 - Engine-level triggers and effects (`doctrine_divergence`, `doctrine_in_same_group`, `special_interaction`) come from
   the official changelog. This repo has no `script_docs` dump to confirm them.
 - Nothing in this report has been checked yet by loading a mod in 1.20.1.1.
+
+---
+
+## J. Load the CK3 Modding Skill
+
+This repo includes a skill called **`ck3-companion`** for [Claude Code](https://code.claude.com/docs/en/setup), an AI
+assistant that can read and edit files on your PC. With the skill loaded, Claude looks things up in the real CK3 files
+in this repo instead of guessing. The skill is here: [`.claude/skills/ck3-companion/SKILL.md`](.claude/skills/ck3-companion/SKILL.md).
+
+**You don't install the skill itself.** Claude Code loads it when you open this repo's folder.
+
+### What you need
+
+- **Claude Code**, with a Claude account that includes it. It doesn't come with CK3 or with this repo.
+- **This whole repo on your PC.** The skill reads the game files in `base/game`, so the skill folder alone isn't enough.
+  For the same reason, it won't work properly in the normal Claude website chat.
+
+### Step 1: Download this repo
+
+**Easy way:**
+
+1. At the top of this GitHub page, click the green **Code** button.
+2. Click **Download ZIP**.
+3. Right-click the ZIP and choose **Extract All**. Put it somewhere easy to find, such as `Documents`.
+
+**If you use Git:**
+
+```
+git clone https://github.com/skonester/ck3-mod-base.git
+```
+
+Open the folder and look inside. You're in the right one if you can see `base`, `mod` and `README.md`. With the ZIP, that
+folder may be inside another folder with the same name. The `.claude` folder may be hidden; that's normal.
+
+### Step 2: Install Claude Code
+
+Follow the [official install guide](https://code.claude.com/docs/en/setup) and sign in. If you use VS Code, you can
+install the [VS Code extension](https://code.claude.com/docs/en/vs-code) instead.
+
+### Step 3: Open the repo folder in Claude Code
+
+**In a terminal (Windows):**
+
+1. Open the repo folder in File Explorer, the one with `base` and `README.md` in it.
+2. Click the address bar, type `powershell` and press Enter.
+3. In the window that opens, type `claude` and press Enter.
+
+**In VS Code:** choose **File → Open Folder**, pick the same folder, then open the Claude panel.
+
+If you're asked whether you trust the folder, say yes. The skill won't load otherwise.
+
+### Step 4: Check that it loaded
+
+In Claude, type:
+
+```
+/ck3-companion
+```
+
+If `ck3-companion` shows up in the list as you type, it's loaded.
+
+### Step 5: Give Claude your mod's folder
+
+**Back up your mod first.** Claude can change files.
+
+On Windows, mods are normally in:
+
+```
+C:\Users\YOUR_NAME\Documents\Paradox Interactive\Crusader Kings III\mod\YOUR_MOD
+```
+
+In Claude, type `/add-dir`, a space, and the full path to your mod:
+
+```
+/add-dir C:\Users\YOUR_NAME\Documents\Paradox Interactive\Crusader Kings III\mod\YOUR_MOD
+```
+
+Replace `YOUR_NAME` and `YOUR_MOD` with your own.
+
+### Step 6: Ask for what you want
+
+Write normally, and say which mod and what to change. For example:
+
+- `Use ck3-companion. Update my mod in the folder I added from 1.19 to 1.21.2. List what is broken before you change anything.`
+- `Use ck3-companion. Add a trait called Dragon Rider that gives +4 prowess and +2 martial.`
+- `Use ck3-companion. Why does this error in my error.log happen?` (paste the error under it)
+- `Use ck3-companion. What do Armored Horsemen counter?`
+
+Then start CK3 and test. The skill makes mistakes less likely, but it can't play the game for you.
+
+### If something goes wrong
+
+| Problem | Fix |
+|---|---|
+| `/ck3-companion` doesn't show up | You opened the wrong folder. Close Claude and open the one that has `base` and `README.md` directly inside it. |
+| It still doesn't show up | Check that `.claude/skills/ck3-companion/SKILL.md` exists. On Windows, turn on **View → Show → Hidden items** to see it. If it's missing, download the repo again. |
+| `claude` is not recognized | Claude Code isn't installed, or the window was open during the install. Open a new window, then try step 2 again. |
+| Claude can't find your mod | Do step 5 again with the full path. |
+| Claude edits files in this repo's `base` folder | Tell it to stop. Your changes belong in your own mod folder. |
+| CK3 was updated | Download this repo again, or run `git pull`. |
 
 ---
 ---
